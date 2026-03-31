@@ -1,0 +1,211 @@
+{
+  "meta": {
+    "cityKey": "katowice",
+    "segment": "house-sale",
+    "scrapedAt": "2026-03-30T17:18:15.798Z",
+    "url": "https://www.otodom.pl/pl/wyniki/sprzedaz/dom/slaskie/katowice/katowice/katowice?ownerTypeSingleSelect=ALL&distanceRadius=10&by=PRICE&direction=ASC",
+    "pageCount": 1
+  },
+  "listings": [
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/tychy-os-sloneczne-ogrody-ladna-szeregowka-skrajna-z-duzym-ogrodem-ID4tN5i",
+      "rawText": "1 / 7\n\n634 000 zł\n5561 zł/m²\n\nTychy,os. Słoneczne Ogrody - Ładna szeregówka skrajna z dużym ogrodem\n\nWilkowyje, Tychy, śląskie\n\nLiczba pokoi\n5 pokoi\nCena za metr kwadratowy\n114 m²\nZobacz opis ogłoszenia\nPodbite\nOferta prywatna",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/tychy-os-sloneczne-ogrody-jedyny-wolny-segment-wewnetrzny-pow-123m2-ID4zckn",
+      "rawText": "1 / 8\n\n650 000 zł\n5285 zł/m²\n\nTychy, os Słoneczne Ogrody- Jedyny wolny segment wewnętrzny pow.123m2\n\nul. Wąska, Wilkowyje, Tychy, śląskie\n\nLiczba pokoi\n5 pokoi\nCena za metr kwadratowy\n123 m²\nZobacz opis ogłoszenia\nPodbite\nOferta prywatna",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/wyjatkowe-domy-przy-lesie-tychy-makolowiec-ID4v26y",
+      "rawText": "1 / 20\n\n899 000 zł\n5403 zł/m²\n\nWyjątkowe domy przy lesie - Tychy Mąkołowiec\n\nul. Gilów, Mąkołowiec-Koźlina, Tychy, śląskie\n\nLiczba pokoi\n6 pokoi\nCena za metr kwadratowy\n166.38 m²\nZobacz opis ogłoszenia\nPodbite\nOferta prywatna",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/dom-ul-traugutta-41-200-sosnowiec-ID4AxwT",
+      "rawText": "1 / 2\n\n180 000 zł\n1279 zł/m²\n\nDom: ul. Traugutta, 41-200 Sosnowiec\n\nul. Romualda Traugutta, Dańdówka, Sosnowiec, śląskie\n\nLiczba pokoi\n4 pokoje\nCena za metr kwadratowy\n140.7 m²\nZobacz opis ogłoszenia\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/kamienica-na-sprzedaz-duza-dzialka-761m2-ID4Ac5g",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 14\n\n250 000 zł\n1592 zł/m²\n\nKamienica na sprzedaż - duża działka 761m2\n\nPrzyjaźni, Piekary Śląskie, śląskie\n\nLiczba pokoi\n6 pokoi\nCena za metr kwadratowy\n157 m²\nZobacz opis ogłoszenia\nDepartament Nieruchomości Adam Kozieł\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/przestronny-dom-z-piwnica-i-strychem-ID4z9B6",
+      "rawText": "...\n...\n...\n...\n...\n...\n\n1 / 9\n\n279 000 zł\n1280 zł/m²\n\nPrzestronny dom z piwnicą i strychem\n\nul. Władysława Reymonta, Czeladź, będziński, śląskie\n\nLiczba pokoi\n6 pokoi\nCena za metr kwadratowy\n218 m²\nZobacz opis ogłoszenia\nArena Nieruchomości\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/budynek-mieszkalny-polowa-blizniaka-do-gruntownego-remontu-mikolow-ID4Ajhn",
+      "rawText": "...\n...\n...\n...\n...\n\n1 / 8\n\n279 000 zł\n1641 zł/m²\n\nBudynek mieszkalny/ połowa bliźniaka do gruntownego remontu - Mikołów\n\nul. Staromiejska, Mikołów, mikołowski, śląskie\n\nLiczba pokoi\n5 pokoi\nCena za metr kwadratowy\n170 m²\nZobacz opis ogłoszenia\nNIK Nieruchomości Nikola Sitko\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/170-m-od-granicy-z-katowicami-ID4lQtx",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 12\n\n299 900 zł\n1666 zł/m²\n\n170 M od Granicy z Katowicami!\n\nJanowska, Mysłowice, śląskie\n\nLiczba pokoi\n5 pokoi\nCena za metr kwadratowy\n180 m²\nZobacz opis ogłoszenia\nPodbite\nKawka Nieruchomości\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/mieszkanie-bezczynszowe-z-ogrodkiem-i-garazem-ID4AynQ",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 11\n\n310 000 zł\n2279 zł/m²\n\nMieszkanie bezczynszowe z ogródkiem i garażem\n\nul. Pocztowa, Świętochłowice, śląskie\n\nLiczba pokoi\n2 pokoje\nCena za metr kwadratowy\n136 m²\nZobacz opis ogłoszenia\nOferta prywatna",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/dom-w-fantastycznej-lokalizacji-halemba-ID4AaE6",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 11\n\n329 000 zł\n3656 zł/m²\n\nDom w fantastycznej lokalizacji! HALEMBA\n\nul. Nowa, Wirek, Ruda Śląska, śląskie\n\nLiczba pokoi\n4 pokoje\nCena za metr kwadratowy\n90 m²\nZobacz opis ogłoszenia\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/dom-w-cenie-mieszkania-ID4ABj1",
+      "rawText": "...\n...\n\nChcesz dowiedzieć się więcej?\n\nSkontaktuj się z opiekunem ogłoszenia\n\nDaria Huber\n\nOpiekun ogłoszenia\n\nSkontaktuj się\n\n1 / 6\n\n329 000 zł\n3290 zł/m²\n\nDom w cenie mieszkania!\n\nObrońców Poczty Gdańskiej, Milowice, Sosnowiec, śląskie\n\nLiczba pokoi\n4 pokoje\nCena za metr kwadratowy\n100 m²\nZobacz opis ogłoszenia\n3PIĘTRO Nieruchomości\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/3-mieszkania-po-30m2-lokal-uzytkowy-75m2-w-smiesznej-cenie-ID4zyXo",
+      "rawText": "...\n...\n...\n\n1 / 6\n\n349 000 zł\n1745 zł/m²\n\n3 Mieszkania (po 30m2) + Lokal Użytkowy (75m2) w ŚMIESZNEJ CENIE!!!\n\nul. mjr. Henryka Sucharskiego, Szopienice-Burowiec, Katowice, śląskie\n\nLiczba pokoi\n9 pokoi\nCena za metr kwadratowy\n200 m²\nZobacz opis ogłoszenia\nPodbite\nGrupa Inwestycyjna EKO\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/dom-do-remontu-w-spokojnej-okolicy-do-negocjacji-ID4zN80",
+      "rawText": "...\n\n1 / 4\n\n349 000 zł\n3173 zł/m²\n\nDom do remontu w spokojnej okolicy! Do negocjacji\n\nWojkowice, będziński, śląskie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n110 m²\nZobacz opis ogłoszenia\nPodbite\nNieruchomości Nazimek P.H.U.\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/dom-104-m-centrum-mikolowa-duza-dzialka-ID4A402",
+      "rawText": "...\n...\n...\n...\n...\n\n1 / 8\n\n350 000 zł\n3365 zł/m²\n\nDom 104 m² | Centrum Mikołowa | duża działka |\n\nMikołów, mikołowski, śląskie\n\nLiczba pokoi\n4 pokoje\nCena za metr kwadratowy\n104 m²\nZobacz opis ogłoszenia\nDOMEX NIERUCHOMOŚCI\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/wolnostojaca-kamienica-w-blisko-centrum-sosnowca-ID4yU8T",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 20\n\n380 000 zł\n2375 zł/m²\n\nWolnostojąca kamienica w blisko centrum Sosnowca\n\nSielec, Sosnowiec, śląskie\n\nLiczba pokoi\n3 pokoje\nCena za metr kwadratowy\n160 m²\nZobacz opis ogłoszenia\nNIERUCHOMOŚCI RAFAŁ SŁOWICKI\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/dom-z-dusza-w-ciekawym-miejscu-nowy-bierun-ID4A3Om",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 20\n\n390 000 zł\n3900 zł/m²\n\nDom z duszą w ciekawym miejscu, Nowy Bieruń\n\nBieruń, bieruńsko-lędziński, śląskie\n\nLiczba pokoi\n6 pokoi\nCena za metr kwadratowy\n100 m²\nZobacz opis ogłoszenia\nNieruchomości Arka\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/negocjuj-cene-dom-szeregowy-srodkowy-segment-ID4AEm0",
+      "rawText": "Dodane 6 dni temu\n...\n...\n...\n...\n\n1 / 7\n\n390 000 zł\n5270 zł/m²\n\nNegocjuj cenę ! Dom Szeregowy. Środkowy segment\n\nŚródmieście, Bytom, śląskie\n\nLiczba pokoi\n3 pokoje\nCena za metr kwadratowy\n74 m²\nZobacz opis ogłoszenia\nSpektrum Nieruchomości Stanisław Czaczuń\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/dom-i-pomieszczenia-gospodarcze-idealny-pod-dzialalnosc-ID4Avfs",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 17\n\n395 000 zł\n3110 zł/m²\n\nDom i pomieszczenia gospodarcze - idealny pod działalność!\n\nul. Komuny Paryskiej, Zagórze Północ, Sosnowiec, śląskie\n\nLiczba pokoi\n4 pokoje\nCena za metr kwadratowy\n127 m²\nZobacz opis ogłoszenia\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/sprzedam-dom-z-obciazeniem-dozywocie-dzial-iii-kw-ID4Ajh1",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 20\n\n399 000 zł\n1596 zł/m²\n\nSprzedam dom z obciążeniem – dożywocie (Dział III KW)\n\nul. Tadeusza Rejtana, Stara Dąbrowa, Śródmieście, Dąbrowa Górnicza, śląskie\n\nLiczba pokoi\n5 pokoi\nCena za metr kwadratowy\n250 m²\nZobacz opis ogłoszenia\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/dom-ktory-posiada-2-niezalezne-kondygnacje-ID4kPwF",
+      "rawText": "...\n...\n...\n...\n...\n...\n\n1 / 9\n\n399 000 zł\n2242 zł/m²\n\nDOM, KTÓRY POSIADA 2-NIEZALEŻNE KONDYGNACJE\n\nPrzyjaźni, Piekary Śląskie, śląskie\n\nLiczba pokoi\n6 pokoi\nCena za metr kwadratowy\n178 m²\nZobacz opis ogłoszenia\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/idealny-dom-dla-rodziny-z-dziecmi-w-rogoznik-ID4AwWk",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 17\n\n399 000 zł\n4433 zł/m²\n\nIdealny dom dla rodziny z dziećmi w Rogoźnik\n\nul. Kościuszki, Rogoźnik, Bobrowniki, będziński, śląskie\n\nLiczba pokoi\n3 pokoje\nCena za metr kwadratowy\n90 m²\nZobacz opis ogłoszenia\nOferta prywatna",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/lokal-mieszkalny-z-uslugami-ID4z7Ma",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 19\n\n399 000 zł\n2850 zł/m²\n\nLokal mieszkalny z usługami\n\nul. Piekarska, Śródmieście, Bytom, śląskie\n\nLiczba pokoi\n3 pokoje\nCena za metr kwadratowy\n140 m²\nZobacz opis ogłoszenia\nŚląsk i Nieruchomości Grupa Kluczewski\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/dom-lub-3-niezalezne-mieszkania-pod-wynajem-ID4zu1J",
+      "rawText": "...\n...\n\nChcesz dowiedzieć się więcej?\n\nSkontaktuj się z opiekunem ogłoszenia\n\nMarzena Zdeb\n\nOpiekun ogłoszenia\n\nSkontaktuj się\n\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 21\n\n400 000 zł\n1544 zł/m²\n\nDom lub 3 niezależne mieszkania pod wynajem!\n\nSzombierki, Bytom, śląskie\n\nLiczba pokoi\n6 pokoi\nCena za metr kwadratowy\n259 m²\nZobacz opis ogłoszenia\nZboralscy Group\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/syndyk-sprzeda-nieruchomosc-gruntowa-zabudowana-domem-jednorodzinnym-ID4AyKR",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 13\n\n415 800 zł\n2536 zł/m²\n\nSyndyk sprzeda nieruchomość gruntową zabudowaną domem jednorodzinnym\n\nul. Jana Kasprowicza, Mysłowice, śląskie\n\nCena za metr kwadratowy\n163.96 m²\nZobacz opis ogłoszenia\nOferta prywatna",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/atrakcyjny-dom-dwurodzinny-z-kameralna-dzialka-bo-ID4w7yj",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 20\n\n420 000 zł\n2877 zł/m²\n\nAtrakcyjny Dom Dwurodzinny Z Kameralną Działką! Bo\n\nBobrowniki, Bobrowniki, będziński, śląskie\n\nLiczba pokoi\n6 pokoi\nCena za metr kwadratowy\n146 m²\nZobacz opis ogłoszenia\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/kamienica-dom-1-mieszkanie-1-lokal-uslugowy-ID4Avi8",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 20\n\n429 000 zł\n4256 zł/m²\n\nKamienica / dom - 1 mieszkanie + 1 lokal usługowy\n\nBytomska, Czeladź, będziński, śląskie\n\nLiczba pokoi\n4 pokoje\nCena za metr kwadratowy\n100.79 m²\nZobacz opis ogłoszenia\nZnawcy Nieruchomości\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/dom-jednorodzinny-15-min-do-katowic-15-min-do-tychow-5-min-do-a4-ID4wHWt",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n\n1 / 10\n\n429 000 zł\n1128 zł/m²\n\nDom jednorodzinny 15 min do Katowic, 15 min do Tychów, 5 min do A4\n\nImielin, bieruńsko-lędziński, śląskie\n\nLiczba pokoi\n6 pokoi\nCena za metr kwadratowy\n380.33 m²\nZobacz opis ogłoszenia\nPodbite\nABC Nieruchomości Aneta Sobczak\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/sprzedam-dom-bedzin-grodziec-ID4zAVs",
+      "rawText": "435 000 zł\n6214 zł/m²\n\nSprzedam dom Będzin Grodziec\n\nBędzin, będziński, śląskie\n\nLiczba pokoi\n3 pokoje\nCena za metr kwadratowy\n70 m²\nZobacz opis ogłoszenia\nPodbite\nOferta prywatna",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/dom-na-sprzedaz-czeladz-piaski-ID4Asni",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 20\n\n439 000 zł\n3136 zł/m²\n\nDom na sprzedaż Czeladź Piaski\n\nul. Daleka, Czeladź, będziński, śląskie\n\nLiczba pokoi\n4 pokoje\nCena za metr kwadratowy\n140 m²\nZobacz opis ogłoszenia\nOferta prywatna",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/bardzo-dobra-lokalizacja-ID4s2f6",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 15\n\n440 000 zł\n6886 zł/m²\n\nBardzo dobra lokalizacja !!!\n\nul. Rzeczna, Przełajka, Siemianowice Śląskie, śląskie\n\nCena za metr kwadratowy\n63.9 m²\nZobacz opis ogłoszenia\nPodbite\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/okazja-dom-w-atrakcyjnej-lokalizacji-ID4ygQm",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 19\n\n440 000 zł\n1100 zł/m²\n\nOkazja! Dom w atrakcyjnej lokalizacji\n\nJana III Sobieskiego, Wojkowice, będziński, śląskie\n\nLiczba pokoi\n6 pokoi\nCena za metr kwadratowy\n400 m²\nZobacz opis ogłoszenia\nSIEMION.PL Dariusz Pawełczyk\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/bezczynszowe-apartamenty-z-ogrodem-ID4qoIo",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 19\n\n449 000 zł\n7891 zł/m²\n\nBezczynszowe Apartamenty z ogrodem.\n\nul. Żniwna, Przełajka, Siemianowice Śląskie, śląskie\n\nCena za metr kwadratowy\n56.9 m²\nZobacz opis ogłoszenia\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/dom-wolnostojacy-imielin-ul-hallea-dzialka-2380-m2-ID4Aqo7",
+      "rawText": "...\n...\n...\n\n1 / 6\n\n449 000 zł\n1919 zł/m²\n\nDom wolnostojacy Imielin ul. Hallea działka 2380 m2\n\nul. Józefa Hallera, Imielin, bieruńsko-lędziński, śląskie\n\nLiczba pokoi\n6 pokoi\nCena za metr kwadratowy\n234 m²\nZobacz opis ogłoszenia\nABC Nieruchomości Aneta Sobczak\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/dom-wolnostojacy-na-sprzedaz-w-jaworznie-bez-prowizji-ID4zBJk",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 19\n\n449 000 zł\n3207 zł/m²\n\nDom wolnostojący na sprzedaż w Jaworznie! Bez Prowizji\n\nul. Henryka Sucharskiego, Jaworzno, śląskie\n\nCena za metr kwadratowy\n140 m²\nZobacz opis ogłoszenia\nPodbite\nPRZEAGENTKA MARZENA PIECH\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/nowa-inwestycja-domy-z-garazem-super-oferta-ID4vAOh",
+      "rawText": "...\n...\n...\n...\n...\n\n1 / 8\n\n449 000 zł\n3592 zł/m²\n\nNowa inwestycja! Domy Z Garażem! Super Oferta!\n\nJęzor, Sosnowiec, śląskie\n\nLiczba pokoi\n5 pokoi\nCena za metr kwadratowy\n125 m²\nZobacz opis ogłoszenia\nPodbite\nBIURO NIERUCHOMOŚCI OSIEDLE\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/dom-95-m-gostyn-ID4Aoxm",
+      "rawText": "...\n...\n\n1 / 5\n\n450 000 zł\n4737 zł/m²\n\nDom, 95 m², Gostyń\n\nGostyń, Wyry, mikołowski, śląskie\n\nLiczba pokoi\n3 pokoje\nCena za metr kwadratowy\n95 m²\nZobacz opis ogłoszenia\nPH Romeks Chruścicki Romuald\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/budynek-mieszkalno-uslugowy-ID4AnmO",
+      "rawText": "...\n\n1 / 4\n\n450 000 zł\n2778 zł/m²\n\nBudynek Mieszkalno-Usługowy\n\nOsiedle Barbara, Tychy, śląskie\n\nLiczba pokoi\n6 pokoi\nCena za metr kwadratowy\n162 m²\nZobacz opis ogłoszenia\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/dom-100-m-katowice-ID4AiWQ",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n\n1 / 10\n\n450 000 zł\n4500 zł/m²\n\nDom, 100 m², Katowice\n\nPiotrowice-Ochojec, Katowice, śląskie\n\nLiczba pokoi\n4 pokoje\nCena za metr kwadratowy\n100 m²\nZobacz opis ogłoszenia\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/sprzedam-361-m2-w-kamienicy-ruda-slaska-ID4AamO",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 11\n\n459 000 zł\n1271 zł/m²\n\nSprzedam 361 m2 w kamienicy Ruda Śląska\n\nul. Wawrzyna Kałusa, Wirek, Ruda Śląska, śląskie\n\nLiczba pokoi\n10+ pokoi\nCena za metr kwadratowy\n361.13 m²\nZobacz opis ogłoszenia\nOferta prywatna",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/hpr/pl/oferta/dom-ul-traugutta-41-200-sosnowiec-ID4AxwT",
+      "rawText": "180 000 zł1279 zł/m²Dom: ul. Traugutta, 41-200 Sosnowiecul. Romualda Traugutta, Dańdówka, Sosnowiec, śląskieLiczba pokoi4 pokojeCena za metr kwadratowy140.7 m²Zobacz opis ogłoszeniaBiuro nieruchomości",
+      "title": "Dom: ul. Traugutta, 41-200 Sosnowiec"
+    }
+  ]
+}

@@ -1,0 +1,211 @@
+{
+  "meta": {
+    "cityKey": "katowice",
+    "segment": "flat-rent",
+    "scrapedAt": "2026-03-30T17:18:06.765Z",
+    "url": "https://www.otodom.pl/pl/wyniki/wynajem/mieszkanie/slaskie/katowice/katowice/katowice?ownerTypeSingleSelect=ALL&distanceRadius=10&by=PRICE&direction=ASC",
+    "pageCount": 1
+  },
+  "listings": [
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/komfortowe-pelne-wyposazenie-2-pok-nova-srodula-35-2-m2-ID4AIlw",
+      "rawText": "Dodane wczoraj\n\n1 / 16\n\n2100 zł\n+ czynsz: 500 zł/miesiąc\n\nKomfortowe, pełne wyposażenie, 2 pok. |Nova Środula| 35,2 m2\n\nul. Marii Konopnickiej, Środula, Sosnowiec, śląskie\n\nLiczba pokoi\n2 pokoje\nCena za metr kwadratowy\n35.2 m²\nPiętro\n4 piętro\nZobacz opis ogłoszenia\nOferta prywatna",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/dwupokojowe-mieszkanie-z-tarasem-na-wynajem-ID4AEkL",
+      "rawText": "Dodane 6 dni temu\n\n1 / 11\n\n2599 zł\n+ czynsz: 392 zł/miesiąc\n\nDwupokojowe mieszkanie z tarasem na wynajem!\n\nul. Przemysłowa, Śródmieście, Katowice, śląskie\n\nLiczba pokoi\n2 pokoje\nCena za metr kwadratowy\n39.22 m²\nPiętro\n3 piętro\nZobacz opis ogłoszenia\nOferta prywatna",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/mieszkania-2-pokojowe-z-klimatyzacja-ligota-katowice-ID4AG1N",
+      "rawText": "Dodane 4 dni temu\n\n1 / 20\n\n2700 zł\n96 zł/m²\n\nMIESZKANIA 2-POKOJOWE Z KLIMATYZACJĄ LIGOTA - KATOWICE\n\nul. Kijowska 87, Ligota-Panewniki, Katowice, śląskie\n\nLiczba pokoi\n2 pokoje\nCena za metr kwadratowy\n28 m²\nPiętro\n1 piętro\nZobacz opis ogłoszenia\nOferta prywatna",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/mieszkanie-za-remont-ID4AsXc",
+      "rawText": "1 / 3\n\n478 zł\n14 zł/m²\n\nMIESZKANIE ZA REMONT\n\nul. Bruno Żogały, Bogucice, Katowice, śląskie\n\nLiczba pokoi\n2 pokoje\nCena za metr kwadratowy\n34.84 m²\nPiętro\n2 piętro\nZobacz opis ogłoszenia\nŚląsko-Dąbrowska Spółka Mieszkaniowa Sp. z o..o.\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/mieszkanie-za-remont-ID4Aswk",
+      "rawText": "...\n\n1 / 4\n\n501 zł\n13 zł/m²\n\nMIESZKANIE ZA REMONT\n\nul. Adama Mickiewicza, Świętochłowice, śląskie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n37.63 m²\nPiętro\n1 piętro\nZobacz opis ogłoszenia\nŚląsko-Dąbrowska Spółka Mieszkaniowa Sp. z o..o.\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/mieszkanie-za-remont-ID4AsSS",
+      "rawText": "...\n\n1 / 4\n\n522 zł\n14 zł/m²\n\nMIESZKANIE ZA REMONT\n\nul. Stefana Czarnieckiego, Zawodzie, Katowice, śląskie\n\nLiczba pokoi\n2 pokoje\nCena za metr kwadratowy\n38.06 m²\nPiętro\nparter\nZobacz opis ogłoszenia\nŚląsko-Dąbrowska Spółka Mieszkaniowa Sp. z o..o.\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/mieszkanie-za-remont-ID4AsGg",
+      "rawText": "...\n\n1 / 4\n\n554,50 zł\n14 zł/m²\n\nMIESZKANIE ZA REMONT\n\nul. Michała Wolskiego, Załęże, Katowice, śląskie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n39.89 m²\nPiętro\n3 piętro\nZobacz opis ogłoszenia\nŚląsko-Dąbrowska Spółka Mieszkaniowa Sp. z o..o.\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/mieszkanie-za-remont-ID4AsPV",
+      "rawText": "...\n...\n\n1 / 5\n\n641 zł\n14 zł/m²\n\nMIESZKANIE ZA REMONT\n\nul. Lisa, Załęże, Katowice, śląskie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n45.1 m²\nPiętro\n2 piętro\nZobacz opis ogłoszenia\nŚląsko-Dąbrowska Spółka Mieszkaniowa Sp. z o..o.\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/kawalerka-mieszkanie-25m2-chorzow-batory-ID45Kpc",
+      "rawText": "...\n...\n...\n...\n\n1 / 7\n\n650 zł\n26 zł/m²\n\nKawalerka Mieszkanie 25m2 Chorzów Batory\n\nChorzów Batory, Chorzów, śląskie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n25 m²\nPiętro\n3 piętro\nZobacz opis ogłoszenia\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/wynajem-mieszkanie-1-pokojowe-katowice-ID4ABgh",
+      "rawText": "...\n\n1 / 4\n\n664,29 zł\n33 zł/m²\n\nWynajem | Mieszkanie 1 pokojowe | Katowice\n\nRolna, Załęska Hałda-Brynów, Katowice, śląskie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n20.29 m²\nPiętro\n2 piętro\nZobacz opis ogłoszenia\nPoczta Polska S.A.\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/mieszkanie-na-wynajem-ID4zbBr",
+      "rawText": "...\n...\n\n1 / 5\n\n750 zł\n33 zł/m²\n\nMieszkanie na wynajem\n\nNarutowicza, Czeladź, będziński, śląskie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n23 m²\nPiętro\n1 piętro\nZobacz opis ogłoszenia\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/mieszkanie-dla-pracownikow-68-osob-sosnowiec-parking-media-w-cenie-ID4AkHe",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 14\n\n750 zł\n+ czynsz: 0 zł/miesiąc\n\nMieszkanie dla pracowników 6–8 osób Sosnowiec Parking Media w cenie\n\nNiwka, Sosnowiec, śląskie\n\nLiczba pokoi\n3 pokoje\nCena za metr kwadratowy\n60 m²\nPiętro\n2 piętro\nZobacz opis ogłoszenia\nPodbite\nOferta prywatna",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/kwatera-pracownicza-sosnowiec-sielec-po-remoncie-ID4zspw",
+      "rawText": "...\n...\n...\n...\n...\n...\n\n1 / 9\n\n750 zł\n14 zł/m²\n\nKwatera Pracownicza Sosnowiec Sielec po remoncie\n\nul. Zamkowa, Sielec, Sosnowiec, śląskie\n\nLiczba pokoi\n3 pokoje\nCena za metr kwadratowy\n54 m²\nZobacz opis ogłoszenia\nPodbite\nKachel Nieruchomości Sp z o.o.\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/sosnowiec-pogon-po-remoncie-stud-prac-750-zl-os-z-mediami-ID4yBSf",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 14\n\n750 zł\n+ czynsz: 0 zł/miesiąc\n\nSosnowiec Pogoń | Po remoncie | Stud./prac. | 750 zł/os. z mediami\n\nul. Słona, Pogoń, Sosnowiec, śląskie\n\nLiczba pokoi\n2 pokoje\nCena za metr kwadratowy\n40 m²\nPiętro\n1 piętro\nZobacz opis ogłoszenia\nPodbite\nOferta prywatna",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/mieszkanie-kawalerka-do-wynajecia-w-chorzowie-ID4Amkt",
+      "rawText": "1 / 3\n\n800 zł\n22 zł/m²\n\nMieszkanie kawalerka do wynajęcia w Chorzowie\n\nul. Krzyżowa, Chorzów II, Chorzów, śląskie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n36 m²\nPiętro\n2 piętro\nZobacz opis ogłoszenia\nOferta prywatna",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/mieszkanie-w-centrum-miasta-ID4wStM",
+      "rawText": "...\n...\n...\n\n1 / 6\n\n800 zł\n20 zł/m²\n\nmieszkanie w centrum miasta\n\nDąbrowa Górnicza, śląskie\n\nLiczba pokoi\n2 pokoje\nCena za metr kwadratowy\n40 m²\nPiętro\n1 piętro\nZobacz opis ogłoszenia\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/kwatery-pracownicze-800-os-pokoje-dla-pracownikow-noclegi-dla-firm-ID4AnPD",
+      "rawText": "...\n...\n\n1 / 5\n\n800 zł\n+ czynsz: 0 zł/miesiąc\n\nKwatery pracownicze 800/os. Pokoje dla pracowników. Noclegi dla firm\n\nul. Henryka Rodakowskiego, Osiedle Regina, Tychy, śląskie\n\nLiczba pokoi\n3 pokoje\nCena za metr kwadratowy\n60 m²\nPiętro\n2 piętro\nZobacz opis ogłoszenia\nPodbite\nBarciccy sp. z o.o.\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/male-mieszkano-bardzo-tanio-blisko-centrum-i-ue-ID4AnMj",
+      "rawText": "...\n...\n...\n...\n...\n\n1 / 8\n\n800 zł\n+ czynsz: 300 zł/miesiąc\n\nMałe mieszkano bardzo tanio blisko centrum i UE\n\n1 Maja, Zawodzie, Katowice, śląskie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n15 m²\nPiętro\npoddasze\nZobacz opis ogłoszenia\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/kawalerka-7-min-do-katowic-do-wprowadzenia-ID4tLm1",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 15\n\n800 zł\n+ czynsz: 0 zł/miesiąc\n\nKawalerka, 7 min. do Katowic, do wprowadzenia\n\nWiktora Polaka, Świętochłowice, śląskie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n36.62 m²\nPiętro\n2 piętro\nZobacz opis ogłoszenia\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/tylko-dla-studentow-ID4xIw8",
+      "rawText": "...\n...\n...\n...\n...\n...\n\n1 / 9\n\n800 zł\n+ czynsz: 100 zł/miesiąc\n\ntylko dla studentów\n\nul. Legionów, Sielec, Sosnowiec, śląskie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n10 m²\nPiętro\n1 piętro\nZobacz opis ogłoszenia\nPodbite\nOferta prywatna",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/nowoczesny-pokoj-na-os-paderewskiego-w-katowicach-ID4rC2Y",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 12\n\n850 zł\n+ czynsz: 365 zł/miesiąc\n\nNowoczesny pokój na os Paderewskiego w Katowicach\n\nOsiedle Paderewskiego-Muchowiec, Katowice, śląskie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n12 m²\nPiętro\n6 piętro\nZobacz opis ogłoszenia\nPodbite\nZuzanna\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/duza-kawalerka-40m2-chorzow-batory-parter-16-lipca-ID4wiaR",
+      "rawText": "...\n...\n...\n...\n\n1 / 7\n\n850 zł\n22 zł/m²\n\nDuża kawalerka 40m2 Chorzów Batory parter 16 Lipca\n\nChorzów Batory, Chorzów, śląskie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n38 m²\nPiętro\nparter\nZobacz opis ogłoszenia\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/kawalerka-26m2-chorzow-klima-klimzowiec-park-ID4i17Z",
+      "rawText": "...\n...\n...\n...\n\n1 / 7\n\n890 zł\n+ czynsz: 0 zł/miesiąc\n\nKawalerka 26m2 Chorzów Klima Klimzowiec Park\n\nKlimzowiec, Centrum, Chorzów, śląskie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n26 m²\nPiętro\nparter\nZobacz opis ogłoszenia\nPodbite\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/mieszkanie-za-1000-zl-m-c-bierun-ul-chemikow-ID4ruFZ",
+      "rawText": "...\n\n1 / 4\n\n900 zł\n46 zł/m²\n\nMieszkanie za 1000,-zł/m-c. Bieruń, ul. Chemików\n\nBieruń, bieruńsko-lędziński, śląskie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n19.6 m²\nPiętro\nparter\nZobacz opis ogłoszenia\nPH Romeks Chruścicki Romuald\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/przytulny-pokoj-w-katowicach-bez-prowizji-ID4u7f8",
+      "rawText": "...\n...\n...\n\n1 / 6\n\n900 zł\n+ czynsz: 400 zł/miesiąc\n\nPrzytulny pokój w Katowicach BEZ PROWIZJI\n\nMikołowska, Śródmieście, Katowice, śląskie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n14 m²\nPiętro\n1 piętro\nZobacz opis ogłoszenia\nPodbite\nOferta prywatna",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/male-mieszkano-bardzo-tanio-blisko-centrum-i-ue-ID4Ax3j",
+      "rawText": "...\n...\n...\n...\n...\n\n1 / 8\n\n900 zł\n+ czynsz: 300 zł/miesiąc\n\nMałe mieszkano bardzo tanio blisko centrum i UE\n\n1 Maja, Zawodzie, Katowice, śląskie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n15 m²\nPiętro\n2 piętro\nZobacz opis ogłoszenia\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/kawalerka-w-centrum-umeblowana-bogedaina-ID4rHKt",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 13\n\n900 zł\n53 zł/m²\n\nKawalerka w centrum umeblowana , Bogedaina\n\nks. bp. Bernarda Bogedaina, Centrum, Chorzów, śląskie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n17 m²\nPiętro\nparter\nZobacz opis ogłoszenia\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/atrakcyjne-2-pokoje-niedurnego-scisle-centrum-40m2-ID4A9h6",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 14\n\n900 zł\n+ czynsz: 535 zł/miesiąc\n\nAtrakcyjne 2 pokoje Niedurnego ścisłe centrum 40m2\n\nNiedurnego, Nowy Bytom, Ruda Śląska, śląskie\n\nLiczba pokoi\n2 pokoje\nCena za metr kwadratowy\n40 m²\nPiętro\n6 piętro\nZobacz opis ogłoszenia\nPodbite\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/duza-kawalerka-47-m2-chorzow-batory-ID4AHCw",
+      "rawText": "Dodane 3 dni temu\n\n1 / 2\n\n900 zł\n+ czynsz: 1 zł/miesiąc\n\nDuża kawalerka, 47 m2 - Chorzów Batory\n\nul. Armii Krajowej, Chorzów Batory, Chorzów, śląskie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n47 m²\nPiętro\nparter\nZobacz opis ogłoszenia\nKsiężyk&Podzimska s.c.\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/mikrokawalerka-do-wynajecia-od-zaraz-ID4AnWQ",
+      "rawText": "...\n...\n\nChcesz dowiedzieć się więcej?\n\nSkontaktuj się z opiekunem ogłoszenia\n\nAlicja Pietras\n\nOpiekun ogłoszenia\n\nSkontaktuj się\n\n1 / 6\n\n950 zł\n+ czynsz: 0 zł/miesiąc\n\nMikrokawalerka do wynajęcia - od zaraz !\n\nLipowa, Dańdówka, Sosnowiec, śląskie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n15 m²\nPiętro\n1 piętro\nZobacz opis ogłoszenia\n3PIĘTRO Nieruchomości\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/wygodny-pokoj-katowice-ligota-blisko-sum-ID4Aomk",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 15\n\n950 zł\n+ czynsz: 300 zł/miesiąc\n\nWygodny pokój Katowice Ligota blisko ŚUM\n\nZielonogórska, Ligota-Panewniki, Katowice, śląskie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n10 m²\nPiętro\n2 piętro\nZobacz opis ogłoszenia\nŚląskie Centrum Nieruchomości Sp. z o.o.\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/kawalerka-na-poddaszu-w-centrum-bytomia-9b-ID4Aq4A",
+      "rawText": "...\n...\n...\n...\n...\n\n1 / 8\n\n950 zł\n53 zł/m²\n\nKawalerka na poddaszu w Centrum Bytomia | 9B\n\nul. marsz. Józefa Piłsudskiego, Śródmieście, Bytom, śląskie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n17.83 m²\nPiętro\npoddasze\nZobacz opis ogłoszenia\nPodbite\nAdministrator s.c.\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/nowoczesna-kawalerka-20m2-ogrzewanie-miejskie-ID4zMor",
+      "rawText": "950 zł\n+ czynsz: 320 zł/miesiąc\n\nNowoczesna kawalerka 20m2. Ogrzewanie miejskie.\n\nRozbark, Bytom, śląskie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n20.1 m²\nPiętro\n2 piętro\nZobacz opis ogłoszenia\nPodbite\nCentrum Nieruchomości Prestige\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/najtansza-kawalerka-w-rudzie-slaskiej-halemba-do-wynajecia-ID4Av9u",
+      "rawText": "...\n...\n...\n...\n...\n\n1 / 8\n\n950 zł\n+ czynsz: 350 zł/miesiąc\n\nNajtańsza kawalerka w Rudzie Śląskiej Halemba do wynajęcia!\n\nul. ks. Pawła Lexa, Halemba, Ruda Śląska, śląskie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n34 m²\nPiętro\n3 piętro\nZobacz opis ogłoszenia\nOferta prywatna",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/atrakcyjne-m2-z-wyposazeniem-blok-przy-lesie-ID4A456",
+      "rawText": "...\n...\n\nChcesz dowiedzieć się więcej?\n\nSkontaktuj się z opiekunem ogłoszenia\n\nmoje M - Dobre Biuro Nieruchomości - Aleksandra Kaiser\n\nOpiekun ogłoszenia\n\nSkontaktuj się\n\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 14\n\n990 zł\n+ czynsz: 382 zł/miesiąc\n\nAtrakcyjne M2 z wyposażeniem! Blok przy lesie!\n\nul. Energetyków, Halemba, Ruda Śląska, śląskie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n26 m²\nPiętro\n3 piętro\nZobacz opis ogłoszenia\nPodbite\nmoje M - Dobre Biuro Nieruchomości - Aleksandra Kaiser\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/duza-kawalerka-chorzow-centrum-chrobrego-klima-ID47cHY",
+      "rawText": "...\n...\n...\n\n1 / 6\n\n990 zł\n+ czynsz: 0 zł/miesiąc\n\nDuża kawalerka Chorzów Centrum! Chrobrego Klima\n\nCentrum, Chorzów, śląskie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n40 m²\nPiętro\n4 piętro\nZobacz opis ogłoszenia\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/duza-kawalerka-w-chorzowie-centrum-klimatyzator-ID46yav",
+      "rawText": "...\n...\n...\n...\n...\n\n1 / 8\n\n990 zł\n25 zł/m²\n\nDuża Kawalerka w Chorzowie Centrum Klimatyzator\n\nCentrum, Chorzów, śląskie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n40 m²\nPiętro\n4 piętro\nZobacz opis ogłoszenia\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/kawalerka-z-balkonem-na-wynajem-sosnowiec-ostrogorska-ID4AtJP",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n\n1 / 10\n\n999 zł\n+ czynsz: 600 zł/miesiąc\n\nKawalerka z balkonem na wynajem Sosnowiec Ostrogórska\n\nul. Ostrogórska, Centrum / Śródmieście, Sosnowiec, śląskie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n22.7 m²\nPiętro\n10+ piętro\nZobacz opis ogłoszenia\nProstokąt Nieruchomości\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/super-kawaleka-nikiszowec-ID49ydd",
+      "rawText": "...\n...\n...\n\n1 / 6\n\n999 zł\n+ czynsz: 600 zł/miesiąc\n\nsuper kawaleka Nikiszowec\n\nul. Oswobodzenia, Janów-Nikiszowiec, Katowice, śląskie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n36 m²\nPiętro\n2 piętro\nZobacz opis ogłoszenia\nOferta prywatna",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/hpr/pl/oferta/mieszkanie-za-remont-ID4AsXc",
+      "rawText": "478 zł14 zł/m²MIESZKANIE ZA REMONTul. Bruno Żogały, Bogucice, Katowice, śląskieLiczba pokoi2 pokojeCena za metr kwadratowy34.84 m²Piętro2 piętroZobacz opis ogłoszeniaŚląsko-Dąbrowska Spółka Mieszkaniowa Sp. z o..o.Biuro nieruchomości",
+      "title": "MIESZKANIE ZA REMONT"
+    }
+  ]
+}

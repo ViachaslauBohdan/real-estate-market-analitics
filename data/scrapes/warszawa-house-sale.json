@@ -1,0 +1,181 @@
+{
+  "meta": {
+    "cityKey": "warszawa",
+    "segment": "house-sale",
+    "scrapedAt": "2026-03-30T17:13:35.130Z",
+    "url": "https://www.otodom.pl/pl/wyniki/sprzedaz/dom/mazowieckie/warszawa/warszawa/warszawa?ownerTypeSingleSelect=ALL&distanceRadius=10&by=PRICE&direction=ASC",
+    "pageCount": 1
+  },
+  "listings": [
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/segment-na-kameralnym-osiedlu-duchnickie-zacisze-w-duchnicach-ID4AITQ",
+      "rawText": "Dodane dzisiaj\n\n1 / 20\n\n919 000 zł\n7352 zł/m²\n\nSegment na kameralnym osiedlu \"Duchnickie Zacisze\" w Duchnicach\n\nul. Duchnicka, Duchnice, Ożarów Mazowiecki, warszawski zachodni, mazowieckie\n\nLiczba pokoi\n4 pokoje\nCena za metr kwadratowy\n125 m²\nZobacz opis ogłoszenia\nOferta prywatna",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/jozefoslaw-dom-124-m2-tuz-przy-parku-nivea-ID4vSD9",
+      "rawText": "1 / 4\n\n1 297 020,59 zł\n10 459 zł/m²\n\nJÓZEFOSŁAW, DOM 124 M2, TUŻ PRZY PARKU NIVEA\n\nul. Słoneczny Sad, Józefosław, Piaseczno, piaseczyński, mazowieckie\n\nLiczba pokoi\n4 pokoje\nCena za metr kwadratowy\n124.01 m²\nZobacz opis ogłoszenia\nPodbite\nOferta prywatna",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/stare-babice-villa-z-poddaszem-i-ogrodkiem-w-wyjatkowej-lokalizacji-ID4zIPl",
+      "rawText": "1 / 9\n\n1 799 000 zł\n7998 zł/m²\n\nStare Babice - VILLA z poddaszem i ogrodkiem w wyjątkowej lokalizacji.\n\nul. Zielona, Stare Babice, Stare Babice, warszawski zachodni, mazowieckie\n\nLiczba pokoi\n6 pokoi\nCena za metr kwadratowy\n224.94 m²\nZobacz opis ogłoszenia\nPodbite\nOferta prywatna",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/konkurs-ofert-udzial-1-6-ID4AJ55",
+      "rawText": "Dodane dzisiaj\n...\n...\n...\n...\n...\n...\n\n1 / 9\n\n80 000 zł\n167 zł/m²\n\nKonkurs ofert - udział 1/6\n\nBrzozowa, Łomianki, Łomianki, warszawski zachodni, mazowieckie\n\nLiczba pokoi\n6 pokoi\nCena za metr kwadratowy\n480 m²\nZobacz opis ogłoszenia\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/dom-pokazowy-na-sprzedaz-ID4AJ0h",
+      "rawText": "Dodane dzisiaj\n...\n...\n...\n...\n...\n...\n...\n\n1 / 10\n\n99 000 zł\n8250 zł/m²\n\nDom Pokazowy na SPRZEDAŻ\n\nFalenty, Raszyn, pruszkowski, mazowieckie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n12 m²\nZobacz opis ogłoszenia\nNowa House\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/dom-na-dzialce-rod-ID4AEHW",
+      "rawText": "Dodane 6 dni temu\n...\n...\n...\n...\n...\n...\n...\n\n1 / 10\n\n130 000 zł\n5200 zł/m²\n\nDom na działce Rod\n\nZacisze, Targówek, Warszawa, mazowieckie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n25 m²\nZobacz opis ogłoszenia\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/dom-pokazowy-na-sprzedaz-ID4AJ0o",
+      "rawText": "Dodane dzisiaj\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 14\n\n169 000 zł\n4829 zł/m²\n\nDom Pokazowy na SPRZEDAŻ\n\nFalenty, Raszyn, pruszkowski, mazowieckie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n35 m²\nZobacz opis ogłoszenia\nNowa House\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/caloroczny-domek-drewniany-na-dzialce-rod-komorow-pelne-wyposazenie-ID4zqg7",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 12\n\n195 000 zł\n2786 zł/m²\n\nCałoroczny domek drewniany na działce ROD – Komorów, pełne wyposażenie\n\nul. Turystyczna, Komorów, Michałowice, pruszkowski, mazowieckie\n\nLiczba pokoi\n4 pokoje\nCena za metr kwadratowy\n70 m²\nZobacz opis ogłoszenia\nOferta prywatna",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/domek-rekreacyjny-na-sprzedaz-rod-generalska-ul-bystra-warszawa-ID4y21F",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n\n1 / 10\n\n195 000 zł\n2786 zł/m²\n\nDomek rekreacyjny na sprzedaż – ROD Generalska, ul. Bystra, Warszawa\n\nul. Bystra, Zacisze, Targówek, Warszawa, mazowieckie\n\nLiczba pokoi\n2 pokoje\nCena za metr kwadratowy\n70 m²\nZobacz opis ogłoszenia\nOferta prywatna",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/dom-w-wolominie-rowniez-pod-dzialalnosc-ID4y3HP",
+      "rawText": "...\n...\n\n1 / 5\n\n229 000 zł\n5326 zł/m²\n\nDom w Wołominie również pod działalność\n\nWołomin, Wołomin, wołomiński, mazowieckie\n\nLiczba pokoi\n2 pokoje\nCena za metr kwadratowy\n43 m²\nZobacz opis ogłoszenia\nPodbite\nLIDIA SERAFIŃSKA\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/dom-parterowy-cala-polska-ID4AkPW",
+      "rawText": "...\n...\n...\n\n1 / 6\n\n249 000 zł\n4446 zł/m²\n\nDom Parterowy Cała Polska\n\nŚródmieście Północne, Śródmieście, Warszawa, mazowieckie\n\nLiczba pokoi\n3 pokoje\nCena za metr kwadratowy\n56 m²\nZobacz opis ogłoszenia\nOferta prywatna",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/dom-jednorodzinny-ID4AF6O",
+      "rawText": "Dodane 5 dni temu\n\n1 / 2\n\n297 000 zł\n1 zł/m²\n\nDom jednorodzinny\n\nHenryka Sienkiewicza, Józefów, Nieporęt, legionowski, mazowieckie\n\nLiczba pokoi\n6 pokoi\nCena za metr kwadratowy\n210000 m²\nZobacz opis ogłoszenia\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/dom-kontenerowy-lub-biuro-zakup-bez-dzialki-mont-ID4vZll",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 18\n\n299 900 zł\n2829 zł/m²\n\nDom kontenerowy lub biuro. Zakup bez dzialki. Mont\n\nWieliszew, Wieliszew, legionowski, mazowieckie\n\nLiczba pokoi\n3 pokoje\nCena za metr kwadratowy\n106 m²\nZobacz opis ogłoszenia\nPodbite\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/wolnostojacy-dom-z-basenem-na-pradze-poludnie-ID4AvxV",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 14\n\n330 000 zł\n4714 zł/m²\n\nWolnostojący dom z basenem na Pradze-Południe\n\nal. Aleja Jerzego Waszyngtona, Grochów, Praga-Południe, Warszawa, mazowieckie\n\nLiczba pokoi\n3 pokoje\nCena za metr kwadratowy\n70 m²\nZobacz opis ogłoszenia\nOferta prywatna",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/nowy-dom-caloroczny-zabki-dzialka-rod-ID4zs0f",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 13\n\n430 000 zł\n7818 zł/m²\n\nNowy dom całoroczny Ząbki działka ROD\n\nul. Skrajna, Ząbki, wołomiński, mazowieckie\n\nLiczba pokoi\n2 pokoje\nCena za metr kwadratowy\n55 m²\nZobacz opis ogłoszenia\nPodbite\nOferta prywatna",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/nowa-cena-dom-w-zabudowie-blizniaczej-najlepsza-ID4zXFN",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n\n1 / 10\n\n440 000 zł\n9362 zł/m²\n\nNowa cena. Dom w zabudowie bliźniaczej. Najlepsza\n\nWieliszew, Wieliszew, legionowski, mazowieckie\n\nLiczba pokoi\n2 pokoje\nCena za metr kwadratowy\n47 m²\nZobacz opis ogłoszenia\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/kobylka-50-51-m-parter-z-ogrodkiem-2-miejsca-postojowe-ID4A9OB",
+      "rawText": "...\n...\n\nChcesz dowiedzieć się więcej?\n\nSkontaktuj się z opiekunem ogłoszenia\n\nAleksandra Sasin\n\nOpiekun ogłoszenia\n\nSkontaktuj się\n\n...\n\n1 / 7\n\n479 000 zł\n9483 zł/m²\n\nKobyłka – 50,51 m² parter z ogródkiem + 2 miejsca postojowe\n\nul. Adama Mickiewicza, Kobyłka, wołomiński, mazowieckie\n\nLiczba pokoi\n3 pokoje\nCena za metr kwadratowy\n50.51 m²\nZobacz opis ogłoszenia\nAleksandra Sasin\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/osiedle-stokrotki-ID4yUpI",
+      "rawText": "W tej inwestycji znajdziesz ogłoszenia, spełniające Twoje kryteria\nW budowie\n\nChcesz dowiedzieć się więcej?\n\nSkontaktuj się z opiekunem ogłoszenia\n\nBiuro Sprzedaży\n\nOpiekun ogłoszenia\n\nSkontaktuj się\n\n1 / 6\n\nOsiedle Stokrotki\n\nul. Nadziei, Boryszew, Wiązowna, otwocki, mazowieckie\n\nod 7826 zł/m²\nSzacowana realizacja inwestycji\n3 kwartał 2027\nLiczba pokoi\n3-5 pokoi\nCena za metr kwadratowy\n60-72 m²\nZobacz opis ogłoszenia\nPodbite\nNovisa Development\nDeweloper\n\n3-pokojowy dom 62m2 + ogródek Bez Pośredników\n\n499 000 zł\n8010 zł/m²\nLiczba pokoi\n3 pokoje\nCena za metr kwadratowy\n62.3 m²\n\n3-pokojowy dom 62m2 + ogródek Bezpośrednio\n\n499 000 zł\n8010 zł/m²\nLiczba pokoi\n3 pokoje\nCena za metr kwadratowy\n62.3 m²\n\n3-pokojowy dom 62m2 + ogródek Bezpośrednio\n\n499 000 zł\n8010 zł/m²\nLiczba pokoi\n3 pokoje\nCena za metr kwadratowy\n62.3 m²\n\n3-pokojowy dom 60m2 + ogródek Bez Pośredników\n\n499 000 zł\n8225 zł/m²\nLiczba pokoi\n3 pokoje\nCena za metr kwadratowy\n60.67 m²\nStrona 1 z 3\nW tej inwestycji znajduje się więcej ogłoszeń\nSprawdź wszystkie ogłoszenia",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/3-pokojowy-dom-62m2-ogrodek-bez-posrednikow-ID4A6F7",
+      "rawText": "W tej inwestycji znajdziesz ogłoszenia, spełniające Twoje kryteria\nW budowie\n\nChcesz dowiedzieć się więcej?\n\nSkontaktuj się z opiekunem ogłoszenia\n\nBiuro Sprzedaży\n\nOpiekun ogłoszenia\n\nSkontaktuj się\n\n1 / 6\n\nOsiedle Stokrotki\n\nul. Nadziei, Boryszew, Wiązowna, otwocki, mazowieckie\n\nod 7826 zł/m²\nSzacowana realizacja inwestycji\n3 kwartał 2027\nLiczba pokoi\n3-5 pokoi\nCena za metr kwadratowy\n60-72 m²\nZobacz opis ogłoszenia\nPodbite\nNovisa Development\nDeweloper\n\n3-pokojowy dom 62m2 + ogródek Bez Pośredników\n\n499 000 zł\n8010 zł/m²\nLiczba pokoi\n3 pokoje\nCena za metr kwadratowy\n62.3 m²\n\n3-pokojowy dom 62m2 + ogródek Bezpośrednio\n\n499 000 zł\n8010 zł/m²\nLiczba pokoi\n3 pokoje\nCena za metr kwadratowy\n62.3 m²\n\n3-pokojowy dom 62m2 + ogródek Bezpośrednio\n\n499 000 zł\n8010 zł/m²\nLiczba pokoi\n3 pokoje\nCena za metr kwadratowy\n62.3 m²\n\n3-pokojowy dom 60m2 + ogródek Bez Pośredników\n\n499 000 zł\n8225 zł/m²\nLiczba pokoi\n3 pokoje\nCena za metr kwadratowy\n60.67 m²\nStrona 1 z 3\nW tej inwestycji znajduje się więcej ogłoszeń\nSprawdź wszystkie ogłoszenia",
+      "title": "3-pokojowy dom 62m2 + ogródek Bez Pośredników"
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/3-pokojowy-dom-62m2-ogrodek-bezposrednio-ID4A6F6",
+      "rawText": "W tej inwestycji znajdziesz ogłoszenia, spełniające Twoje kryteria\nW budowie\n\nChcesz dowiedzieć się więcej?\n\nSkontaktuj się z opiekunem ogłoszenia\n\nBiuro Sprzedaży\n\nOpiekun ogłoszenia\n\nSkontaktuj się\n\n1 / 6\n\nOsiedle Stokrotki\n\nul. Nadziei, Boryszew, Wiązowna, otwocki, mazowieckie\n\nod 7826 zł/m²\nSzacowana realizacja inwestycji\n3 kwartał 2027\nLiczba pokoi\n3-5 pokoi\nCena za metr kwadratowy\n60-72 m²\nZobacz opis ogłoszenia\nPodbite\nNovisa Development\nDeweloper\n\n3-pokojowy dom 62m2 + ogródek Bez Pośredników\n\n499 000 zł\n8010 zł/m²\nLiczba pokoi\n3 pokoje\nCena za metr kwadratowy\n62.3 m²\n\n3-pokojowy dom 62m2 + ogródek Bezpośrednio\n\n499 000 zł\n8010 zł/m²\nLiczba pokoi\n3 pokoje\nCena za metr kwadratowy\n62.3 m²\n\n3-pokojowy dom 62m2 + ogródek Bezpośrednio\n\n499 000 zł\n8010 zł/m²\nLiczba pokoi\n3 pokoje\nCena za metr kwadratowy\n62.3 m²\n\n3-pokojowy dom 60m2 + ogródek Bez Pośredników\n\n499 000 zł\n8225 zł/m²\nLiczba pokoi\n3 pokoje\nCena za metr kwadratowy\n60.67 m²\nStrona 1 z 3\nW tej inwestycji znajduje się więcej ogłoszeń\nSprawdź wszystkie ogłoszenia",
+      "title": "3-pokojowy dom 62m2 + ogródek Bezpośrednio"
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/3-pokojowy-dom-62m2-ogrodek-bezposrednio-ID4A6F5",
+      "rawText": "W tej inwestycji znajdziesz ogłoszenia, spełniające Twoje kryteria\nW budowie\n\nChcesz dowiedzieć się więcej?\n\nSkontaktuj się z opiekunem ogłoszenia\n\nBiuro Sprzedaży\n\nOpiekun ogłoszenia\n\nSkontaktuj się\n\n1 / 6\n\nOsiedle Stokrotki\n\nul. Nadziei, Boryszew, Wiązowna, otwocki, mazowieckie\n\nod 7826 zł/m²\nSzacowana realizacja inwestycji\n3 kwartał 2027\nLiczba pokoi\n3-5 pokoi\nCena za metr kwadratowy\n60-72 m²\nZobacz opis ogłoszenia\nPodbite\nNovisa Development\nDeweloper\n\n3-pokojowy dom 62m2 + ogródek Bez Pośredników\n\n499 000 zł\n8010 zł/m²\nLiczba pokoi\n3 pokoje\nCena za metr kwadratowy\n62.3 m²\n\n3-pokojowy dom 62m2 + ogródek Bezpośrednio\n\n499 000 zł\n8010 zł/m²\nLiczba pokoi\n3 pokoje\nCena za metr kwadratowy\n62.3 m²\n\n3-pokojowy dom 62m2 + ogródek Bezpośrednio\n\n499 000 zł\n8010 zł/m²\nLiczba pokoi\n3 pokoje\nCena za metr kwadratowy\n62.3 m²\n\n3-pokojowy dom 60m2 + ogródek Bez Pośredników\n\n499 000 zł\n8225 zł/m²\nLiczba pokoi\n3 pokoje\nCena za metr kwadratowy\n60.67 m²\nStrona 1 z 3\nW tej inwestycji znajduje się więcej ogłoszeń\nSprawdź wszystkie ogłoszenia",
+      "title": "3-pokojowy dom 62m2 + ogródek Bezpośrednio"
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/3-pokojowy-dom-60m2-ogrodek-bez-posrednikow-ID4yUpR",
+      "rawText": "W tej inwestycji znajdziesz ogłoszenia, spełniające Twoje kryteria\nW budowie\n\nChcesz dowiedzieć się więcej?\n\nSkontaktuj się z opiekunem ogłoszenia\n\nBiuro Sprzedaży\n\nOpiekun ogłoszenia\n\nSkontaktuj się\n\n1 / 6\n\nOsiedle Stokrotki\n\nul. Nadziei, Boryszew, Wiązowna, otwocki, mazowieckie\n\nod 7826 zł/m²\nSzacowana realizacja inwestycji\n3 kwartał 2027\nLiczba pokoi\n3-5 pokoi\nCena za metr kwadratowy\n60-72 m²\nZobacz opis ogłoszenia\nPodbite\nNovisa Development\nDeweloper\n\n3-pokojowy dom 62m2 + ogródek Bez Pośredników\n\n499 000 zł\n8010 zł/m²\nLiczba pokoi\n3 pokoje\nCena za metr kwadratowy\n62.3 m²\n\n3-pokojowy dom 62m2 + ogródek Bezpośrednio\n\n499 000 zł\n8010 zł/m²\nLiczba pokoi\n3 pokoje\nCena za metr kwadratowy\n62.3 m²\n\n3-pokojowy dom 62m2 + ogródek Bezpośrednio\n\n499 000 zł\n8010 zł/m²\nLiczba pokoi\n3 pokoje\nCena za metr kwadratowy\n62.3 m²\n\n3-pokojowy dom 60m2 + ogródek Bez Pośredników\n\n499 000 zł\n8225 zł/m²\nLiczba pokoi\n3 pokoje\nCena za metr kwadratowy\n60.67 m²\nStrona 1 z 3\nW tej inwestycji znajduje się więcej ogłoszeń\nSprawdź wszystkie ogłoszenia",
+      "title": "3-pokojowy dom 60m2 + ogródek Bez Pośredników"
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/segment-64-53-m2-ogrodek-i-2-miejsca-postojowe-ul-bazyliowa-nadma-ID4yzjU",
+      "rawText": "...\n...\n...\n\n1 / 6\n\n519 000 zł\n8043 zł/m²\n\nSegment 64,53 m2 ogródek i 2 miejsca postojowe - ul. Bazyliowa, Nadma\n\nul. Bazyliowa, Nadma, Radzymin, wołomiński, mazowieckie\n\nLiczba pokoi\n4 pokoje\nCena za metr kwadratowy\n64.53 m²\nZobacz opis ogłoszenia\nPodbite\nMonika Koc\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/mini-segment-3-pok-pow-55-41m-ogrod-59mkw-ID4zrVA",
+      "rawText": "...\n...\n\nChcesz dowiedzieć się więcej?\n\nSkontaktuj się z opiekunem ogłoszenia\n\nBeata Palaszek\n\nOpiekun ogłoszenia\n\nSkontaktuj się\n\n...\n\n1 / 7\n\n539 000 zł\n9727 zł/m²\n\nMini Segment 3 pok. pow. 55,41m Ogród 59mkw\n\nKobyłka, wołomiński, mazowieckie\n\nLiczba pokoi\n3 pokoje\nCena za metr kwadratowy\n55.41 m²\nZobacz opis ogłoszenia\nMAXON Nieruchomości\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/udzialy-parter-domu-w-cenie-mieszkania-ID4A5e9",
+      "rawText": "...\n...\n...\n...\n...\n\n1 / 8\n\n550 000 zł\n5392 zł/m²\n\nUDZIAŁY! Parter domu w cenie mieszkania.\n\nJózefów, otwocki, mazowieckie\n\nLiczba pokoi\n3 pokoje\nCena za metr kwadratowy\n102 m²\nZobacz opis ogłoszenia\nELANDOM nieruchomości\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/segment-73-m-nadma-ul-polko-ogrodek-2-miejsca-bez-pcc-ID4AAoT",
+      "rawText": "...\n...\n\nChcesz dowiedzieć się więcej?\n\nSkontaktuj się z opiekunem ogłoszenia\n\nKarolina Gąsior\n\nOpiekun ogłoszenia\n\nSkontaktuj się\n\n...\n...\n...\n...\n\n1 / 10\n\n560 000 zł\n7646 zł/m²\n\nSegment 73 m² Nadma ul. Pólko | ogródek | 2 miejsca | bez PCC\n\nul. Pólko, Nadma, Radzymin, wołomiński, mazowieckie\n\nLiczba pokoi\n4 pokoje\nCena za metr kwadratowy\n73.24 m²\nZobacz opis ogłoszenia\nAleksandra Sasin\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/mieszkanie-slupno-70m2-bezczynszowe-2-miejsca-parking-ogrod-ID4Apjc",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 19\n\n560 000 zł\n8000 zł/m²\n\nMieszkanie Słupno 70m2 bezczynszowe 2 miejsca parking ogród\n\nul. Fryderyka Chopina, Słupno, Radzymin, wołomiński, mazowieckie\n\nLiczba pokoi\n3 pokoje\nCena za metr kwadratowy\n70 m²\nZobacz opis ogłoszenia\nOferta prywatna",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/centrum-wolomina-blisko-pkp-ID4zQsP",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 20\n\n590 000 zł\n8806 zł/m²\n\nCentrum Wołomina, blisko Pkp\n\nKiejstuta, Wołomin, Wołomin, wołomiński, mazowieckie\n\nLiczba pokoi\n4 pokoje\nCena za metr kwadratowy\n67 m²\nZobacz opis ogłoszenia\nPodbite\nNIERUCHOMOŚCI ROSIŃSCY WOŁOMIN UL. WARSZAWSKA 9 LOK.3\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/segment-73-24-m-z-ogrodkiem-2-miejsca-nadma-ID4AAor",
+      "rawText": "...\n...\n\nChcesz dowiedzieć się więcej?\n\nSkontaktuj się z opiekunem ogłoszenia\n\nKarolina Gąsior\n\nOpiekun ogłoszenia\n\nSkontaktuj się\n\n...\n...\n...\n...\n\n1 / 10\n\n599 000 zł\n8179 zł/m²\n\nSegment 73,24 m² z ogródkiem | 2 miejsca | Nadma\n\nul. Pólko, Nadma, Radzymin, wołomiński, mazowieckie\n\nLiczba pokoi\n4 pokoje\nCena za metr kwadratowy\n73.24 m²\nZobacz opis ogłoszenia\nAleksandra Sasin\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/parterowy-z-laskiem-brzozowym-wielki-ogrod-s2-s17-skm-szybki-dojazd-ID4Aykq",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 11\n\n599 999 zł\n5941 zł/m²\n\nParterowy z Laskiem Brzozowym Wielki Ogród S2/S17/SKM Szybki Dojazd\n\nOtwock, otwocki, mazowieckie\n\nLiczba pokoi\n4 pokoje\nCena za metr kwadratowy\n101 m²\nZobacz opis ogłoszenia\nPodbite\nOferta prywatna",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/dzialka-zabudowana-w-gminie-konstancin-jeziorna-ID4Aojo",
+      "rawText": "...\n...\n...\n...\n...\n...\n\n1 / 9\n\n600 000 zł\n12 000 zł/m²\n\nDziałka zabudowana w gminie Konstancin Jeziorna.\n\nul. Wiślana, Słomczyn, Konstancin-Jeziorna, piaseczyński, mazowieckie\n\nLiczba pokoi\n2 pokoje\nCena za metr kwadratowy\n50 m²\nZobacz opis ogłoszenia\nPodbite\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/apartament-z-ogrodkiem-w-gm-lesznowola-ID4tsxK",
+      "rawText": "...\n...\n\nChcesz dowiedzieć się więcej?\n\nSkontaktuj się z opiekunem ogłoszenia\n\nJarosław Musiał\n\nOpiekun ogłoszenia\n\nSkontaktuj się\n\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 17\n\n603 500 zł\n10 569 zł/m²\n\nApartament z ogródkiem w gm.Lesznowola\n\nNowa Wola, Lesznowola, piaseczyński, mazowieckie\n\nLiczba pokoi\n3 pokoje\nCena za metr kwadratowy\n57.1 m²\nZobacz opis ogłoszenia\nPodbite\nComplex\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/3-pokojowy-dom-68m2-ogrodek-bez-prowizji-ID4A6Ey",
+      "rawText": "...\n...\n\nChcesz dowiedzieć się więcej?\n\nSkontaktuj się z opiekunem ogłoszenia\n\nBiuro Sprzedaży\n\nOpiekun ogłoszenia\n\nSkontaktuj się\n\n...\n...\n...\n...\n...\n\n1 / 11\n\n609 000 zł\n8901 zł/m²\n\n3-pokojowy dom 68m2 + ogródek Bez Prowizji\n\nul. Szklarniowa, Sulejówek, miński, mazowieckie\n\nLiczba pokoi\n3 pokoje\nCena za metr kwadratowy\n68.42 m²\nZobacz opis ogłoszenia\nPodbite\nNovisa Development\nDeweloper",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/hpr/pl/oferta/konkurs-ofert-udzial-1-6-ID4AJ55",
+      "rawText": "80 000 zł167 zł/m²Konkurs ofert - udział 1/6Brzozowa, Łomianki, Łomianki, warszawski zachodni, mazowieckieLiczba pokoi6 pokoiCena za metr kwadratowy480 m²Zobacz opis ogłoszeniaBiuro nieruchomości",
+      "title": "Konkurs ofert - udział 1/6"
+    }
+  ]
+}

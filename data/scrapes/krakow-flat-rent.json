@@ -1,0 +1,211 @@
+{
+  "meta": {
+    "cityKey": "krakow",
+    "segment": "flat-rent",
+    "scrapedAt": "2026-03-30T17:16:54.376Z",
+    "url": "https://www.otodom.pl/pl/wyniki/wynajem/mieszkanie/malopolskie/krakow/krakow/krakow?ownerTypeSingleSelect=ALL&distanceRadius=10&by=PRICE&direction=ASC",
+    "pageCount": 1
+  },
+  "listings": [
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/kawalerka-z-antresola-ul-lubomirskiego-krakow-ID4AgzW",
+      "rawText": "1 / 5\n\n2300 zł\n105 zł/m²\n\nKawalerka z antresolą – ul. Lubomirskiego, Kraków\n\nul. Aleksandra Lubomirskiego, Wesoła Wschód, Grzegórzki, Kraków, małopolskie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n21.92 m²\nZobacz opis ogłoszenia\nPodbite\nRE/MAX Living\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/mieszkanie-do-wynajecie-wysoki-standard-gorka-narodowa-ID4ACCR",
+      "rawText": "Dodane 7 dni temu\n\n1 / 13\n\n3200 zł\n+ czynsz: 500 zł/miesiąc\n\nmieszkanie do wynajęcie (wysoki standard) Górka Narodowa\n\nPapierni Prądnickich, Prądnik Biały Zachód, Prądnik Biały, Kraków, małopolskie\n\nLiczba pokoi\n2 pokoje\nCena za metr kwadratowy\n37 m²\nPiętro\n1 piętro\nZobacz opis ogłoszenia\nOferta prywatna",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/3-pok-46-m-jasne-komfortowe-kompaktowe-nowoczesne-zwierzolubne-ID4ziHc",
+      "rawText": "1 / 15\n\n3400 zł\n+ czynsz: 800 zł/miesiąc\n\n3 pok - 46 m², jasne, komfortowe, kompaktowe, nowoczesne, zwierzolubne\n\nul. Węglarska, Płaszów, Podgórze, Kraków, małopolskie\n\nLiczba pokoi\n3 pokoje\nCena za metr kwadratowy\n46 m²\nPiętro\n1 piętro\nZobacz opis ogłoszenia\nPodbite\nOferta prywatna",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/wynajme-mieszkanie-ID4wdef",
+      "rawText": "...\n...\n...\n...\n...\n...\n\n1 / 9\n\n900 zł\n10 zł/m²\n\nWynajmę mieszkanie\n\nPodłęże, Niepołomice, wielicki, małopolskie\n\nLiczba pokoi\n3 pokoje\nCena za metr kwadratowy\n90 m²\nPiętro\nparter\nZobacz opis ogłoszenia\nPodbite\nOferta prywatna",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/kawalerka-srodmiescie-ronda-mogilskiego-uniwersytet-ekonomiczny-ID4AsWB",
+      "rawText": "...\n...\n...\n...\n...\n\n1 / 8\n\n1000 zł\n+ czynsz: 600 zł/miesiąc\n\nKawalerka-Śródmieście- Ronda Mogilskiego- Uniwersytet Ekonomiczny\n\nul. Łukasza Cieplińskiego, Osiedle Oficerskie, Grzegórzki, Kraków, małopolskie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n25 m²\nPiętro\nparter\nZobacz opis ogłoszenia\nOferta prywatna",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/pokoj-w-okazalym-domu-pod-krakowem-taras-parking-ID4tgmH",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 18\n\n1000 zł\n+ czynsz: 700 zł/miesiąc\n\nPokój w okazałym domu pod Krakowem/ taras/ parking\n\nGalicyjska, Zielonki, Zielonki, krakowski, małopolskie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n23 m²\nPiętro\n1 piętro\nZobacz opis ogłoszenia\nPodbite\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/bronowice-pokoj-w-domu-z-ogrodem-internet-ID4AHso",
+      "rawText": "Dodane 3 dni temu\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 14\n\n1200 zł\n+ czynsz: 0 zł/miesiąc\n\nBronowice, pokój w domu z ogrodem, internet\n\nZarzecze, Bronowice, Bronowice, Kraków, małopolskie\n\nLiczba pokoi\n4 pokoje\nCena za metr kwadratowy\n10 m²\nPiętro\n2 piętro\nZobacz opis ogłoszenia\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/pokoj-w-bardzo-przestronnym-mieszkaniu-23-00-m2-ID4AeLl",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 13\n\n1200 zł\n+ czynsz: 500 zł/miesiąc\n\nPokój w bardzo przestronnym mieszkaniu, 23.00 m2\n\nul. Ludwika Solskiego, Żabiniec, Prądnik Biały, Kraków, małopolskie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n23 m²\nPiętro\n4 piętro\nZobacz opis ogłoszenia\nPodbite\nAgencja Nieruchomości Śródmieście s.c.\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/niedroga-kawalerka-do-wynajecia-w-wieliczce-ID4zGsc",
+      "rawText": "...\n...\n\n1 / 5\n\n1300 zł\n65 zł/m²\n\nNiedroga kawalerka do wynajęcia w Wieliczce\n\nWieliczka, Wieliczka, wielicki, małopolskie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n20 m²\nZobacz opis ogłoszenia\nPodbite\nOferta prywatna",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/przytulna-kawalerka-16-m-idealna-dla-studenta-parking-ID4AswS",
+      "rawText": "...\n...\n\nChcesz dowiedzieć się więcej?\n\nSkontaktuj się z opiekunem ogłoszenia\n\nTecnocasa Wola Duchacka\n\nOpiekun ogłoszenia\n\nSkontaktuj się\n\n...\n...\n\n1 / 8\n\n1300 zł\n+ czynsz: 0 zł/miesiąc\n\nPrzytulna kawalerka 16 m² | idealna dla studenta | parking\n\nul. Juliusza Kadena-Bandrowskiego, Wola Duchacka, Podgórze Duchackie, Kraków, małopolskie\n\nLiczba pokoi\n2 pokoje\nCena za metr kwadratowy\n16 m²\nPiętro\n2 piętro\nZobacz opis ogłoszenia\nPodbite\nTecnocasa Wola Duchacka\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/tanie-mieszkanie-dla-fajnego-czlowieka-ID4AyS7",
+      "rawText": "...\n...\n\nChcesz dowiedzieć się więcej?\n\nSkontaktuj się z opiekunem ogłoszenia\n\nAgnieszka Dorynek\n\nOpiekun ogłoszenia\n\nSkontaktuj się\n\n...\n...\n...\n...\n\n1 / 10\n\n1300 zł\n+ czynsz: 450 zł/miesiąc\n\ntanie mieszkanie dla fajnego człowieka\n\nul. Prądnicka, Żabiniec, Prądnik Biały, Kraków, małopolskie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n24 m²\nPiętro\n3 piętro\nZobacz opis ogłoszenia\nPodbite\nBiuro Nieruchomości Małgorzata Podgórska\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/przytulna-kawalerka-z-balkonem-na-kazimierzu-ID4AoV4",
+      "rawText": "...\n...\n\n1 / 5\n\n1400 zł\n+ czynsz: 376 zł/miesiąc\n\nPrzytulna kawalerka z balkonem na Kazimierzu\n\nul. Starowiślna, Kazimierz, Stare Miasto, Kraków, małopolskie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n21 m²\nPiętro\n1 piętro\nZobacz opis ogłoszenia\nPodbite\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/kawalerka-do-wynajecia-w-borek-falecki-z-piwnica-ID4AHl9",
+      "rawText": "Dodane 3 dni temu\n...\n\n1 / 4\n\n1400 zł\n+ czynsz: 700 zł/miesiąc\n\nKawalerka do wynajęcia w Borek Fałęcki z piwnicą\n\nul. Obozowa, Ruczaj, Dębniki, Kraków, małopolskie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n34 m²\nPiętro\n2 piętro\nZobacz opis ogłoszenia\nOferta prywatna",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/kawalerka-skwerowa-wynajem-krakow-ID4Amnd",
+      "rawText": "...\n\n1 / 4\n\n1400 zł\n+ czynsz: 300 zł/miesiąc\n\nKawalerka, Skwerowa, wynajem Kraków\n\nul. Skwerowa, Dębniki, Dębniki, Kraków, małopolskie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n14 m²\nPiętro\nsuterena\nZobacz opis ogłoszenia\nPodbite\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/pokoj-10m2-do-wynajecia-ul-kujawska-krowodrza-ID4Ac7q",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n\n1 / 10\n\n1400 zł\n140 zł/m²\n\nPokój 10m2 do wynajęcia, ul. Kujawska, Krowodrza\n\nNowa Wieś, Krowodrza, Kraków, małopolskie\n\nLiczba pokoi\n3 pokoje\nCena za metr kwadratowy\n10 m²\nPiętro\n1 piętro\nZobacz opis ogłoszenia\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/bez-prowizji-parking-w-cenie-widok-z-okien-na-zielen-ID4ABKB",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n\n1 / 10\n\n1400 zł\n+ czynsz: 1200 zł/miesiąc\n\nBEZ PROWIZJI, Parking w cenie, Widok z okien na zieleń\n\nul. Obozowa, Ruczaj, Dębniki, Kraków, małopolskie\n\nLiczba pokoi\n2 pokoje\nCena za metr kwadratowy\n35 m²\nPiętro\n2 piętro\nZobacz opis ogłoszenia\nOferta prywatna",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/ec6875027-ID4zg1G",
+      "rawText": "...\n...\n\nChcesz dowiedzieć się więcej?\n\nSkontaktuj się z opiekunem ogłoszenia\n\nEwelina Filek\n\nOpiekun ogłoszenia\n\nSkontaktuj się\n\n...\n...\n...\n...\n\n1 / 10\n\n1500 zł\n+ czynsz: 0 zł/miesiąc\n\nec6875027\n\nWąwozowa, Krzesławice, Wzgórza Krzesławickie, Kraków, małopolskie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n13 m²\nZobacz opis ogłoszenia\nCONSILO Finanse i Nieruchomości Sp. z o.o.\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/przestronny-pokoj-z-wlasna-lazienka-i-wspolna-kuchnia-ID4AsEE",
+      "rawText": "...\n...\n...\n...\n...\n...\n\n1 / 9\n\n1500 zł\n+ czynsz: 50 zł/miesiąc\n\nprzestronny pokój z własną łazienką i wspólną kuchnią\n\nJózefitów, Nowa Wieś, Krowodrza, Kraków, małopolskie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n25 m²\nPiętro\n3 piętro\nZobacz opis ogłoszenia\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/minimalistyczne-studio-w-starym-miescie-ID4AlpQ",
+      "rawText": "...\n\n1 / 4\n\n1500 zł\n+ czynsz: 105 zł/miesiąc\n\nminimalistyczne studio w Starym Mieście\n\nBonerowska, Wesoła Zachód, Stare Miasto, Kraków, małopolskie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n18 m²\nPiętro\n1 piętro\nZobacz opis ogłoszenia\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/kawalerka-26-mul-morcinka1500-zl-wlasciciel-bez-prowizji-fv-ID4AcGF",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 11\n\n1500 zł\n+ czynsz: 350 zł/miesiąc\n\nkawalerka 26 m²–ul. Morcinka–1500 zł | właściciel-bez prowizji | FV\n\nul. Gustawa Morcinka, Kantorowice, Wzgórza Krzesławickie, Kraków, małopolskie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n26 m²\nPiętro\n1 piętro\nZobacz opis ogłoszenia\nOferta prywatna",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/wykonczona-kawalerka-na-wynajem-ID4tpji",
+      "rawText": "...\n...\n\nChcesz dowiedzieć się więcej?\n\nSkontaktuj się z opiekunem ogłoszenia\n\nElżbieta Duma\n\nOpiekun ogłoszenia\n\nSkontaktuj się\n\n...\n...\n...\n...\n\n1 / 10\n\n1500 zł\n125 zł/m²\n\nWykończona kawalerka na wynajem\n\nStare Podgórze, Podgórze, Kraków, małopolskie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n12 m²\nPiętro\nparter\nZobacz opis ogłoszenia\nPodbite\nCENTUŚ Biuro nieruchomości\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/os-piastow-kawalerka-od-zaraz-16-88m2-ID4AdUo",
+      "rawText": "...\n...\n\nChcesz dowiedzieć się więcej?\n\nSkontaktuj się z opiekunem ogłoszenia\n\nHubert Darosz\n\nOpiekun ogłoszenia\n\nSkontaktuj się\n\n...\n...\n...\n...\n...\n...\n\n1 / 12\n\n1500 zł\n+ czynsz: 500 zł/miesiąc\n\nOs. Piastów | kawalerka | od zaraz | 16,88m2!\n\nOsiedle Piastów, Mistrzejowice, Mistrzejowice, Kraków, małopolskie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n16.88 m²\nPiętro\n10+ piętro\nZobacz opis ogłoszenia\nPodbite\nNoble Brokers\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/pl-bohaterow-getta-od-zaraz-niskie-oplaty-ID4AIa1",
+      "rawText": "Dodane 2 dni temu\n...\n...\n\nChcesz dowiedzieć się więcej?\n\nSkontaktuj się z opiekunem ogłoszenia\n\nSandra Kołodziej\n\nOpiekun ogłoszenia\n\nSkontaktuj się\n\n...\n...\n...\n...\n\n1 / 10\n\n1500 zł\n+ czynsz: 160 zł/miesiąc\n\nPl. Bohaterów Getta | Od zaraz | Niskie opłaty |\n\npl. Bohaterów Getta, Stare Podgórze, Podgórze, Kraków, małopolskie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n11 m²\nPiętro\n2 piętro\nZobacz opis ogłoszenia\nUni Estates sp. z .o.o.\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/kawalerka-w-stanie-dobrym-srodkowe-pietro-w-bloku-z-winda-ID4Ak6U",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 11\n\n1600 zł\n+ czynsz: 318 zł/miesiąc\n\nKawalerka w stanie dobrym, środkowe piętro w bloku z windą\n\nul. Spółdzielców, Kozłówka, Bieżanów-Prokocim, Kraków, małopolskie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n23.56 m²\nPiętro\n7 piętro\nZobacz opis ogłoszenia\nPodbite\nZagórscy Nieruchomości\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/mieszkanie-1-pokojowe-ul-wielicka-podgorze-ID4Arty",
+      "rawText": "...\n...\n...\n...\n...\n...\n\n1 / 9\n\n1600 zł\n+ czynsz: 250 zł/miesiąc\n\nMieszkanie 1-pokojowe, ul. Wielicka, Podgórze\n\nul. Wielicka, Stary Prokocim, Bieżanów-Prokocim, Kraków, małopolskie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n20 m²\nPiętro\nsuterena\nZobacz opis ogłoszenia\nPodbite\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/gm-zabierzow-2-pokojowe-7min-od-business-park-ID4AzhO",
+      "rawText": "...\n...\n\n1 / 5\n\n1600 zł\n+ czynsz: 600 zł/miesiąc\n\ngm.Zabierzów - 2 pokojowe- 7min od Business Park\n\nBolechowice, Zabierzów, krakowski, małopolskie\n\nLiczba pokoi\n2 pokoje\nCena za metr kwadratowy\n40 m²\nPiętro\n1 piętro\nZobacz opis ogłoszenia\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/bez-kaucji-zmywarka-parking-komorka-ID4Axnx",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 20\n\n1600 zł\n+ czynsz: 400 zł/miesiąc\n\nBez Kaucji | Zmywarka | Parking | Komórka |\n\nul. Grażyny, Prądnik Biały Wschód, Prądnik Biały, Kraków, małopolskie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n33 m²\nPiętro\n2 piętro\nZobacz opis ogłoszenia\nPodbite\nOferta prywatna",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/do-wynajecia-kawalerka-ul-sarmacka-zablocie-ID4vi5k",
+      "rawText": "...\n...\n\nChcesz dowiedzieć się więcej?\n\nSkontaktuj się z opiekunem ogłoszenia\n\nMATT HOME sp. z o.o.\n\nOpiekun ogłoszenia\n\nSkontaktuj się\n\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 15\n\n1600 zł\n+ czynsz: 370 zł/miesiąc\n\nDo wynajęcia kawalerka - ul. Sarmacka - Zabłocie\n\nul. Sarmacka, Płaszów, Podgórze, Kraków, małopolskie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n15 m²\nPiętro\n1 piętro\nZobacz opis ogłoszenia\nPodbite\nMATT HOME sp. z o.o.\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/pets-piwnica-w-cenie-oddzielna-kuchnia-eng-ID4A9xy",
+      "rawText": "...\n...\n\nChcesz dowiedzieć się więcej?\n\nSkontaktuj się z opiekunem ogłoszenia\n\nPatrycja Łubik\n\nOpiekun ogłoszenia\n\nSkontaktuj się\n\n...\n\n1 / 7\n\n1600 zł\n+ czynsz: 500 zł/miesiąc\n\nPets | Piwnica w cenie | Oddzielna Kuchnia | ENG\n\nOsiedle Bohaterów Września, Mistrzejowice, Mistrzejowice, Kraków, małopolskie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n30 m²\nPiętro\n2 piętro\nZobacz opis ogłoszenia\nPodbite\nSaleview Patrycja Łubik\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/mala-kawalerka-dla-singla-srodmiescie-ID4AET2",
+      "rawText": "Dodane 5 dni temu\n...\n...\n\nChcesz dowiedzieć się więcej?\n\nSkontaktuj się z opiekunem ogłoszenia\n\nMonika Chowaniec\n\nOpiekun ogłoszenia\n\nSkontaktuj się\n\n...\n\n1 / 7\n\n1600 zł\n+ czynsz: 200 zł/miesiąc\n\nMała kawalerka dla singla Śródmieście\n\nul. Stefana Otwinowskiego, Osiedle Oficerskie, Grzegórzki, Kraków, małopolskie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n18 m²\nPiętro\nparter\nZobacz opis ogłoszenia\nLIVINDER\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/uwaga-45m2-1600zl-lobzow-z-m-postojowym-ID4AcSa",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 12\n\n1600 zł\n+ czynsz: 500 zł/miesiąc\n\nUwaga\": 45m2,1600zł,Łobzów, z m.postojowym\n\nMieczysława Karłowicza, Nowa Wieś, Krowodrza, Kraków, małopolskie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n45 m²\nPiętro\nparter\nZobacz opis ogłoszenia\nPodbite\nCENTRUM DORADCÓW NIERUCHOMOŚCI\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/kawalerka-krakow-lagiewniki-fredry-taras-ID4AFAE",
+      "rawText": "Dodane 5 dni temu\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 11\n\n1600 zł\n+ czynsz: 185 zł/miesiąc\n\nKawalerka Kraków Łagiewniki Fredry taras\n\nBorek Fałęcki, Łagiewniki-Borek Fałęcki, Kraków, małopolskie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n15 m²\nPiętro\nparter\nZobacz opis ogłoszenia\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/kawalerka-krakow-ulica-ksiedza-meiera-37-m2-ID4wUTF",
+      "rawText": "...\n...\n\n1 / 5\n\n1600 zł\n+ czynsz: 800 zł/miesiąc\n\nKawalerka - Kraków, ulica Księdza Meiera - 37 m2\n\nKsiędza Józefa Meiera, Górka Narodowa, Prądnik Biały, Kraków, małopolskie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n37 m²\nPiętro\n6 piętro\nZobacz opis ogłoszenia\nPodbite\nOferta prywatna",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/kawalerka-ul-zyblikiewicza-scisle-stare-miasto-krakow-ID4AByL",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 11\n\n1650 zł\n+ czynsz: 290 zł/miesiąc\n\nKawalerka, ul. Zyblikiewicza, ścisłe Stare Miasto, Kraków.\n\nul. Mikołaja Zyblikiewicza, Wesoła Zachód, Stare Miasto, Kraków, małopolskie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n18 m²\nPiętro\n2 piętro\nZobacz opis ogłoszenia\nOferta prywatna",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/do-wynajecia-kawalerka-z-tarasem-azory-ul-wodzinowskiego-ID4yc3p",
+      "rawText": "...\n...\n\nChcesz dowiedzieć się więcej?\n\nSkontaktuj się z opiekunem ogłoszenia\n\nMATT HOME sp. z o.o.\n\nOpiekun ogłoszenia\n\nSkontaktuj się\n\n...\n...\n...\n\n1 / 9\n\n1690 zł\n+ czynsz: 405 zł/miesiąc\n\nDo wynajęcia kawalerka z tarasem - Azory - ul. Wodzinowskiego\n\nul. Wincentego Wodzinowskiego, Azory, Prądnik Biały, Kraków, małopolskie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n15 m²\nPiętro\n2 piętro\nZobacz opis ogłoszenia\nPodbite\nMATT HOME sp. z o.o.\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/kawalerka-bronowice-up-agh-2100-total-ID4zZM1",
+      "rawText": "...\n...\n...\n\n1 / 6\n\n1698 zł\n+ czynsz: 400 zł/miesiąc\n\nKawalerka Bronowice | UP AGH | 2100 TOTAL\n\nul. Krzywy Zaułek, Bronowice, Bronowice, Kraków, małopolskie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n22 m²\nPiętro\n4 piętro\nZobacz opis ogłoszenia\nkrakownieruchomosci.eu\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/kawalerka-do-zamieszkania-w-kamienicy-przy-pradnik-czerwony-ID4vwnw",
+      "rawText": "...\n...\n...\n...\n...\n...\n\n1 / 9\n\n1700 zł\n+ czynsz: 500 zł/miesiąc\n\nKawalerka do zamieszkania w kamienicy przy Prądnik Czerwony\n\nul. Piotra Trębacza, Olsza, Prądnik Czerwony, Kraków, małopolskie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n18 m²\nPiętro\n2 piętro\nZobacz opis ogłoszenia\nPodbite\nOferta prywatna",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/jasna-kawalerka-nieopodal-tauron-areny-ID4AjdT",
+      "rawText": "...\n\n1 / 4\n\n1700 zł\n+ czynsz: 500 zł/miesiąc\n\nJasna kawalerka nieopodal Tauron Areny\n\nRakowice, Prądnik Czerwony, Kraków, małopolskie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n27 m²\nPiętro\n6 piętro\nZobacz opis ogłoszenia\nESTATE ZINA\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/kawalerka-15m2-krakow-solna-plac-bohaterow-getta-ID4zBHr",
+      "rawText": "...\n...\n\n1 / 5\n\n1700 zł\n+ czynsz: 280 zł/miesiąc\n\nKawalerka 15m2 Kraków Solna Plac Bohaterów Getta\n\nul. Solna, Stare Podgórze, Podgórze, Kraków, małopolskie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n15 m²\nPiętro\nsuterena\nZobacz opis ogłoszenia\nPodbite\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/hpr/pl/oferta/wynajme-mieszkanie-ID4wdef",
+      "rawText": "900 zł10 zł/m²Wynajmę mieszkaniePodłęże, Niepołomice, wielicki, małopolskieLiczba pokoi3 pokojeCena za metr kwadratowy90 m²PiętroparterZobacz opis ogłoszeniaPodbiteOferta prywatna",
+      "title": "Wynajmę mieszkanie"
+    }
+  ]
+}

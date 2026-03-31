@@ -1,0 +1,216 @@
+{
+  "meta": {
+    "cityKey": "gdansk",
+    "segment": "flat-rent",
+    "scrapedAt": "2026-03-30T17:17:28.591Z",
+    "url": "https://www.otodom.pl/pl/wyniki/wynajem/mieszkanie/pomorskie/gdansk/gdansk/gdansk?ownerTypeSingleSelect=ALL&distanceRadius=10&by=PRICE&direction=ASC",
+    "pageCount": 1
+  },
+  "listings": [
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/cozy-compact-studio-gym-sauna-przytulne-studio-typu-compact-ID4si2q",
+      "rawText": "1 / 20\n\n1800 zł\n+ czynsz: 600 zł/miesiąc\n\nCozy Compact studio+gym, sauna / Przytulne studio typu Compact\n\nWrzeszcz Dolny, Gdańsk, pomorskie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n19 m²\nPiętro\n3 piętro\nZobacz opis ogłoszenia\nPodbite\nOferta prywatna",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/gdansk-przymorze-rzeczypospolitej-4a-albatross-xvi-pietro-ID2A7j0",
+      "rawText": "1 / 10\n\n3600 zł\n+ czynsz: 500 zł/miesiąc\n\nGdańsk Przymorze Rzeczypospolitej 4a - Albatross - XVI PIĘTRO !\n\nRzeczypospolitej 4a, Przymorze Małe, Gdańsk, pomorskie\n\nLiczba pokoi\n2 pokoje\nCena za metr kwadratowy\n46 m²\nPiętro\n10+ piętro\nZobacz opis ogłoszenia\nPodbite\nOferta prywatna",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/piekne-mieszkanie-gdansk-przymorze-rowniez-dla-studentow-ID2M0OF",
+      "rawText": "1 / 12\n\n3800 zł\n+ czynsz: 700 zł/miesiąc\n\nPiękne mieszkanie, Gdańsk Przymorze, również dla studentów\n\nul. Obrońców Wybrzeża, Przymorze Wielkie, Gdańsk, pomorskie\n\nLiczba pokoi\n2 pokoje\nCena za metr kwadratowy\n44 m²\nPiętro\n10+ piętro\nZobacz opis ogłoszenia\nPodbite\nOferta prywatna",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/mieszkanie-dla-pracownikow-rotmanka-ID4tMoK",
+      "rawText": "...\n...\n...\n\n1 / 6\n\n850 zł\n+ czynsz: 850 zł/miesiąc\n\nMieszkanie dla pracowników- Rotmanka\n\nul. Aleja Piłsudskiego, Rotmanka, Pruszcz Gdański, gdański, pomorskie\n\nLiczba pokoi\n2 pokoje\nCena za metr kwadratowy\n65 m²\nPiętro\nparter\nZobacz opis ogłoszenia\nPodbite\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/3-mieszkania-3-pok-od-10-do-30-osob-ID4AGiu",
+      "rawText": "Dodane 4 dni temu\n...\n...\n\nChcesz dowiedzieć się więcej?\n\nSkontaktuj się z opiekunem ogłoszenia\n\nAdrian Leniec\n\nOpiekun ogłoszenia\n\nSkontaktuj się\n\n...\n...\n...\n...\n...\n\n1 / 11\n\n850 zł\n+ czynsz: 0 zł/miesiąc\n\n3 mieszkania 3 pok. - od 10 do 30 osób\n\nJaskółcza, Pustki Cisowskie, Gdynia, pomorskie\n\nLiczba pokoi\n3 pokoje\nCena za metr kwadratowy\n75 m²\nPiętro\nparter\nZobacz opis ogłoszenia\nBH Rent Apartments Sp. z o.o.\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/dom-dla-10-osob-przymorze-ID4yL0h",
+      "rawText": "...\n...\n\n1 / 5\n\n850 zł\n+ czynsz: 850 zł/miesiąc\n\nDom dla 10 osób- Przymorze!\n\nPrzymorze Wielkie, Gdańsk, pomorskie\n\nLiczba pokoi\n4 pokoje\nCena za metr kwadratowy\n120 m²\nPiętro\n1 piętro\nZobacz opis ogłoszenia\nPodbite\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/mieszkanie-dla-pracownikow-morena-ID4qtKC",
+      "rawText": "...\n...\n...\n\n1 / 6\n\n850 zł\n7 zł/m²\n\nMieszkanie dla pracowników- Morena\n\nKartuska, Przejazdowo, Pruszcz Gdański, gdański, pomorskie\n\nLiczba pokoi\n5 pokoi\nCena za metr kwadratowy\n130 m²\nPiętro\n1 piętro\nZobacz opis ogłoszenia\nPodbite\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/pokoje-dla-pracownikow-gdansk-kokoszki-ID4qtKA",
+      "rawText": "...\n\n1 / 4\n\n850 zł\n3 zł/m²\n\nPokoje dla pracowników Gdańsk Kokoszki\n\nEgiertowska, Kokoszki, Gdańsk, pomorskie\n\nLiczba pokoi\n6 pokoi\nCena za metr kwadratowy\n300 m²\nPiętro\n3 piętro\nZobacz opis ogłoszenia\nPodbite\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/mieszkanie-gdansk-ID4zm3B",
+      "rawText": "...\n...\n...\n\n1 / 6\n\n1000 zł\n+ czynsz: 1000 zł/miesiąc\n\nMieszkanie - Gdańsk\n\nOliwa, Gdańsk, pomorskie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n14 m²\nPiętro\n2 piętro\nZobacz opis ogłoszenia\nPodbite\nGrupa Inwestycyjna Hossa S.A.\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/do-wynajecia-1-osobowy-pokoj-w-bloku-przy-ul-chrzanowskiego-29-gdansk-ID4A9Dz",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 14\n\n1000 zł\n16 zł/m²\n\nDo wynajęcia 1-osobowy pokój w bloku przy ul. Chrzanowskiego 29,Gdańsk\n\nul. Bernarda Chrzanowskiego, Strzyża, Gdańsk, pomorskie\n\nLiczba pokoi\n4 pokoje\nCena za metr kwadratowy\n62 m²\nPiętro\n1 piętro\nZobacz opis ogłoszenia\nPodbite\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/mieszkanie-gdansk-ID4zm3F",
+      "rawText": "...\n...\n\n1 / 5\n\n1150 zł\n+ czynsz: 1150 zł/miesiąc\n\nMieszkanie - Gdańsk\n\nal. Grunwaldzka, Oliwa, Gdańsk, pomorskie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n30 m²\nPiętro\nparter\nZobacz opis ogłoszenia\nPodbite\nGrupa Inwestycyjna Hossa S.A.\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/promocja-kawalerka-do-wynajecia-w-centrum-gdyni-ID4xMJy",
+      "rawText": "...\n...\n...\n...\n...\n\n1 / 8\n\n1450 zł\n+ czynsz: 350 zł/miesiąc\n\nPROMOCJA Kawalerka do wynajęcia w centrum Gdyni\n\nul. Świętojańska, Śródmieście, Gdynia, pomorskie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n20 m²\nPiętro\n3 piętro\nZobacz opis ogłoszenia\nPodbite\nOferta prywatna",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/duza-kawalerka-w-dolnym-sopocie-ID4xAJl",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 11\n\n1450 zł\n+ czynsz: 1350 zł/miesiąc\n\nDuża kawalerka w dolnym Sopocie\n\nKazimierza Wielkiego, Dolny Sopot - Grunwaldzka, Dolny Sopot, Sopot, pomorskie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n37 m²\nPiętro\n4 piętro\nZobacz opis ogłoszenia\nACCO RENT Sp. z o.o.\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/samodzielne-studio-mikrokawalerka-w-gdansku-zabiance-do-wynajecia-ID4uToB",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 20\n\n1490 zł\n+ czynsz: 550 zł/miesiąc\n\nSamodzielne studio / mikrokawalerka w Gdańsku Żabiance do wynajęcia\n\nOliwa, Gdańsk, pomorskie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n12 m²\nPiętro\n2 piętro\nZobacz opis ogłoszenia\nPodbite\nOferta prywatna",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/mieszkanie-2-niezalezne-pokoje-galeria-baltycka-ID4AxD9",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 11\n\n1495 zł\n+ czynsz: 224 zł/miesiąc\n\nMieszkanie | 2 niezależne pokoje | Galeria Bałtycka\n\nal. Grunwaldzka, Oliwa, Gdańsk, pomorskie\n\nLiczba pokoi\n2 pokoje\nCena za metr kwadratowy\n46 m²\nPiętro\n2 piętro\nZobacz opis ogłoszenia\nPodbite\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/mieszkanie-gdynia-maly-kack-ID4ADHj",
+      "rawText": "Dodane 6 dni temu\n...\n...\n...\n...\n...\n...\n...\n\n1 / 10\n\n1500 zł\n94 zł/m²\n\nMieszkanie - Gdynia Mały Kack\n\nWzgórze Bernadowo, Mały Kack, Gdynia, pomorskie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n16 m²\nPiętro\n1 piętro\nZobacz opis ogłoszenia\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/kawalerka-wynajem-caloroczny-silownia-sauna-i-co-working-ID4voBc",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 20\n\n1600 zł\n+ czynsz: 1000 zł/miesiąc\n\nKawalerka - wynajem całoroczny + siłownia, sauna i co-working\n\nul. Siennicka, Śródmieście, Gdańsk, pomorskie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n20 m²\nPiętro\n2 piętro\nZobacz opis ogłoszenia\nPodbite\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/standard-studio-overlooking-the-escarpment-pets-friendly-ID4ADg1",
+      "rawText": "Dodane 7 dni temu\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 12\n\n1600 zł\n+ czynsz: 600 zł/miesiąc\n\nStandard studio overlooking the escarpment | Pets friendly\n\nul. Siennicka, Śródmieście, Gdańsk, pomorskie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n22 m²\nPiętro\n1 piętro\nZobacz opis ogłoszenia\nOferta prywatna",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/noli-gdansk-riverside-ID4yCPt",
+      "rawText": "W tej inwestycji znajdziesz ogłoszenia, spełniające Twoje kryteria\nUkończona\n\n1 / 8\n\nNoli Gdańsk Riverside\n\nul. Siennicka, Śródmieście, Gdańsk, pomorskie\n\nZapytaj o cenę\nLiczba pokoi\n1-2 pokoje\nCena za metr kwadratowy\n18-38 m²\nZobacz opis ogłoszenia\nPodbite\nNoli Gdansk Riverside\nDeweloper\n\nStudio compact | No commission | Pets Friendly |\n\n1600 zł\n+ czynsz: 600 zł/miesiąc\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n19 m²\n\nKawalerka compact | Widok na rzekę | Dla studentów |\n\n1600 zł\n+ czynsz: 600 zł/miesiąc\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n19 m²\n\nKawalerka typu Compact w pełni wyposażona | PRZYJAZNE ZWIERZĘTOM\n\n1600 zł\n+ czynsz: 600 zł/miesiąc\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n19 m²\n\nStandard studio overlooking the escarpment | Pets friendly\n\n1800 zł\n+ czynsz: 600 zł/miesiąc\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n22 m²\nW tej inwestycji znajduje się więcej ogłoszeń\nSprawdź wszystkie ogłoszenia",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/studio-compact-no-commission-pets-friendly-ID4yDgn",
+      "rawText": "W tej inwestycji znajdziesz ogłoszenia, spełniające Twoje kryteria\nUkończona\n\n1 / 8\n\nNoli Gdańsk Riverside\n\nul. Siennicka, Śródmieście, Gdańsk, pomorskie\n\nZapytaj o cenę\nLiczba pokoi\n1-2 pokoje\nCena za metr kwadratowy\n18-38 m²\nZobacz opis ogłoszenia\nPodbite\nNoli Gdansk Riverside\nDeweloper\n\nStudio compact | No commission | Pets Friendly |\n\n1600 zł\n+ czynsz: 600 zł/miesiąc\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n19 m²\n\nKawalerka compact | Widok na rzekę | Dla studentów |\n\n1600 zł\n+ czynsz: 600 zł/miesiąc\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n19 m²\n\nKawalerka typu Compact w pełni wyposażona | PRZYJAZNE ZWIERZĘTOM\n\n1600 zł\n+ czynsz: 600 zł/miesiąc\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n19 m²\n\nStandard studio overlooking the escarpment | Pets friendly\n\n1800 zł\n+ czynsz: 600 zł/miesiąc\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n22 m²\nW tej inwestycji znajduje się więcej ogłoszeń\nSprawdź wszystkie ogłoszenia",
+      "title": "Studio compact | No commission | Pets Friendly |"
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/kawalerka-compact-widok-na-rzeke-dla-studentow-ID4yDji",
+      "rawText": "W tej inwestycji znajdziesz ogłoszenia, spełniające Twoje kryteria\nUkończona\n\n1 / 8\n\nNoli Gdańsk Riverside\n\nul. Siennicka, Śródmieście, Gdańsk, pomorskie\n\nZapytaj o cenę\nLiczba pokoi\n1-2 pokoje\nCena za metr kwadratowy\n18-38 m²\nZobacz opis ogłoszenia\nPodbite\nNoli Gdansk Riverside\nDeweloper\n\nStudio compact | No commission | Pets Friendly |\n\n1600 zł\n+ czynsz: 600 zł/miesiąc\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n19 m²\n\nKawalerka compact | Widok na rzekę | Dla studentów |\n\n1600 zł\n+ czynsz: 600 zł/miesiąc\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n19 m²\n\nKawalerka typu Compact w pełni wyposażona | PRZYJAZNE ZWIERZĘTOM\n\n1600 zł\n+ czynsz: 600 zł/miesiąc\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n19 m²\n\nStandard studio overlooking the escarpment | Pets friendly\n\n1800 zł\n+ czynsz: 600 zł/miesiąc\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n22 m²\nW tej inwestycji znajduje się więcej ogłoszeń\nSprawdź wszystkie ogłoszenia",
+      "title": "Kawalerka compact | Widok na rzekę | Dla studentów |"
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/kawalerka-typu-compact-w-pelni-wyposazona-przyjazne-zwierzetom-ID4yCQ6",
+      "rawText": "W tej inwestycji znajdziesz ogłoszenia, spełniające Twoje kryteria\nUkończona\n\n1 / 8\n\nNoli Gdańsk Riverside\n\nul. Siennicka, Śródmieście, Gdańsk, pomorskie\n\nZapytaj o cenę\nLiczba pokoi\n1-2 pokoje\nCena za metr kwadratowy\n18-38 m²\nZobacz opis ogłoszenia\nPodbite\nNoli Gdansk Riverside\nDeweloper\n\nStudio compact | No commission | Pets Friendly |\n\n1600 zł\n+ czynsz: 600 zł/miesiąc\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n19 m²\n\nKawalerka compact | Widok na rzekę | Dla studentów |\n\n1600 zł\n+ czynsz: 600 zł/miesiąc\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n19 m²\n\nKawalerka typu Compact w pełni wyposażona | PRZYJAZNE ZWIERZĘTOM\n\n1600 zł\n+ czynsz: 600 zł/miesiąc\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n19 m²\n\nStandard studio overlooking the escarpment | Pets friendly\n\n1800 zł\n+ czynsz: 600 zł/miesiąc\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n22 m²\nW tej inwestycji znajduje się więcej ogłoszeń\nSprawdź wszystkie ogłoszenia",
+      "title": "Kawalerka typu Compact w pełni wyposażona | PRZYJAZNE ZWIERZĘTOM"
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/standard-studio-overlooking-the-escarpment-pets-friendly-ID4ArS0",
+      "rawText": "W tej inwestycji znajdziesz ogłoszenia, spełniające Twoje kryteria\nUkończona\n\n1 / 8\n\nNoli Gdańsk Riverside\n\nul. Siennicka, Śródmieście, Gdańsk, pomorskie\n\nZapytaj o cenę\nLiczba pokoi\n1-2 pokoje\nCena za metr kwadratowy\n18-38 m²\nZobacz opis ogłoszenia\nPodbite\nNoli Gdansk Riverside\nDeweloper\n\nStudio compact | No commission | Pets Friendly |\n\n1600 zł\n+ czynsz: 600 zł/miesiąc\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n19 m²\n\nKawalerka compact | Widok na rzekę | Dla studentów |\n\n1600 zł\n+ czynsz: 600 zł/miesiąc\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n19 m²\n\nKawalerka typu Compact w pełni wyposażona | PRZYJAZNE ZWIERZĘTOM\n\n1600 zł\n+ czynsz: 600 zł/miesiąc\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n19 m²\n\nStandard studio overlooking the escarpment | Pets friendly\n\n1800 zł\n+ czynsz: 600 zł/miesiąc\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n22 m²\nW tej inwestycji znajduje się więcej ogłoszeń\nSprawdź wszystkie ogłoszenia",
+      "title": "Standard studio overlooking the escarpment | Pets friendly"
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/studio-typu-compact-w-pelni-wyposazona-blisko-centrum-ID4wQcw",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 20\n\n1600 zł\n+ czynsz: 600 zł/miesiąc\n\nStudio typu Compact w pełni wyposażona BLISKO CENTRUM\n\nul. Siennicka, Śródmieście, Gdańsk, pomorskie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n19 m²\nPiętro\n1 piętro\nZobacz opis ogłoszenia\nPodbite\nOferta prywatna",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/pierwszy-miesiac-gratis-first-month-free-ID4vF85",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 20\n\n1600 zł\n+ czynsz: 1000 zł/miesiąc\n\nPierwszy miesiąc gratis! First month free\n\nSiennicka, Śródmieście, Gdańsk, pomorskie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n22 m²\nPiętro\n2 piętro\nZobacz opis ogłoszenia\nZenHome.com.pl\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/2-pok-stogi-1-pietro-niski-czynsz-ID4AeN2",
+      "rawText": "1600 zł\n+ czynsz: 150 zł/miesiąc\n\n2 pok. | Stogi | 1. piętro | Niski czynsz\n\nul. Ugory, Stogi, Gdańsk, pomorskie\n\nLiczba pokoi\n2 pokoje\nCena za metr kwadratowy\n28 m²\nPiętro\n1 piętro\nZobacz opis ogłoszenia\nDOMO Nieruchomości\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/nowoczesne-mieszkanie-1-pokojowe-w-gdansku-ID4AFiI",
+      "rawText": "Dodane 5 dni temu\n...\n...\n...\n\n1 / 6\n\n1650 zł\n43 zł/m²\n\nNowoczesne mieszkanie 1-pokojowe w Gdańsku\n\nPrzymorze Wielkie, Gdańsk, pomorskie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n38 m²\nPiętro\n2 piętro\nZobacz opis ogłoszenia\nOferta prywatna",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/kawalerka-wynajem-caloroczny-silownia-sauna-i-co-working-ID4xCoY",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 19\n\n1700 zł\n+ czynsz: 1000 zł/miesiąc\n\nKawalerka - wynajem całoroczny + siłownia, sauna i co-working\n\nul. Nad Stawem, Wrzeszcz Dolny, Gdańsk, pomorskie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n20 m²\nPiętro\nparter\nZobacz opis ogłoszenia\nPodbite\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/kawalerka-dlugoterminowo-silownia-sauna-i-co-working-w-cenie-ID4yGWC",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 20\n\n1700 zł\n+ czynsz: 1000 zł/miesiąc\n\nKawalerka -długoterminowo -siłownia, sauna i co-working w cenie\n\nul. Łąkowa, Śródmieście, Gdańsk, pomorskie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n21 m²\nPiętro\n4 piętro\nZobacz opis ogłoszenia\nPodbite\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/gdynia-wzgorze-kawalerka-duzy-balkon-ID4aOf8",
+      "rawText": "...\n...\n...\n...\n...\n\n1 / 8\n\n1700 zł\n47 zł/m²\n\nGdynia Wzgórze | kawalerka | duży balkon\n\nHarcerska, Wzgórze Św. Maksymiliana, Gdynia, pomorskie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n36.45 m²\nPiętro\n3 piętro\nZobacz opis ogłoszenia\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/kawalerka-wynajem-caloroczny-silownia-sauna-i-co-working-ID4xTrc",
+      "rawText": "Paulina Borowska\nBiuro nieruchomości\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 20\n\n1700 zł\n+ czynsz: 1000 zł/miesiąc\n\nKawalerka - wynajem całoroczny + siłownia, sauna i co-working\n\nul. Łąkowa, Śródmieście, Gdańsk, pomorskie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n21 m²\nPiętro\n2 piętro\nPromowane\n\nFRESCO Paulina Borowska\n\nOpiekun oferty\n\nSkontaktuj się",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/gdynia-witomino-mieszkanie-1-pokojowe-ID4yZ29",
+      "rawText": "...\n...\n...\n...\n...\n...\n\n1 / 9\n\n1700 zł\n+ czynsz: 400 zł/miesiąc\n\nGdynia Witomino mieszkanie 1 pokojowe\n\nul. Konwaliowa, Witomino-Radiostacja, Gdynia, pomorskie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n27 m²\nPiętro\n2 piętro\nZobacz opis ogłoszenia\nPodbite\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/first-month-free-pierwszy-miesiac-gratis-ID4xS5t",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 20\n\n1700 zł\n+ czynsz: 1000 zł/miesiąc\n\nfirst month free/ pierwszy miesiąc gratis\n\nŁąkowa, Śródmieście, Gdańsk, pomorskie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n18 m²\nPiętro\n3 piętro\nZobacz opis ogłoszenia\nPodbite\nZenHome.com.pl\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/wynajme-kawalerke-mini-gdansk-srodmiescie-ID4AHS4",
+      "rawText": "Dodane 3 dni temu\n...\n...\n...\n...\n...\n...\n...\n\n1 / 10\n\n1700 zł\n+ czynsz: 500 zł/miesiąc\n\nWynajmę kawalerkę | mini| Gdańsk Śródmieście\n\nul. Wałowa, Śródmieście, Gdańsk, pomorskie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n18 m²\nPiętro\n10+ piętro\nZobacz opis ogłoszenia\nOferta prywatna",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/wynajem-1-pokojowego-mieszkania-z-balkonem-ID4AbZV",
+      "rawText": "...\n...\n...\n...\n...\n...\n\n1 / 9\n\n1750 zł\n+ czynsz: 350 zł/miesiąc\n\nWynajem 1-pokojowego mieszkania z balkonem\n\nul. Józefa Korzeniowskiego, Kamienna Góra, Gdynia, pomorskie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n32 m²\nPiętro\nparter\nZobacz opis ogłoszenia\nPodbite\nOferta prywatna",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/promocja-kawalerka-w-centrum-gdyni-ID4xZS3",
+      "rawText": "...\n...\n...\n...\n...\n\n1 / 8\n\n1750 zł\n+ czynsz: 350 zł/miesiąc\n\nPROMOCJA Kawalerka w centrum Gdyni.\n\nul. Świętojańska, Śródmieście, Gdynia, pomorskie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n23 m²\nPiętro\n3 piętro\nZobacz opis ogłoszenia\nPodbite\nOferta prywatna",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/rezerwacja-ntrum-dlugoterminowo-1-osoba-calkowity-koszt-2500-kawalerka-ID4Aec9",
+      "rawText": "...\n...\n\n1 / 5\n\n1790 zł\n+ czynsz: 300 zł/miesiąc\n\nRezerwacja ntrum długoterminowo 1 osoba całkowity koszt 2500 Kawalerka\n\nul. Stare Domki, Śródmieście, Gdańsk, pomorskie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n15.5 m²\nPiętro\n2 piętro\nZobacz opis ogłoszenia\nOferta prywatna",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/kawalerka-dobra-lokalizacja-ID4zEAY",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 11\n\n1800 zł\n+ czynsz: 600 zł/miesiąc\n\nKAWALERKA | Dobra lokalizacja\n\nWrzeszcz Górny, Gdańsk, pomorskie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n19 m²\nPiętro\n5 piętro\nZobacz opis ogłoszenia\nPodbite\nNoli Gdańsk Wrzeszcz\nDeweloper",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/2-pokoje-38-m-gdynia-grabowek-ID4A27b",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 11\n\n1800 zł\n47 zł/m²\n\n2 pokoje - 38 m² - Gdynia Grabówek\n\nGrabówek, Gdynia, pomorskie\n\nLiczba pokoi\n2 pokoje\nCena za metr kwadratowy\n38 m²\nPiętro\n2 piętro\nZobacz opis ogłoszenia\nMJMS Nieruchomości\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/kawalerka-wynajem-caloroczny-silownia-sauna-i-co-working-ID4y61w",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 20\n\n1800 zł\n+ czynsz: 1000 zł/miesiąc\n\nKawalerka - wynajem całoroczny + siłownia, sauna i co-working\n\nul. Siennicka, Śródmieście, Gdańsk, pomorskie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n24 m²\nPiętro\n2 piętro\nZobacz opis ogłoszenia\nPodbite\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/hpr/pl/oferta/mieszkanie-dla-pracownikow-rotmanka-ID4tMoK",
+      "rawText": "850 zł+ czynsz: 850 zł/miesiącMieszkanie dla pracowników- Rotmankaul. Aleja Piłsudskiego, Rotmanka, Pruszcz Gdański, gdański, pomorskieLiczba pokoi2 pokojeCena za metr kwadratowy65 m²PiętroparterZobacz opis ogłoszeniaPodbiteBiuro nieruchomości",
+      "title": "Mieszkanie dla pracowników- Rotmanka"
+    }
+  ]
+}

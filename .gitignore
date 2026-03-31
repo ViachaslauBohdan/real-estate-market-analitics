@@ -1,0 +1,10 @@
+node_modules/
+dist/
+data/*.json
+!data/externals.json
+data/aggregate-history.json
+data/*.db
+!data/.gitkeep
+.env
+.DS_Store
+web/dist/

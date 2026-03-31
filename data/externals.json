@@ -1,0 +1,11 @@
+{
+  "incomeByCity": {
+    "poznan": { "medianMonthly": 7200, "source": "Illustrative — replace with GUS / survey figure" },
+    "warszawa": { "medianMonthly": 9000, "source": "Illustrative" },
+    "krakow": { "medianMonthly": 7500, "source": "Illustrative" },
+    "wroclaw": { "medianMonthly": 7000, "source": "Illustrative" },
+    "lodz": { "medianMonthly": 6200, "source": "Illustrative" },
+    "katowice": { "medianMonthly": 6500, "source": "Illustrative" },
+    "gdansk": { "medianMonthly": 6800, "source": "Illustrative" }
+  }
+}

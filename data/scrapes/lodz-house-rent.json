@@ -1,0 +1,121 @@
+{
+  "meta": {
+    "cityKey": "lodz",
+    "segment": "house-rent",
+    "scrapedAt": "2026-03-30T17:18:59.552Z",
+    "url": "https://www.otodom.pl/pl/wyniki/wynajem/dom/lodzkie/lodz/lodz/lodz?ownerTypeSingleSelect=ALL&distanceRadius=10&by=PRICE&direction=ASC",
+    "pageCount": 1
+  },
+  "listings": [
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/do-wynajecia-komfortowy-dom-107-m-osiedle-brzozowa-aleja-2-ID4AvYl",
+      "rawText": "1 / 12\n\n6000 zł\n56 zł/m²\n\nDo wynajęcia komfortowy dom - 107 m² | Osiedle Brzozowa Aleja 2\n\nKlementynkowa, Nowosolna, Widzew, Łódź, łódzkie\n\nCena za metr kwadratowy\n107 m²\nZobacz opis ogłoszenia\nOferta prywatna",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/do-wynajecia-dom-pietro-5pokoi-lodz-andrespol-ID4tnio",
+      "rawText": "...\n...\n...\n...\n...\n...\n\n1 / 9\n\n3000 zł\n+ czynsz: 1000 zł/miesiąc\n\nDo wynajęcia dom piętro 5pokoi Łódź Andrespol\n\nJanówka, Andrespol, łódzki wschodni, łódzkie\n\nLiczba pokoi\n10+ pokoi\nCena za metr kwadratowy\n135 m²\nZobacz opis ogłoszenia\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/dom-ul-jedwabnicza-okolica-ul-tomaszowskiej-ID4A8Sx",
+      "rawText": "...\n...\n...\n...\n...\n...\n\n1 / 9\n\n3200 zł\n38 zł/m²\n\nDom ul.Jedwabnicza -okolica ul. Tomaszowskiej\n\nul. Jedwabnicza, Wiskitno, Górna, Łódź, łódzkie\n\nLiczba pokoi\n3 pokoje\nCena za metr kwadratowy\n84 m²\nZobacz opis ogłoszenia\nPodbite\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/gora-domu-z-oddzielnym-wejsciem-ogrod-ID4Ayxs",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 17\n\n3500 zł\n+ czynsz: 0 zł/miesiąc\n\nGóra domu z oddzielnym wejściem/ ogród\n\nCynowa, Rogi, Bałuty, Łódź, łódzkie\n\nLiczba pokoi\n4 pokoje\nCena za metr kwadratowy\n70 m²\nZobacz opis ogłoszenia\nPodbite\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/dom-na-wynajem-w-lodzi-z-ogrodem-i-garazem-ID4A2Hx",
+      "rawText": "1 / 3\n\n4997 zł\n+ czynsz: 0 zł/miesiąc\n\nDom na wynajem w Łodzi z ogrodem i garażem\n\nul. Listopadowa, Sikawa, Widzew, Łódź, łódzkie\n\nLiczba pokoi\n4 pokoje\nCena za metr kwadratowy\n160 m²\nZobacz opis ogłoszenia\nMIX - Zawsze bez prowizji\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/nowy-dom-szeregowy-stawy-stefanskiego-ID4AGvP",
+      "rawText": "Dodane 4 dni temu\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 20\n\n5000 zł\n59 zł/m²\n\nNowy dom szeregowy - Stawy Stefańskiego\n\nZastawna, Stara Gadka, Rzgów, łódzki wschodni, łódzkie\n\nLiczba pokoi\n5 pokoi\nCena za metr kwadratowy\n84.12 m²\nZobacz opis ogłoszenia\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/przestronny-dom-z-ogrodem-garazem-w-spokojnej-i-cichej-dzielnicy-ID4AC69",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 17\n\n5100 zł\n+ czynsz: 0 zł/miesiąc\n\nPrzestronny dom z ogrodem, garażem w spokojnej i cichej dzielnicy.\n\nRadogoszcz, Bałuty, Łódź, łódzkie\n\nLiczba pokoi\n6 pokoi\nCena za metr kwadratowy\n270 m²\nZobacz opis ogłoszenia\nOferta prywatna",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/lokal-uslugowy-140-m-biuro-gabinety-szkola-klinika-urody-ID4AzQA",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 13\n\n5400 zł\n39 zł/m²\n\nLokal usługowy 140 m² – biuro / gabinety / szkoła / klinika urody\n\nul. Tadeusza Gajcego, Olechów, Widzew, Łódź, łódzkie\n\nCena za metr kwadratowy\n140 m²\nZobacz opis ogłoszenia\nOferta prywatna",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/wygodny-dom-na-zdrowiu-wynajme-ID46CcX",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 16\n\n5500 zł\n18 zł/m²\n\nWygodny dom na Zdrowiu wynajmę\n\nul. Czołgistów 4, Złotno, Polesie, Łódź, łódzkie\n\nLiczba pokoi\n5 pokoi\nCena za metr kwadratowy\n300 m²\nZobacz opis ogłoszenia\nOferta prywatna",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/nowoczesny-blizniak-na-ogrodz-osiedlu-arturowek-ID4Aymb",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 17\n\n6500 zł\n69 zł/m²\n\nNowoczesny Bliźniak, na ogrodz. osiedlu, Arturówek\n\nŁagiewniki, Bałuty, Łódź, łódzkie\n\nLiczba pokoi\n4 pokoje\nCena za metr kwadratowy\n94.15 m²\nZobacz opis ogłoszenia\nPROPERTY Agencja Nieruchomości Dębski Andrzej\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/dom-167-47-m-dobra-ID4AxjU",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 20\n\n6800 zł\n41 zł/m²\n\nDom, 167,47 m², Dobra\n\nDworzaczka, Dobra, Stryków, zgierski, łódzkie\n\nLiczba pokoi\n5 pokoi\nCena za metr kwadratowy\n167.47 m²\nZobacz opis ogłoszenia\nPodbite\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/dom-z-pieknym-ogrodem-6-pokoi-2-lazienki-ID4AxeW",
+      "rawText": "...\n...\n\nChcesz dowiedzieć się więcej?\n\nSkontaktuj się z opiekunem ogłoszenia\n\nMarcin\n\nOpiekun ogłoszenia\n\nSkontaktuj się\n\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 21\n\n7000 zł\n26 zł/m²\n\nDom z pięknym ogrodem, 6 pokoi, 2 łazienki\n\nul. Strykowska, Wzniesienia Łódzkie, Bałuty, Łódź, łódzkie\n\nLiczba pokoi\n6 pokoi\nCena za metr kwadratowy\n268 m²\nZobacz opis ogłoszenia\nFOX PROMOTION S.C.\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/dom-do-wynajecia-dla-studentow-ul-herberta-widzew-ID4zZbw",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 20\n\n7900 zł\n26 zł/m²\n\nDom do wynajęcia dla studentów, ul. Herberta, Widzew\n\nHerberta, Sikawa, Widzew, Łódź, łódzkie\n\nLiczba pokoi\n8 pokoi\nCena za metr kwadratowy\n300 m²\nZobacz opis ogłoszenia\nUNICORN Nieruchomości\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/dom-pracowniczy-na-wynajem-ID4xjuS",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 11\n\n8000 zł\n+ czynsz: 0 zł/miesiąc\n\nDom pracowniczy na wynajem !!!\n\nKsawerów, Ksawerów, pabianicki, łódzkie\n\nLiczba pokoi\n6 pokoi\nCena za metr kwadratowy\n160 m²\nZobacz opis ogłoszenia\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/budynek-na-biura-uslugi-itp-ID4AGaC",
+      "rawText": "Dodane 4 dni temu\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 20\n\n9000 zł\n30 zł/m²\n\nBudynek na Biura, Usługi itp.\n\nok. Al. Włókniarzy, Karolew, Polesie, Łódź, łódzkie\n\nLiczba pokoi\n10+ pokoi\nCena za metr kwadratowy\n300 m²\nZobacz opis ogłoszenia\nPROPERTY Agencja Nieruchomości Dębski Andrzej\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/nowoczesny-dom-170mkw-wola-grzymkowa-rabien-ID4AokS",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 18\n\n9500 zł\n56 zł/m²\n\nNowoczesny dom 170mkw., Wola Grzymkowa, Rąbień\n\nWolska, Wola Grzymkowa, Aleksandrów Łódzki, zgierski, łódzkie\n\nLiczba pokoi\n6 pokoi\nCena za metr kwadratowy\n170 m²\nZobacz opis ogłoszenia\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/do-wynajecia-blizniak-160-m2-z-garazem-nowosolna-ID4jTDf",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 15\n\n10 000 zł\n+ czynsz: 900 zł/miesiąc\n\nDo wynajęcia Bliźniak 160 m2 z garażem, Nowosolna\n\nLudwika Benoit, Nowosolna, Widzew, Łódź, łódzkie\n\nLiczba pokoi\n5 pokoi\nCena za metr kwadratowy\n160 m²\nZobacz opis ogłoszenia\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/komfortowy-dom-z-ogrodem-i-garazem-na-2-auta-281-m-rydzyny-ID4Awfd",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 15\n\n10 500 zł\n+ czynsz: 700 zł/miesiąc\n\nKomfortowy dom z ogrodem i garażem na 2 auta | 281 m² | Rydzyny\n\nOkrężna, Rydzyny, Pabianice, pabianicki, łódzkie\n\nLiczba pokoi\n5 pokoi\nCena za metr kwadratowy\n281 m²\nZobacz opis ogłoszenia\nPodbite\nNieruchomości Anna Kacperska\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/do-wynajecia-blizniak-160-m2-z-garazem-nowosolna-ID4AJlr",
+      "rawText": "Dodane dzisiaj\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 20\n\n11 000 zł\n+ czynsz: 900 zł/miesiąc\n\nDo wynajęcia Bliźniak 160 m2 z garażem, Nowosolna\n\nLudwika Benoit, Nowosolna, Widzew, Łódź, łódzkie\n\nLiczba pokoi\n4 pokoje\nCena za metr kwadratowy\n160 m²\nZobacz opis ogłoszenia\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/hotel-40-osob-13-pokoi-biala-ID44oOv",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 20\n\n13 000 zł\n43 zł/m²\n\nhotel 40 osób 13 pokoi Biała\n\nBiała, Zgierz, zgierski, łódzkie\n\nLiczba pokoi\n10+ pokoi\nCena za metr kwadratowy\n300 m²\nZobacz opis ogłoszenia\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/luksusowa-rezydencja-huta-dlutowska-500m2-dom-2-ha-ID4sbVx",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 15\n\n19 900 zł\n+ czynsz: 19 900 zł/miesiąc\n\nLuksusowa Rezydencja,Huta Dłutowska,500m2 dom+2 ha\n\nul. Brzozowa 1, Huta Dłutowska, Dłutów, pabianicki, łódzkie\n\nLiczba pokoi\n10+ pokoi\nCena za metr kwadratowy\n500 m²\nZobacz opis ogłoszenia\nPodbite\nOferta prywatna",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/hpr/pl/oferta/do-wynajecia-dom-pietro-5pokoi-lodz-andrespol-ID4tnio",
+      "rawText": "3000 zł+ czynsz: 1000 zł/miesiącDo wynajęcia dom piętro 5pokoi Łódź AndrespolJanówka, Andrespol, łódzki wschodni, łódzkieLiczba pokoi10+ pokoiCena za metr kwadratowy135 m²Zobacz opis ogłoszeniaBiuro nieruchomości",
+      "title": "Do wynajęcia dom piętro 5pokoi Łódź Andrespol"
+    }
+  ]
+}

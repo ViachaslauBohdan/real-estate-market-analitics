@@ -1,0 +1,201 @@
+{
+  "meta": {
+    "cityKey": "krakow",
+    "segment": "house-rent",
+    "scrapedAt": "2026-03-30T17:17:12.086Z",
+    "url": "https://www.otodom.pl/pl/wyniki/wynajem/dom/malopolskie/krakow/krakow/krakow?ownerTypeSingleSelect=ALL&distanceRadius=10&by=PRICE&direction=ASC",
+    "pageCount": 1
+  },
+  "listings": [
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/dom-100m2-9ar-dzialka-ogrodzona-klimatyzacja-ID4ABfe",
+      "rawText": "1 / 17\n\n5500 zł\n+ czynsz: 30 zł/miesiąc\n\nDom 100m2 - 9ar - działka ogrodzona, klimatyzacja\n\nOpatkowice, Swoszowice, Kraków, małopolskie\n\nLiczba pokoi\n4 pokoje\nCena za metr kwadratowy\n100 m²\nZobacz opis ogłoszenia\nOferta prywatna",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/dom-na-wynajem-z-mozliwoscia-prowadzenia-dzialalnosci-gospodarczej-ID4zzeT",
+      "rawText": "1 / 5\n\n9900 zł\n+ czynsz: 0 zł/miesiąc\n\nDom na wynajem z możliwością prowadzenia działalności gospodarczej\n\nul. Rysi Stok, Chełm, Zwierzyniec, Kraków, małopolskie\n\nLiczba pokoi\n7 pokoi\nCena za metr kwadratowy\n340 m²\nZobacz opis ogłoszenia\nPodbite\nOferta prywatna",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/wynajme-dom-ID4zF04",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 20\n\n501 zł\n+ czynsz: 3000 zł/miesiąc\n\nwynajme dom\n\nul. Górki, Radziszów, Skawina, krakowski, małopolskie\n\nLiczba pokoi\n3 pokoje\nCena za metr kwadratowy\n120 m²\nZobacz opis ogłoszenia\nOferta prywatna",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/dom-dla-pracownikow-wiele-domow-dostepnych-ID4AEVy",
+      "rawText": "Dodane 5 dni temu\n...\n...\n...\n\n1 / 6\n\n650 zł\n3 zł/m²\n\nDom dla pracownikow / wiele domów dostępnych\n\nNiepołomice, Niepołomice, wielicki, małopolskie\n\nLiczba pokoi\n7 pokoi\nCena za metr kwadratowy\n200 m²\nZobacz opis ogłoszenia\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/dom-w-centum-tylko-pod-magazyn-ID4Age8",
+      "rawText": "Chcesz dowiedzieć się więcej?\n\nSkontaktuj się z opiekunem ogłoszenia\n\nPiotr Zielonka\n\nOpiekun ogłoszenia\n\nSkontaktuj się\n\n1 / 3\n\n2500 zł\n+ czynsz: 0 zł/miesiąc\n\nDom w centum, Tylko Pod Magazyn\n\nWidna, Rakowice, Prądnik Czerwony, Kraków, małopolskie\n\nLiczba pokoi\n6 pokoi\nCena za metr kwadratowy\n160 m²\nZobacz opis ogłoszenia\nPodbite\nPiotr Zielonka\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/dom-mieszkanie-zabawa-wieliczka-ID4ADrp",
+      "rawText": "Dodane 7 dni temu\n...\n...\n...\n...\n\n1 / 7\n\n3500 zł\n44 zł/m²\n\nDom mieszkanie zabawa wieliczka\n\nZabawa, Wieliczka, wielicki, małopolskie\n\nLiczba pokoi\n2 pokoje\nCena za metr kwadratowy\n80 m²\nZobacz opis ogłoszenia\nOferta prywatna",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/dom-biuro-magazyn-kochanow-gm-zabierzow-ID4xSvu",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 17\n\n3500 zł\n44 zł/m²\n\nDom | Biuro| Magazyn| Kochanów gm. Zabierzów\n\nKochanów, Zabierzów, krakowski, małopolskie\n\nLiczba pokoi\n2 pokoje\nCena za metr kwadratowy\n79 m²\nZobacz opis ogłoszenia\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/lokal-dla-8-osob-skawina-ID4AH63",
+      "rawText": "Dodane 3 dni temu\n...\n...\n...\n...\n\n1 / 7\n\n3500 zł\n+ czynsz: 1 zł/miesiąc\n\nLokal dla 8 osob Skawina\n\nul. Bukowska, Skawina, Skawina, krakowski, małopolskie\n\nLiczba pokoi\n3 pokoje\nCena za metr kwadratowy\n70 m²\nZobacz opis ogłoszenia\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/dom-115-m-niepolomice-ID4AFKR",
+      "rawText": "Dodane 5 dni temu\n...\n...\n...\n...\n\n1 / 7\n\n3600 zł\n31 zł/m²\n\nDom, 115 m², Niepołomice\n\nNiepołomice, Niepołomice, wielicki, małopolskie\n\nLiczba pokoi\n4 pokoje\nCena za metr kwadratowy\n115 m²\nZobacz opis ogłoszenia\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/dom-z-ogrodem-na-wynajem-niepolomice-od-czerwca-ID4AJ2Q",
+      "rawText": "Dodane dzisiaj\n...\n...\n...\n...\n...\n...\n...\n\n1 / 10\n\n3600 zł\n54 zł/m²\n\nDom z ogrodem na wynajem – Niepołomice - od czerwca\n\nNiepołomice, Niepołomice, wielicki, małopolskie\n\nLiczba pokoi\n3 pokoje\nCena za metr kwadratowy\n66.5 m²\nZobacz opis ogłoszenia\nOferta prywatna",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/3-pokojowe-mieszkanie-z-ogrodkiem-ID4Asnc",
+      "rawText": "...\n...\n\nChcesz dowiedzieć się więcej?\n\nSkontaktuj się z opiekunem ogłoszenia\n\nKamil Róg\n\nOpiekun ogłoszenia\n\nSkontaktuj się\n\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 21\n\n3800 zł\n+ czynsz: 850 zł/miesiąc\n\n3-pokojowe mieszkanie z ogródkiem!\n\nŚledziejowice, Wieliczka, wielicki, małopolskie\n\nLiczba pokoi\n3 pokoje\nCena za metr kwadratowy\n70 m²\nZobacz opis ogłoszenia\nPodbite\nUnion House\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/dom-3-pokoje-krakow-zielonki-ID4zQDN",
+      "rawText": "3800 zł\n+ czynsz: 0 zł/miesiąc\n\nDom 3 pokoje – Kraków Zielonki\n\nul. Na Zielonki, Tonie, Prądnik Biały, Kraków, małopolskie\n\nLiczba pokoi\n3 pokoje\nCena za metr kwadratowy\n100 m²\nZobacz opis ogłoszenia\nPodbite\nBEATA WCISŁO NIERUCHOMOŚCI\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/dom-wolnostojacy-4-pokoje-duzy-parking-pod-biuro-ID4zRTi",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 14\n\n3800 zł\n+ czynsz: 0 zł/miesiąc\n\nDom wolnostojący 4 pokoje duży parking *pod biuro*\n\nHallerów, Rzozów, Skawina, krakowski, małopolskie\n\nLiczba pokoi\n4 pokoje\nCena za metr kwadratowy\n76.59 m²\nZobacz opis ogłoszenia\nPRO ESTATES SP Z O.O.\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/dom-drewniany-w-ochojnie-ID4qvZL",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 20\n\n4000 zł\n18 zł/m²\n\ndom drewniany w ochojnie\n\njasna, 17, Ochojno, Świątniki Górne, krakowski, małopolskie\n\nLiczba pokoi\n4 pokoje\nCena za metr kwadratowy\n220 m²\nZobacz opis ogłoszenia\nPodbite\nOferta prywatna",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/dom-dla-8-10-osob-pracownikow-ID4AegF",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n\n1 / 10\n\n4000 zł\n+ czynsz: 1 zł/miesiąc\n\nDOM DLA 8-10 OSÓB PRACOWNIKÓW\n\nul. Wincentego Witosa, Kurdwanów, Podgórze Duchackie, Kraków, małopolskie\n\nLiczba pokoi\n3 pokoje\nCena za metr kwadratowy\n75 m²\nZobacz opis ogłoszenia\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/budynek-na-firme-biurarej-ul-lokietka-tonie-ID4zL1j",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 20\n\n4200 zł\n42 zł/m²\n\nbudynek na firmę, biura*rej ul. Łokietka/ Tonie\n\nWładysława Łokietka, Tonie, Prądnik Biały, Kraków, małopolskie\n\nLiczba pokoi\n7 pokoi\nCena za metr kwadratowy\n100 m²\nZobacz opis ogłoszenia\nPodbite\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/4-pokojowy-dom-z-ogrodem-i-parkingiem-skawina-cisza-zielen-od-01-04-ID4vjGW",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 13\n\n4500 zł\n+ czynsz: 0 zł/miesiąc\n\n4-pokojowy dom z ogrodem i parkingiem, Skawina, cisza, zieleń,od 01.04\n\nul. Sadowa, Skawina, Skawina, krakowski, małopolskie\n\nLiczba pokoi\n4 pokoje\nCena za metr kwadratowy\n100 m²\nZobacz opis ogłoszenia\nOferta prywatna",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/przestronny-dom-tyniec-135m2-biuro-ID4ACpy",
+      "rawText": "...\n...\n\nChcesz dowiedzieć się więcej?\n\nSkontaktuj się z opiekunem ogłoszenia\n\nDamian Stąpała\n\nOpiekun ogłoszenia\n\nSkontaktuj się\n\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 16\n\n4500 zł\n34 zł/m²\n\nPrzestronny dom Tyniec 135m2 / Biuro\n\nKrzewowa, Kostrze, Dębniki, Kraków, małopolskie\n\nLiczba pokoi\n4 pokoje\nCena za metr kwadratowy\n133 m²\nZobacz opis ogłoszenia\nPodbite\nESTATEBOOK NIERUCHOMOŚCI DAMIAN STĄPAŁA\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/szeregowy-93m2-4pok-ogrodek-50m2-ul-reformacka-ID4Aw8c",
+      "rawText": "...\n...\n\nChcesz dowiedzieć się więcej?\n\nSkontaktuj się z opiekunem ogłoszenia\n\nKateryna Kononenko\n\nOpiekun ogłoszenia\n\nSkontaktuj się\n\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 20\n\n4900 zł\n53 zł/m²\n\nSzeregowy 93m2, 4pok. ogródek 50m2, ul. Reformacka\n\nul. Reformacka, Wieliczka, Wieliczka, wielicki, małopolskie\n\nLiczba pokoi\n4 pokoje\nCena za metr kwadratowy\n93 m²\nZobacz opis ogłoszenia\nWIZ ESTATES\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/dom-w-swoszowicach-ID4At6z",
+      "rawText": "...\n...\n\nChcesz dowiedzieć się więcej?\n\nSkontaktuj się z opiekunem ogłoszenia\n\nJakub Dobosz\n\nOpiekun ogłoszenia\n\nSkontaktuj się\n\n...\n...\n...\n...\n\n1 / 10\n\n5000 zł\n+ czynsz: 0 zł/miesiąc\n\nDom w Swoszowicach\n\nMaksymiliana Nowickiego, Wróblowice, Swoszowice, Kraków, małopolskie\n\nLiczba pokoi\n4 pokoje\nCena za metr kwadratowy\n150 m²\nZobacz opis ogłoszenia\nLakado\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/od-kwietnia-dom-dla-10-12-pracownikow-wegrzce-ID4AltH",
+      "rawText": "...\n...\n\nChcesz dowiedzieć się więcej?\n\nSkontaktuj się z opiekunem ogłoszenia\n\nAdam Dudzik\n\nOpiekun ogłoszenia\n\nSkontaktuj się\n\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 17\n\n5000 zł\n63 zł/m²\n\nOd kwietnia | Dom dla 10-12 pracowników | Węgrzce\n\nWęgrzce, Zielonki, krakowski, małopolskie\n\nLiczba pokoi\n3 pokoje\nCena za metr kwadratowy\n80 m²\nZobacz opis ogłoszenia\nGrupa Gamp\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/nowoczesny-dom-szeregowy-ID4AweI",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 20\n\n5000 zł\n+ czynsz: 1800 zł/miesiąc\n\nNowoczesny dom szeregowy\n\nul. Jabłoniowa, Libertów, Mogilany, krakowski, małopolskie\n\nLiczba pokoi\n4 pokoje\nCena za metr kwadratowy\n100 m²\nZobacz opis ogłoszenia\nOferta prywatna",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/libertow-segment-4pok-100m2-do-wynajecia-ID4AHhg",
+      "rawText": "Dodane 3 dni temu\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 14\n\n5000 zł\n50 zł/m²\n\nLibertów segment 4pok 100m2 DO WYNAJĘCIA\n\nLibertów, Mogilany, krakowski, małopolskie\n\nLiczba pokoi\n4 pokoje\nCena za metr kwadratowy\n100 m²\nZobacz opis ogłoszenia\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/debniki-tyniec-dom-85m2-3pok-do-wynajecia-ID4AD5h",
+      "rawText": "Dodane 7 dni temu\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 20\n\n5200 zł\n61 zł/m²\n\nDębniki-Tyniec dom 85m2 3pok DO WYNAJĘCIA\n\nul. Podgórki Tynieckie, Tyniec, Dębniki, Kraków, małopolskie\n\nLiczba pokoi\n3 pokoje\nCena za metr kwadratowy\n85 m²\nZobacz opis ogłoszenia\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/komfortowy-parter-domu-z-ogrodem-kryspinow-ID4Aw84",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 14\n\n5300 zł\n35 zł/m²\n\nKomfortowy, parter domu z ogrodem - Kryspinów\n\nBudzyń, Liszki, krakowski, małopolskie\n\nLiczba pokoi\n7 pokoi\nCena za metr kwadratowy\n150 m²\nZobacz opis ogłoszenia\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/dom-maslomiaca-187m-ID4zhxb",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 20\n\n5500 zł\n29 zł/m²\n\nDom Masłomiąca 187m\n\nul. Spacerowa, Masłomiąca, Michałowice, krakowski, małopolskie\n\nLiczba pokoi\n4 pokoje\nCena za metr kwadratowy\n187 m²\nZobacz opis ogłoszenia\nPodbite\nPółnoc Franczyza\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/3-osobne-pokoje-167m2-ogrod-dom-w-wegrzcach-ID4Adz2",
+      "rawText": "...\n...\n\nChcesz dowiedzieć się więcej?\n\nSkontaktuj się z opiekunem ogłoszenia\n\nAdam Dudzik\n\nOpiekun ogłoszenia\n\nSkontaktuj się\n\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 21\n\n5500 zł\n33 zł/m²\n\n3 osobne pokoje | 167m2 + ogród | Dom w Węgrzcach\n\nWęgrzce, Zielonki, krakowski, małopolskie\n\nLiczba pokoi\n3 pokoje\nCena za metr kwadratowy\n166.88 m²\nZobacz opis ogłoszenia\nGrupa Gamp\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/bibice-blizniak-135m2-4pokoje-osiedle-zamkniete-ID4ACYp",
+      "rawText": "Dodane 7 dni temu\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 16\n\n5500 zł\n41 zł/m²\n\nBibice bliźniak 135m2 4pokoje osiedle zamknięte\n\nBibice, Zielonki, krakowski, małopolskie\n\nLiczba pokoi\n4 pokoje\nCena za metr kwadratowy\n135 m²\nZobacz opis ogłoszenia\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/dom-w-zabierzowie-pod-lasem-z-garazem-ID4Af6Q",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 13\n\n5500 zł\n+ czynsz: 1 zł/miesiąc\n\nDom w Zabierzowie. Pod lasem z garażem\n\nul. Białych Brzóz, Zabierzów, Zabierzów, krakowski, małopolskie\n\nLiczba pokoi\n4 pokoje\nCena za metr kwadratowy\n140 m²\nZobacz opis ogłoszenia\nPodbite\nJarosław Utnik Nieruchomości\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/dom-dla-15-20-pracownikow-ID4zQgb",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 11\n\n5500 zł\n+ czynsz: 1 zł/miesiąc\n\nDom dla 15 - 20 Pracowników\n\nul. Niebieska, Piaski Wielkie, Podgórze Duchackie, Kraków, małopolskie\n\nCena za metr kwadratowy\n200 m²\nZobacz opis ogłoszenia\nPodbite\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/ogrod-poddasze-swiatlowod-blisko-krakowa-ID4AfE3",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 13\n\n5500 zł\n+ czynsz: 0 zł/miesiąc\n\nOgród, poddasze, światłowód, blisko Krakowa\n\nB4, Węgrzce, Zielonki, krakowski, małopolskie\n\nLiczba pokoi\n5 pokoi\nCena za metr kwadratowy\n140 m²\nZobacz opis ogłoszenia\nPodbite\nNowak Estate\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/nowoczesny-dom-z-tarasem-ID423SK",
+      "rawText": "...\n...\n\nChcesz dowiedzieć się więcej?\n\nSkontaktuj się z opiekunem ogłoszenia\n\nHamilton May Kraków\n\nOpiekun ogłoszenia\n\nSkontaktuj się\n\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 21\n\n5800 zł\n+ czynsz: 200 zł/miesiąc\n\nNowoczesny dom z tarasem \n\nPylna, Chełm, Zwierzyniec, Kraków, małopolskie\n\nLiczba pokoi\n3 pokoje\nCena za metr kwadratowy\n76 m²\nZobacz opis ogłoszenia\nPodbite\nHamilton May\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/mogilany-blizniak-150m2-4pok-do-wynajecia-ID4ADmC",
+      "rawText": "Dodane 7 dni temu\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 19\n\n5900 zł\n39 zł/m²\n\nMogilany bliźniak 150m2 4pok DO WYNAJĘCIA\n\nMogilany, Mogilany, krakowski, małopolskie\n\nLiczba pokoi\n4 pokoje\nCena za metr kwadratowy\n150 m²\nZobacz opis ogłoszenia\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/dom-249-81-m-krakow-ID4yMDv",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 20\n\n5900 zł\n24 zł/m²\n\nDom, 249,81 m², Kraków\n\nul. gen. Antoniego Szyllinga, Jugowice, Swoszowice, Kraków, małopolskie\n\nLiczba pokoi\n6 pokoi\nCena za metr kwadratowy\n249.81 m²\nZobacz opis ogłoszenia\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/komfortowy-dom-wsrod-zieleni-spokoj-zabierzow-ID4qW25",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 20\n\n5950 zł\n30 zł/m²\n\nKomfortowy dom wśród zieleni, spokój - Zabierzów\n\nZabierzów, Zabierzów, krakowski, małopolskie\n\nLiczba pokoi\n4 pokoje\nCena za metr kwadratowy\n200 m²\nZobacz opis ogłoszenia\nPodbite\nOferta prywatna",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/zabierzow-dom-200m2-4pok-do-wynajecia-ID4AHda",
+      "rawText": "Dodane 3 dni temu\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 17\n\n5950 zł\n30 zł/m²\n\nZabierzów dom 200m2 4pok DO WYNAJĘCIA\n\nZabierzów, Zabierzów, krakowski, małopolskie\n\nLiczba pokoi\n4 pokoje\nCena za metr kwadratowy\n200 m²\nZobacz opis ogłoszenia\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/wyjatkowy-dom-do-wynajecia-rejon-ul-podgorki-ID4AkmR",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 20\n\n6000 zł\n27 zł/m²\n\nWyjątkowy dom do wynajęcia - Rejon ul. Podgórki\n\nul. Podgórki, Swoszowice, Swoszowice, Kraków, małopolskie\n\nLiczba pokoi\n5 pokoi\nCena za metr kwadratowy\n220 m²\nZobacz opis ogłoszenia\nPodbite\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/hpr/pl/oferta/wynajme-dom-ID4zF04",
+      "rawText": "501 zł+ czynsz: 3000 zł/miesiącwynajme domul. Górki, Radziszów, Skawina, krakowski, małopolskieLiczba pokoi3 pokojeCena za metr kwadratowy120 m²Zobacz opis ogłoszeniaOferta prywatna",
+      "title": "wynajme dom"
+    }
+  ]
+}

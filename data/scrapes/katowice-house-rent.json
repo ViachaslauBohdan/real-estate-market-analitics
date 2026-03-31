@@ -1,0 +1,196 @@
+{
+  "meta": {
+    "cityKey": "katowice",
+    "segment": "house-rent",
+    "scrapedAt": "2026-03-30T17:18:24.607Z",
+    "url": "https://www.otodom.pl/pl/wyniki/wynajem/dom/slaskie/katowice/katowice/katowice?ownerTypeSingleSelect=ALL&distanceRadius=10&by=PRICE&direction=ASC",
+    "pageCount": 1
+  },
+  "listings": [
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/wynajme-dom-dla-pracownikow-firm-3-pokojowe-10-os-ID4jx7o",
+      "rawText": "1 / 10\n\n4200 zł\n60 zł/m²\n\nWynajmę dom dla pracowników firm 3- pokojowe 10 os\n\nKostuchna, Katowice, śląskie\n\nLiczba pokoi\n3 pokoje\nCena za metr kwadratowy\n70 m²\nZobacz opis ogłoszenia\nPodbite\nOferta prywatna",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/noclegi-dla-firm-pracownikow-sosnowcu-dandowka-ID4m3o1",
+      "rawText": "1 / 20\n\n6990 zł\n+ czynsz: 6990 zł/miesiąc\n\nNoclegi dla firm, pracowników, Sosnowcu-Dańdówka\n\nDańdówka, Sosnowiec, śląskie\n\nLiczba pokoi\n6 pokoi\nCena za metr kwadratowy\n190 m²\nZobacz opis ogłoszenia\nPodbite\nOferta prywatna",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/wynajme-luksusowy-dom-w-fantastycznej-lokalizacji-ID4mAYn",
+      "rawText": "1 / 20\n\n8000 zł\n53 zł/m²\n\nWynajmę Luksusowy Dom w Fantastycznej Lokalizacji\n\nul. Jaskółek, Sielec, Sosnowiec, śląskie\n\nLiczba pokoi\n5 pokoi\nCena za metr kwadratowy\n150 m²\nZobacz opis ogłoszenia\nPodbite\nOferta prywatna",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/kwatery-pracownicze-noclegi-pracownicze-tychy-ul-oswiecimska-208-ID4zKin",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 11\n\n750 zł\n+ czynsz: 0 zł/miesiąc\n\nKwatery pracownicze / noclegi pracownicze – Tychy, ul. Oświęcimska 208\n\nul. Oświęcimska, Urbanowice, Tychy, śląskie\n\nLiczba pokoi\n9 pokoi\nCena za metr kwadratowy\n200 m²\nZobacz opis ogłoszenia\nPodbite\nGrupa Inwestycyjna MLA Sp.z o.o.\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/wynajme-dom-ID4ABZj",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 14\n\n3000 zł\n+ czynsz: 3000 zł/miesiąc\n\nWynajmę dom\n\nCzeladź, będziński, śląskie\n\nLiczba pokoi\n2 pokoje\nCena za metr kwadratowy\n70 m²\nZobacz opis ogłoszenia\nOferta prywatna",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/sosnowiec-klimontow-pietro-domu-wynajme-ID4qYgE",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 17\n\n3200 zł\n+ czynsz: 0 zł/miesiąc\n\nSosnowiec Klimontów piętro domu wynajmę\n\nKlimontów, Sosnowiec, śląskie\n\nLiczba pokoi\n3 pokoje\nCena za metr kwadratowy\n80 m²\nZobacz opis ogłoszenia\nPodbite\nTITOW NIERUCHOMOŚCI Agata Titow\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/do-najmu-dom-67m2-ul-jozefowska-142-katowice-plus-garaz-ID4AHNC",
+      "rawText": "Dodane 3 dni temu\n...\n\n1 / 4\n\n3499 zł\n+ czynsz: 1 zł/miesiąc\n\nDo najmu dom 67m2 ul. Józefowska 142 Katowice plus garaż\n\nul. Józefowska, Wełnowiec-Józefowiec, Katowice, śląskie\n\nLiczba pokoi\n2 pokoje\nCena za metr kwadratowy\n67 m²\nZobacz opis ogłoszenia\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/dom-140-m-myslowice-ID4yGM4",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n\n1 / 10\n\n3550 zł\n25 zł/m²\n\nDom, 140 m², Mysłowice\n\nMysłowice, śląskie\n\nLiczba pokoi\n6 pokoi\nCena za metr kwadratowy\n140 m²\nZobacz opis ogłoszenia\nPodbite\n\"MARKSON - NIERUCHOMOŚCI\" mgr Rafał Biegun\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/domek-z-ogrodkiem-borowikow-ruda-slaska-ID4AkWA",
+      "rawText": "...\n...\n...\n...\n...\n...\n\n1 / 9\n\n4000 zł\n44 zł/m²\n\nDomek z ogródkiem Borowików Ruda Śląska\n\nul. Borowików, Kochłowice, Ruda Śląska, śląskie\n\nLiczba pokoi\n4 pokoje\nCena za metr kwadratowy\n90 m²\nZobacz opis ogłoszenia\nPodbite\nOferta prywatna",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/dom-w-katowicach-piotrowice-wynajem-ID4jfNv",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 17\n\n4500 zł\n23 zł/m²\n\nDom w Katowicach - Piotrowice wynajem\n\nGłogowa, Kostuchna, Katowice, śląskie\n\nLiczba pokoi\n5 pokoi\nCena za metr kwadratowy\n200 m²\nZobacz opis ogłoszenia\nPodbite\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/dom-szeregowy-dla-pierwszego-najemcy-ID4AJeD",
+      "rawText": "Dodane dzisiaj\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 15\n\n4500 zł\n+ czynsz: 0 zł/miesiąc\n\nDom szeregowy dla pierwszego najemcy.\n\nul. Rafała Pomorskiego, Podlesie, Katowice, śląskie\n\nLiczba pokoi\n3 pokoje\nCena za metr kwadratowy\n80 m²\nZobacz opis ogłoszenia\nMaxHouse\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/panewniki-spokojna-okolica-ID4AiOZ",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 20\n\n4500 zł\n29 zł/m²\n\nPanewniki, spokojna okolica !\n\nul. Bałtycka, Ligota-Panewniki, Katowice, śląskie\n\nLiczba pokoi\n6 pokoi\nCena za metr kwadratowy\n156 m²\nZobacz opis ogłoszenia\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/dom-na-wynajem-zamieszkaj-w-domu-z-telewizji-ID4AlVx",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 20\n\n4800 zł\n+ czynsz: 0 zł/miesiąc\n\nDom na wynajem - zamieszkaj w domu z telewizji\n\nul. Piotra Woźniaka, Śródmieście, Bytom, śląskie\n\nLiczba pokoi\n5 pokoi\nCena za metr kwadratowy\n156 m²\nZobacz opis ogłoszenia\nPodbite\nPrime Home\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/mikolow-kamionka-ID4AFi0",
+      "rawText": "Dodane 5 dni temu\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 19\n\n4800 zł\n+ czynsz: 4800 zł/miesiąc\n\nMikołów Kamionka\n\nul. Dzwonkowa, Mikołów, mikołowski, śląskie\n\nLiczba pokoi\n4 pokoje\nCena za metr kwadratowy\n130 m²\nZobacz opis ogłoszenia\nOferta prywatna",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/dom-127-m-katowice-ID4z3o8",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 11\n\n5000 zł\n39 zł/m²\n\nDom, 127 m², Katowice\n\nLigota-Panewniki, Katowice, śląskie\n\nLiczba pokoi\n4 pokoje\nCena za metr kwadratowy\n127 m²\nZobacz opis ogłoszenia\nPodbite\n\"MARKSON - NIERUCHOMOŚCI\" mgr Rafał Biegun\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/dom-zamkniete-osiedle-katowice-mile-zacisze-ID4zJzS",
+      "rawText": "...\n...\n\nChcesz dowiedzieć się więcej?\n\nSkontaktuj się z opiekunem ogłoszenia\n\nMarcin\n\nOpiekun ogłoszenia\n\nSkontaktuj się\n\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 21\n\n5300 zł\n32 zł/m²\n\nDom - zamkniete osiedle - Katowice, Mile Zacisze!\n\nPiotrowice-Ochojec, Katowice, śląskie\n\nLiczba pokoi\n5 pokoi\nCena za metr kwadratowy\n165 m²\nZobacz opis ogłoszenia\nArt Property\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/nowoczesny-segment-z-tarasem-88-mkw-4-p-ID4pDEw",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 20\n\n5500 zł\n62 zł/m²\n\nNowoczesny segment z tarasem!!, 88 mkw, 4 p !\n\nul. Ludwika Musioła, Mikołów, mikołowski, śląskie\n\nLiczba pokoi\n4 pokoje\nCena za metr kwadratowy\n88.68 m²\nZobacz opis ogłoszenia\nPodbite\nWeiss Sp.k.\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/do-wynajecia-dom-blisko-jeziora-rogoznik-bez-posrednikw-ID4vHM4",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 20\n\n5500 zł\n+ czynsz: 5500 zł/miesiąc\n\nDO wynajecia dom blisko jeziora Rogoznik bez pośrednikòw\n\nŚródmieście, Katowice, śląskie\n\nCena za metr kwadratowy\n200 m²\nZobacz opis ogłoszenia\nPodbite\nOferta prywatna",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/dom-parterowy-z-ogrodkiem-ID4AiRr",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n\n1 / 10\n\n5500 zł\n73 zł/m²\n\nDom parterowy z ogródkiem\n\nŚródmieście, Katowice, śląskie\n\nLiczba pokoi\n3 pokoje\nCena za metr kwadratowy\n75 m²\nZobacz opis ogłoszenia\nPodbite\nTWM BIURO NIERUCHOMOŚCI\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/kameralne-osiedle-3-sypialnie-2-lazienki-garaz-klimatyzacja-ID4Akwj",
+      "rawText": "...\n...\n\nChcesz dowiedzieć się więcej?\n\nSkontaktuj się z opiekunem ogłoszenia\n\nASPEN Nieruchomości\n\nOpiekun ogłoszenia\n\nSkontaktuj się\n\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 21\n\n5600 zł\n+ czynsz: 0 zł/miesiąc\n\nKameralne osiedle, 3 sypialnie, 2 łazienki, garaż klimatyzacja\n\nul. Karola Kornasa, Piotrowice-Ochojec, Katowice, śląskie\n\nLiczba pokoi\n4 pokoje\nCena za metr kwadratowy\n135 m²\nZobacz opis ogłoszenia\nPodbite\nASPEN Nieruchomości\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/dom-dla-pracownikow-strefa-ekonomiczna-dla-18-osob-ID4mqUL",
+      "rawText": "...\n...\n...\n...\n...\n...\n\n1 / 9\n\n6000 zł\n30 zł/m²\n\nDom dla pracowników, strefa ekonomiczna, dla 18 osób\n\nDębowa Góra, Sosnowiec, śląskie\n\nLiczba pokoi\n5 pokoi\nCena za metr kwadratowy\n200 m²\nZobacz opis ogłoszenia\nPodbite\nOferta prywatna",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/szeregowiec-na-wynajem-bez-prowizji-ID4gaa9",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 11\n\n6000 zł\n+ czynsz: 6000 zł/miesiąc\n\nSzeregowiec na wynajem- bez prowizji!!\n\nOsiedle Saskie, Podlesie, Katowice, śląskie\n\nLiczba pokoi\n4 pokoje\nCena za metr kwadratowy\n134 m²\nZobacz opis ogłoszenia\nPodbite\nOferta prywatna",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/katowice-kostuchna-wyposazony-dom-do-wynajecia-ID4AE2I",
+      "rawText": "Dodane 6 dni temu\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 16\n\n6200 zł\n+ czynsz: 0 zł/miesiąc\n\nKatowice, Kostuchna - wyposażony dom do wynajęcia\n\nTadeusza Boya Żeleńskiego, Kostuchna, Katowice, śląskie\n\nLiczba pokoi\n4 pokoje\nCena za metr kwadratowy\n121 m²\nZobacz opis ogłoszenia\nPodbite\nLoft4U\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/dom-dla-pracownikow-katowice-ul-soltysia-ID4iKvg",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 14\n\n6500 zł\n+ czynsz: 1 zł/miesiąc\n\nDom dla pracowników – Katowice ul. Sołtysia\n\nul. Sołtysia, Podlesie, Katowice, śląskie\n\nLiczba pokoi\n4 pokoje\nCena za metr kwadratowy\n320 m²\nZobacz opis ogłoszenia\nPodbite\nOferta prywatna",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/noclegi-dla-pracownikow-firm-wysoki-standard-pelne-wyposazenie-ID3frcA",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 19\n\n6500 zł\n33 zł/m²\n\nNoclegi dla pracowników firm wysoki standard pełne wyposażenie\n\nZagórze Północ, Sosnowiec, śląskie\n\nLiczba pokoi\n5 pokoi\nCena za metr kwadratowy\n200 m²\nZobacz opis ogłoszenia\nPodbite\nOferta prywatna",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/noclegi-dla-pracownikow-firm-wysoki-standard-pelne-wyposazenie-ID4yE3e",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 20\n\n6500 zł\n33 zł/m²\n\nNoclegi dla pracowników firm wysoki standard pełne wyposażenie\n\nul. Emilii Plater, Zagórze Północ, Sosnowiec, śląskie\n\nLiczba pokoi\n4 pokoje\nCena za metr kwadratowy\n200 m²\nZobacz opis ogłoszenia\nPodbite\nOferta prywatna",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/blisko-lasu-i-bazantowa-5-sypialni-ID4Ay6p",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 20\n\n6900 zł\n38 zł/m²\n\nBlisko lasu i Bażantowa, 5 sypialni !\n\nul. Łopianowa, Kostuchna, Katowice, śląskie\n\nLiczba pokoi\n6 pokoi\nCena za metr kwadratowy\n182.48 m²\nZobacz opis ogłoszenia\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/dom-180-m-sosnowiec-ID4Aq5x",
+      "rawText": "...\n...\n...\n\n1 / 6\n\n7000 zł\n+ czynsz: 0 zł/miesiąc\n\nDom, 180 m², Sosnowiec\n\nKlimontów, Sosnowiec, śląskie\n\nLiczba pokoi\n6 pokoi\nCena za metr kwadratowy\n180 m²\nZobacz opis ogłoszenia\nPodbite\n\"MARKSON - NIERUCHOMOŚCI\" mgr Rafał Biegun\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/dom-szeregowy-brynow-5-pokoi-ID4AwjV",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 15\n\n7000 zł\n35 zł/m²\n\nDom szeregowy Brynów 5 pokoi\n\nKossak Szczuckiej, Załęska Hałda-Brynów, Katowice, śląskie\n\nLiczba pokoi\n5 pokoi\nCena za metr kwadratowy\n200 m²\nZobacz opis ogłoszenia\nABI Nieruchomości\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/paprocany-nowoczesny-dom-do-wynajecia-ID4AHZJ",
+      "rawText": "Dodane 2 dni temu\n...\n...\n\nChcesz dowiedzieć się więcej?\n\nSkontaktuj się z opiekunem ogłoszenia\n\nAdam Sosna\n\nOpiekun ogłoszenia\n\nSkontaktuj się\n\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 21\n\n7000 zł\n54 zł/m²\n\nPaprocany, nowoczesny dom do wynajęcia\n\nul. św. Józefa, Paprocany, Tychy, śląskie\n\nLiczba pokoi\n4 pokoje\nCena za metr kwadratowy\n130.74 m²\nZobacz opis ogłoszenia\nCNF Sp. z o.o Sp. K\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/dom-do-wynajecia-dla-pracownikow-tychy-ID4fKHy",
+      "rawText": "...\n\n1 / 4\n\n7500 zł\n38 zł/m²\n\nDom Do Wynajęcia Dla Pracowników Tychy\n\nWilkowyje, Tychy, śląskie\n\nLiczba pokoi\n10+ pokoi\nCena za metr kwadratowy\n200 m²\nZobacz opis ogłoszenia\nPodbite\nREMI-DOM Sp.z o.o.\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/osiedle-bazantow-ID4ADXQ",
+      "rawText": "Dodane 6 dni temu\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 15\n\n7900 zł\n48 zł/m²\n\nOsiedle Bażantów\n\nul. Zdzisława Hierowskiego, Kostuchna, Katowice, śląskie\n\nLiczba pokoi\n4 pokoje\nCena za metr kwadratowy\n165 m²\nZobacz opis ogłoszenia\nTWM BIURO NIERUCHOMOŚCI\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/elegancki-sloneczny-dom-z-duzym-ogrodem-do-negocjacji-ID4AFih",
+      "rawText": "Dodane 5 dni temu\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 16\n\n8500 zł\n53 zł/m²\n\nElegancki słoneczny dom z dużym ogrodem, do negocjacji\n\nul. Lawendowa, Sielec, Sosnowiec, śląskie\n\nLiczba pokoi\n4 pokoje\nCena za metr kwadratowy\n160 m²\nZobacz opis ogłoszenia\nOferta prywatna",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/podlesie-wolnostojacy-7pok-garaz-dwustanowiskowy-ID4zgQ8",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 20\n\n9000 zł\n27 zł/m²\n\nPodlesie, wolnostojący 7pok garaż dwustanowiskowy\n\nPodlesie, Katowice, śląskie\n\nLiczba pokoi\n7 pokoi\nCena za metr kwadratowy\n335 m²\nZobacz opis ogłoszenia\nPodbite\nEljot Justyna Żabska\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/dom-147-m-dzialka-2667-m-do-zamieszkania-ID4AB22",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 20\n\n9000 zł\n+ czynsz: 0 zł/miesiąc\n\nDom 147 m² | Działka 2667 m² | Do zamieszkania\n\nBotaniczna, Mikołów, mikołowski, śląskie\n\nLiczba pokoi\n4 pokoje\nCena za metr kwadratowy\n147.2 m²\nZobacz opis ogłoszenia\nPodbite\nVAX Sp. z o.o.\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/dom-z-basenem-sauna-i-przestronnym-ogrodem-ID4A70Y",
+      "rawText": "...\n...\n...\n...\n...\n...\n\n1 / 9\n\n14 000 zł\n23 zł/m²\n\nDom z basenem sauną i przestronnym ogrodem\n\nŚródmieście, Bytom, śląskie\n\nLiczba pokoi\n6 pokoi\nCena za metr kwadratowy\n600 m²\nZobacz opis ogłoszenia\nNotus Finanse S.A.\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/hpr/pl/oferta/kwatery-pracownicze-noclegi-pracownicze-tychy-ul-oswiecimska-208-ID4zKin",
+      "rawText": "750 zł+ czynsz: 0 zł/miesiącKwatery pracownicze / noclegi pracownicze – Tychy, ul. Oświęcimska 208ul. Oświęcimska, Urbanowice, Tychy, śląskieLiczba pokoi9 pokoiCena za metr kwadratowy200 m²Zobacz opis ogłoszeniaPodbiteGrupa Inwestycyjna MLA Sp.z o.o.Biuro nieruchomości",
+      "title": "Kwatery pracownicze / noclegi pracownicze – Tychy, ul. Oświęcimska 208"
+    }
+  ]
+}

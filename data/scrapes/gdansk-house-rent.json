@@ -1,0 +1,196 @@
+{
+  "meta": {
+    "cityKey": "gdansk",
+    "segment": "house-rent",
+    "scrapedAt": "2026-03-30T17:17:49.022Z",
+    "url": "https://www.otodom.pl/pl/wyniki/wynajem/dom/pomorskie/gdansk/gdansk/gdansk?ownerTypeSingleSelect=ALL&distanceRadius=10&by=PRICE&direction=ASC",
+    "pageCount": 1
+  },
+  "listings": [
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/przestronny-dom-szeregowy-w-gdansku-osowa-ID4AFJP",
+      "rawText": "Dodane 5 dni temu\n\n1 / 18\n\n5500 zł\n+ czynsz: 0 zł/miesiąc\n\nPrzestronny dom szeregowy w Gdańsku Osowa\n\nul. Syriusza, Osowa, Gdańsk, pomorskie\n\nLiczba pokoi\n4 pokoje\nCena za metr kwadratowy\n150 m²\nZobacz opis ogłoszenia\nOferta prywatna",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/fotowoltaika-pompa-ciepla-6-pokoi-700-metrow-szkola-ID4AjAt",
+      "rawText": "1 / 15\n\n6500 zł\n46 zł/m²\n\nfotowoltaika, pompa ciepła, 6 pokoi, 700 metrów szkoła\n\nBojano, Szemud, wejherowski, pomorskie\n\nLiczba pokoi\n6 pokoi\nCena za metr kwadratowy\n140 m²\nZobacz opis ogłoszenia\nPodbite\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/dom-blizniak-na-wynajem-jasien-ID4ACC0",
+      "rawText": "Dodane 7 dni temu\n\n1 / 3\n\n8000 zł\n49 zł/m²\n\nDom / bliźniak na wynajem Jasień\n\nul. Oliwkowa, Jasień, Gdańsk, pomorskie\n\nLiczba pokoi\n5 pokoi\nCena za metr kwadratowy\n162 m²\nZobacz opis ogłoszenia\nOferta prywatna",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/dom-pracowniczy-dla-20-osob-pruszcz-gdanski-ID48zz5",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 18\n\n820 zł\n3 zł/m²\n\nDom pracowniczy dla 20 osób - Pruszcz Gdański\n\nAleja Piłsudskiego, Rotmanka, Pruszcz Gdański, gdański, pomorskie\n\nLiczba pokoi\n10 pokoi\nCena za metr kwadratowy\n300 m²\nZobacz opis ogłoszenia\nPodbite\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/kwatera-pracownicza-da-23-osob-zabianka-ID48R3y",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 16\n\n820 zł\n4 zł/m²\n\nKwatera pracownicza da 23 osób - Żabianka\n\nJelenia, Oliwa, Gdańsk, pomorskie\n\nLiczba pokoi\n7 pokoi\nCena za metr kwadratowy\n200 m²\nZobacz opis ogłoszenia\nPodbite\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/dom-dla-pracownikow-gdansk-lostowice-ID4uKCq",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 11\n\n850 zł\n+ czynsz: 850 zł/miesiąc\n\nDom dla pracowników - Gdańsk Łostowice\n\nul. Orląt Lwowskich, Ujeścisko-Łostowice, Gdańsk, pomorskie\n\nLiczba pokoi\n5 pokoi\nCena za metr kwadratowy\n180 m²\nZobacz opis ogłoszenia\nPodbite\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/dom-w-zabudowie-szeregowej-z-ogrodkiem-100m2-ID4AmWT",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 19\n\n3700 zł\n+ czynsz: 600 zł/miesiąc\n\nDom w zabudowie szeregowej z ogródkiem 100m2\n\nZbigniewa Herberta, Pępowo, Żukowo, kartuski, pomorskie\n\nLiczba pokoi\n4 pokoje\nCena za metr kwadratowy\n120 m²\nZobacz opis ogłoszenia\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/tani-dom-do-9-pracownikow-w-samym-centrum-ID4Anuu",
+      "rawText": "...\n...\n...\n...\n\n1 / 7\n\n4000 zł\n40 zł/m²\n\nTani Dom do 9 Pracowników w samym Centrum !!!\n\nWrzeszcz Górny, Gdańsk, pomorskie\n\nLiczba pokoi\n5 pokoi\nCena za metr kwadratowy\n100 m²\nZobacz opis ogłoszenia\nPodbite\nOferta prywatna",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/dom-na-wynajem-dla-pracownikow-chwaszczyno-ID4z26X",
+      "rawText": "...\n...\n\nChcesz dowiedzieć się więcej?\n\nSkontaktuj się z opiekunem ogłoszenia\n\nAlicja Zamojska\n\nOpiekun ogłoszenia\n\nSkontaktuj się\n\n...\n...\n...\n...\n...\n...\n\n1 / 12\n\n4000 zł\n+ czynsz: 0 zł/miesiąc\n\ndom na wynajem dla pracowników Chwaszczyno\n\nGdyńska, Chwaszczyno, Żukowo, kartuski, pomorskie\n\nLiczba pokoi\n6 pokoi\nCena za metr kwadratowy\n180 m²\nZobacz opis ogłoszenia\nPodbite\nConcept Real Estate\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/rezerwacja-do-wynajecia-dom-w-cichej-okolicy-ID4AauZ",
+      "rawText": "...\n...\n\nChcesz dowiedzieć się więcej?\n\nSkontaktuj się z opiekunem ogłoszenia\n\nMagdalena Bogdan\n\nOpiekun ogłoszenia\n\nSkontaktuj się\n\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 19\n\n4000 zł\n25 zł/m²\n\nRezerwacja Do wynajęcia dom w cichej okolicy\n\nul. Marsa, Chwarzno-Wiczlino, Gdynia, pomorskie\n\nLiczba pokoi\n5 pokoi\nCena za metr kwadratowy\n160 m²\nZobacz opis ogłoszenia\nFreedom\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/niepowtarzalny-oryginalny-styl-ID4AdUF",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 20\n\n5000 zł\n+ czynsz: 500 zł/miesiąc\n\nNiepowtarzalny !!! Oryginalny styl !!!\n\nWielkokacka, Witomino-Leśniczówka, Gdynia, pomorskie\n\nLiczba pokoi\n3 pokoje\nCena za metr kwadratowy\n160 m²\nZobacz opis ogłoszenia\nEkspress Nieruchomości\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/jasny-i-funkcjonalny-dom-z-garazem-i-ogrodem-ID4AHBG",
+      "rawText": "Dodane 3 dni temu\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 15\n\n5300 zł\n+ czynsz: 0 zł/miesiąc\n\nJasny i funkcjonalny dom z garażem i ogrodem\n\nKręta, Wielki Kack, Gdynia, pomorskie\n\nLiczba pokoi\n4 pokoje\nCena za metr kwadratowy\n110 m²\nZobacz opis ogłoszenia\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/przestronny-dom-w-gdyni-na-wynajem-ID4zlxw",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 20\n\n5500 zł\n+ czynsz: 1700 zł/miesiąc\n\nPrzestronny dom w Gdyni na wynajem\n\nJanusza Korczaka, Redłowo, Gdynia, pomorskie\n\nLiczba pokoi\n6 pokoi\nCena za metr kwadratowy\n160 m²\nZobacz opis ogłoszenia\nPodbite\nStarnawska&Boleńska Nieruchomości s.c.\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/atrakcyjny-lokal-mieszkalny-w-zabudowie-szeregowej-ID4Atku",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 18\n\n5500 zł\n42 zł/m²\n\nAtrakcyjny lokal mieszkalny w zabudowie szeregowej\n\nHORACEGO, Osowa, Gdańsk, pomorskie\n\nLiczba pokoi\n4 pokoje\nCena za metr kwadratowy\n130.66 m²\nZobacz opis ogłoszenia\nPodbite\nBiuro Nieruchomości Zaleski\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/dom-do-wynajecia-w-gdyni-demptowo-ID4fFMF",
+      "rawText": "...\n...\n\nChcesz dowiedzieć się więcej?\n\nSkontaktuj się z opiekunem ogłoszenia\n\nKrzysztof Przyjemski\n\nOpiekun ogłoszenia\n\nSkontaktuj się\n\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 21\n\n5800 zł\n32 zł/m²\n\nDom do wynajęcia w Gdyni Demptowo.\n\nDemptowo, Gdynia, pomorskie\n\nLiczba pokoi\n6 pokoi\nCena za metr kwadratowy\n180 m²\nZobacz opis ogłoszenia\nPodbite\nRE/MAX Polska - Międzynarodowa Sieć Biur Nieruchomości\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/przestronny-dom-z-ogrodem-gdansk-zakoniczyn-ID4AdIF",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 18\n\n5850 zł\n+ czynsz: 0 zł/miesiąc\n\nPrzestronny dom z ogrodem | Gdańsk Zakoniczyn\n\nI Brygady, Ujeścisko-Łostowice, Gdańsk, pomorskie\n\nLiczba pokoi\n6 pokoi\nCena za metr kwadratowy\n127 m²\nZobacz opis ogłoszenia\nDom & House\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/dom-po-remoncie-w-straszynie-ID4AFI7",
+      "rawText": "Dodane 5 dni temu\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 18\n\n6000 zł\n+ czynsz: 6000 zł/miesiąc\n\nDom po remoncie w Straszynie\n\nStraszyn, Pruszcz Gdański, gdański, pomorskie\n\nLiczba pokoi\n7 pokoi\nCena za metr kwadratowy\n200 m²\nZobacz opis ogłoszenia\nOferta prywatna",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/dom-z-ogrodem-na-wynajem-spokojna-lokalizacja-ID4z04R",
+      "rawText": "...\n...\n\nChcesz dowiedzieć się więcej?\n\nSkontaktuj się z opiekunem ogłoszenia\n\nJulia Sobocińska\n\nOpiekun ogłoszenia\n\nSkontaktuj się\n\n1 / 6\n\n6500 zł\n+ czynsz: 0 zł/miesiąc\n\nDom z ogrodem na wynajem – spokojna lokalizacja\n\nIzydy, Chwarzno-Wiczlino, Gdynia, pomorskie\n\nLiczba pokoi\n5 pokoi\nCena za metr kwadratowy\n166 m²\nZobacz opis ogłoszenia\nPodbite\nEastate Agency\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/funkcjonalny-dom-bdb-lokalizacja-ID4yoIB",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 17\n\n6900 zł\n+ czynsz: 1 zł/miesiąc\n\nFunkcjonalny dom, bdb. lokalizacja.\n\nKwiatowa, Borkowo, Pruszcz Gdański, gdański, pomorskie\n\nLiczba pokoi\n5 pokoi\nCena za metr kwadratowy\n136 m²\nZobacz opis ogłoszenia\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/dom-na-cichym-osiedlu-niedaleko-centrum-gdyni-ID4mFtn",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 20\n\n6900 zł\n55 zł/m²\n\nDom na cichym osiedlu niedaleko centrum Gdyni\n\nul. Spokojna, Mały Kack, Gdynia, pomorskie\n\nLiczba pokoi\n4 pokoje\nCena za metr kwadratowy\n126 m²\nZobacz opis ogłoszenia\nPodbite\nOferta prywatna",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/posiadany-na-wynajem-atrakcyjny-dom-w-zabudowie-sz-ID4qxrj",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 20\n\n7000 zł\n48 zł/m²\n\nPosiadany na wynajem atrakcyjny dom w zabudowie sz\n\nDygasińskiego Adolfa, Zaspa-Rozstaje, Gdańsk, pomorskie\n\nLiczba pokoi\n5 pokoi\nCena za metr kwadratowy\n145 m²\nZobacz opis ogłoszenia\nPodbite\nJATCZAK NIERUCHOMOŚCI JACEK JATCZAK\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/dom-w-zabudowie-szeregowej-175-m-plocka-ID4yJ2A",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 20\n\n7400 zł\n+ czynsz: 1200 zł/miesiąc\n\nDom w zabudowie szeregowej | 175 m² | Płocka\n\nPłocka, Ujeścisko-Łostowice, Gdańsk, pomorskie\n\nLiczba pokoi\n4 pokoje\nCena za metr kwadratowy\n175 m²\nZobacz opis ogłoszenia\nPodbite\nDom & House\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/umeblowany-dom-wolnostojacy-z-garazem-i-fotowoltaika-w-cichej-okolicy-ID4zCXT",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 20\n\n7500 zł\n+ czynsz: 0 zł/miesiąc\n\nUmeblowany dom wolnostojący z garażem i fotowoltaiką w cichej okolicy\n\nKolbudy, Kolbudy, gdański, pomorskie\n\nLiczba pokoi\n5 pokoi\nCena za metr kwadratowy\n153 m²\nZobacz opis ogłoszenia\nOferta prywatna",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/wynajme-dom-200m2-ii-pietrowy-z-ogrodem-i-parkingi-ID4tyIc",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 20\n\n7500 zł\n+ czynsz: 450 zł/miesiąc\n\nWynajmę dom 200m2 II piętrowy z ogrodem i parkingi\n\nPruszcz Gdański, gdański, pomorskie\n\nLiczba pokoi\n7 pokoi\nCena za metr kwadratowy\n200 m²\nZobacz opis ogłoszenia\nPodbite\nOferta prywatna",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/przestronny-i-nowoczesny-dom-na-wynajem-ID4AFak",
+      "rawText": "Dodane 5 dni temu\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 20\n\n7500 zł\n+ czynsz: 0 zł/miesiąc\n\nPrzestronny i Nowoczesny Dom na Wynajem\n\nKlonowa, Lniska, Żukowo, kartuski, pomorskie\n\nLiczba pokoi\n5 pokoi\nCena za metr kwadratowy\n201 m²\nZobacz opis ogłoszenia\nTYSZKIEWICZ NIERUCHOMOŚCI\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/dom-wolnostojacy-kowale-ID4AIC8",
+      "rawText": "Dodane wczoraj\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 20\n\n7900 zł\n21 zł/m²\n\nDom wolnostojący - Kowale\n\nKowale, Kolbudy, gdański, pomorskie\n\nLiczba pokoi\n5 pokoi\nCena za metr kwadratowy\n380 m²\nZobacz opis ogłoszenia\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/na-wynajem-dom-z-garazem-i-duzym-ogrodem-gdansk-ID4AlAE",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 20\n\n8000 zł\n+ czynsz: 800 zł/miesiąc\n\nNa wynajem | Dom z garażem i dużym ogrodem |Gdańsk\n\nWichrowe Wzgórze, Brętowo, Gdańsk, pomorskie\n\nLiczba pokoi\n4 pokoje\nCena za metr kwadratowy\n180 m²\nZobacz opis ogłoszenia\nPodbite\nSWEDA HOUSING Nieruchomości\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/4-pokojowy-dom-w-matemblewie-garaz-ID4Akos",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 14\n\n8500 zł\n24 zł/m²\n\n4 pokojowy dom w Matemblewie + garaż!\n\nNowiec, Brętowo, Gdańsk, pomorskie\n\nLiczba pokoi\n4 pokoje\nCena za metr kwadratowy\n353 m²\nZobacz opis ogłoszenia\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/dom-wolnostojacy-200-m-z-ogrodem-i-garazem-ID4wa4U",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 20\n\n8500 zł\n+ czynsz: 1 zł/miesiąc\n\nDom wolnostojący 200 m² z ogrodem i garażem\n\nBetoniarzy, Kokoszki, Gdańsk, pomorskie\n\nLiczba pokoi\n7 pokoi\nCena za metr kwadratowy\n200 m²\nZobacz opis ogłoszenia\nPodbite\nTYSZKIEWICZ NIERUCHOMOŚCI\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/dom-4-pokoje-gdansk-os-nowiec-ID4zFlp",
+      "rawText": "...\n...\n\nChcesz dowiedzieć się więcej?\n\nSkontaktuj się z opiekunem ogłoszenia\n\nKrzysztof Wyrembak\n\nOpiekun ogłoszenia\n\nSkontaktuj się\n\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 14\n\n8500 zł\n+ czynsz: 1500 zł/miesiąc\n\nDom 4 pokoje - Gdańsk os.Nowiec\n\nNowiec, Brętowo, Gdańsk, pomorskie\n\nLiczba pokoi\n4 pokoje\nCena za metr kwadratowy\n145 m²\nZobacz opis ogłoszenia\nAlter Ego Nieruchomości\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/dom-z-sauna-kaczencowa-gdynia-ID4zjNL",
+      "rawText": "...\n...\n\nChcesz dowiedzieć się więcej?\n\nSkontaktuj się z opiekunem ogłoszenia\n\nAdrian Leniec\n\nOpiekun ogłoszenia\n\nSkontaktuj się\n\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 21\n\n8800 zł\n+ czynsz: 1200 zł/miesiąc\n\nDom z Sauną - Kaczeńcowa - Gdynia\n\nKaczeńcowa, Wielki Kack, Gdynia, pomorskie\n\nLiczba pokoi\n4 pokoje\nCena za metr kwadratowy\n200 m²\nZobacz opis ogłoszenia\nPodbite\nBH Rent Apartments Sp. z o.o.\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/dom-na-wynajem-220m2-dla-firmy-pracownikow-gdansk-plonia-wielka-ID4zLl8",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 20\n\n8900 zł\n40 zł/m²\n\nDom na wynajem 220m2 - dla firmy / pracowników - Gdańsk Płonia Wielka\n\nul. Zagroble, Rudniki, Gdańsk, pomorskie\n\nLiczba pokoi\n5 pokoi\nCena za metr kwadratowy\n220 m²\nZobacz opis ogłoszenia\nPodbite\nOferta prywatna",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/do-wynajecia-komfortowy-dom-z-przepieknym-ogrodem-ID4zjBo",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 20\n\n9000 zł\n+ czynsz: 1000 zł/miesiąc\n\nDo wynajęcia komfortowy dom z przepięknym ogrodem\n\nul. Piotrkowska, Mały Kack, Gdynia, pomorskie\n\nLiczba pokoi\n5 pokoi\nCena za metr kwadratowy\n220 m²\nZobacz opis ogłoszenia\nPodbite\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/duzy-dom-na-wynajem-dla-pracownikow-firmy-ID4zB9t",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 20\n\n9900 zł\n+ czynsz: 1500 zł/miesiąc\n\nDuży dom na wynajem dla pracowników firmy\n\nRumiankowa, Dąbrowa, Gdynia, pomorskie\n\nLiczba pokoi\n8 pokoi\nCena za metr kwadratowy\n279.2 m²\nZobacz opis ogłoszenia\nPodbite\nArtflat Nieruchomości\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/duzy-dom-wolnostojacy-z-prywatnym-stawem-ID4A9Tt",
+      "rawText": "...\n...\n\nChcesz dowiedzieć się więcej?\n\nSkontaktuj się z opiekunem ogłoszenia\n\nPaweł Konsik\n\nOpiekun ogłoszenia\n\nSkontaktuj się\n\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 21\n\n9900 zł\n+ czynsz: 700 zł/miesiąc\n\nDuży dom wolnostojący z prywatnym stawem\n\nMokra, Jankowo Gdańskie, Kolbudy, gdański, pomorskie\n\nLiczba pokoi\n5 pokoi\nCena za metr kwadratowy\n280 m²\nZobacz opis ogłoszenia\nPodbite\nPartners International Sp. z o.o.\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/niezalezne-kondygnacje-kamienna-gora-ID4zrm9",
+      "rawText": "...\n...\n\nChcesz dowiedzieć się więcej?\n\nSkontaktuj się z opiekunem ogłoszenia\n\nFilip Olszewski\n\nOpiekun ogłoszenia\n\nSkontaktuj się\n\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 18\n\n9900 zł\n+ czynsz: 0 zł/miesiąc\n\nNiezależne kondygnacje | Kamienna Góra\n\nJózefa Korzeniowskiego, Kamienna Góra, Gdynia, pomorskie\n\nLiczba pokoi\n8 pokoi\nCena za metr kwadratowy\n180 m²\nZobacz opis ogłoszenia\nPodbite\nPartners International Sp. z o.o.\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/hpr/pl/oferta/dom-pracowniczy-dla-20-osob-pruszcz-gdanski-ID48zz5",
+      "rawText": "820 zł3 zł/m²Dom pracowniczy dla 20 osób - Pruszcz GdańskiAleja Piłsudskiego, Rotmanka, Pruszcz Gdański, gdański, pomorskieLiczba pokoi10 pokoiCena za metr kwadratowy300 m²Zobacz opis ogłoszeniaPodbiteBiuro nieruchomości",
+      "title": "Dom pracowniczy dla 20 osób - Pruszcz Gdański"
+    }
+  ]
+}

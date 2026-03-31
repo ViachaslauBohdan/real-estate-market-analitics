@@ -1,0 +1,211 @@
+{
+  "meta": {
+    "cityKey": "poznan",
+    "segment": "flat-rent",
+    "scrapedAt": "2026-03-30T17:05:19.027Z",
+    "url": "https://www.otodom.pl/pl/wyniki/wynajem/mieszkanie/wielkopolskie/poznan/poznan/poznan?ownerTypeSingleSelect=ALL&distanceRadius=10&by=PRICE&direction=ASC",
+    "pageCount": 1
+  },
+  "listings": [
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/pasaz-jezycki-2-pok-51-3-m2-taras-winda-przystanki-doskonaly-punkt-ID4AeR4",
+      "rawText": "1 / 20\n\n2250 zł\n+ czynsz: 1166 zł/miesiąc\n\nPasaż Jeżycki 2 pok 51,3 m2, taras, winda, przystanki, doskonały punkt\n\nul. Jana Henryka Dąbrowskiego, Wola, Jeżyce, Poznań, wielkopolskie\n\nLiczba pokoi\n2 pokoje\nCena za metr kwadratowy\n51.3 m²\nPiętro\n3 piętro\nZobacz opis ogłoszenia\nPodbite\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/dwupoziomowe-mieszkanie-ul-sielska-ID45qXL",
+      "rawText": "1 / 8\n\n2550 zł\n+ czynsz: 980 zł/miesiąc\n\nDwupoziomowe mieszkanie ul. Sielska\n\nul. Sielska, Górczyn, Grunwald, Poznań, wielkopolskie\n\nLiczba pokoi\n2 pokoje\nCena za metr kwadratowy\n70 m²\nPiętro\n3 piętro\nZobacz opis ogłoszenia\nPodbite\nOferta prywatna",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/pierwszy-najem-3-pokojowe-smart-house-duza-kuchnia-silownia-garaz-ID4ADGG",
+      "rawText": "Dodane 6 dni temu\n\n1 / 16\n\n3800 zł\n+ czynsz: 800 zł/miesiąc\n\nPierwszy najem! 3-pokojowe: Smart House, duża kuchnia, siłownia, garaż\n\nul. Zygmunta Wojciechowskiego, Piątkowo, Stare Miasto, Poznań, wielkopolskie\n\nLiczba pokoi\n3 pokoje\nCena za metr kwadratowy\n58 m²\nPiętro\n3 piętro\nZobacz opis ogłoszenia\nOferta prywatna",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/pokoj-w-szeregowcu-w-zalasewie-ID4xy32",
+      "rawText": "...\n...\n\nChcesz dowiedzieć się więcej?\n\nSkontaktuj się z opiekunem ogłoszenia\n\nRE/MAX Polska - Międzynarodowa Sieć Biur Nieruchomości\n\nOpiekun ogłoszenia\n\nSkontaktuj się\n\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 14\n\n600 zł\n40 zł/m²\n\nPokój w szeregowcu w Zalasewie\n\nHebanowa, Zalasewo, Swarzędz, poznański, wielkopolskie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n15 m²\nPiętro\n2 piętro\nZobacz opis ogłoszenia\nRE/MAX Polska - Międzynarodowa Sieć Biur Nieruchomości\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/przytulna-mini-kawalerka-na-jezycach-do-wynajecia-bez-posrednika-ID4AIP2",
+      "rawText": "Dodane dzisiaj\n...\n...\n\n1 / 5\n\n640 zł\n+ czynsz: 460 zł/miesiąc\n\nPrzytulna mini kawalerka na Jeżycach – do wynajęcia bez pośrednika!\n\nul. Maksymiliana Jackowskiego, Jeżyce, Jeżyce, Poznań, wielkopolskie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n10 m²\nPiętro\nsuterena\nPromowane\n\nOferta prywatna\n\nSkontaktuj się",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/najem-instytucjonalny-lokalu-mieszkalnego-poznan-ul-kolejowa-42a-12-ID4Aowd",
+      "rawText": "...\n...\n...\n...\n...\n\n1 / 8\n\n653,20 zł\n+ czynsz: 653 zł/miesiąc\n\nNajem instytucjonalny lokalu mieszkalnego Poznań ul. Kolejowa 42A/12\n\nKolejowa 42A, Łazarz, Grunwald, Poznań, wielkopolskie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n28.4 m²\nPiętro\n4 piętro\nZobacz opis ogłoszenia\nPolskie Koleje Państwowe S.A. Oddział Gospodarowania Nieruchomościami w Poznaniu\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/pokoj-w-mieszkaniu-pracowniczo-studenckim-solacz-ID4AiVK",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 20\n\n700 zł\n+ czynsz: 320 zł/miesiąc\n\nPokój w mieszkaniu pracowniczo studenckim Sołacz\n\nSołacz, I ptro, po remoncie, ul. Sokoła blisko Uniwersytetu Przyrodniczego i Parku Sołackiego, Winiary, Jeżyce, Poznań, wielkopolskie\n\nLiczba pokoi\n4 pokoje\nCena za metr kwadratowy\n10 m²\nPiętro\n1 piętro\nZobacz opis ogłoszenia\nPodbite\nFiN Nieruchomości\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/os-boleslawa-chrobrego-pokoj-na-wynajem-ID4Ai9A",
+      "rawText": "...\n...\n\n1 / 5\n\n1000 zł\n100 zł/m²\n\nos. Bolesława Chrobrego, pokój na wynajem\n\nPiątkowo, Stare Miasto, Poznań, wielkopolskie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n10 m²\nPiętro\n3 piętro\nZobacz opis ogłoszenia\nPodbite\nBiuro Obrotu Nieruchomościami WILK\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/kawalerka-na-edwardowe-grunwald-bezposrednio-ID4ABjL",
+      "rawText": "...\n...\n\n1 / 5\n\n1100 zł\n+ czynsz: 450 zł/miesiąc\n\nKawalerka na Edwardowe/Grunwald - bezpośrednio\n\nEdwardowo, Grunwald, Poznań, wielkopolskie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n30 m²\nPiętro\nsuterena\nZobacz opis ogłoszenia\nOferta prywatna",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/kawalerka-obok-tramwaju-hetmanska-glogowska-od-31-03-ID4ABPO",
+      "rawText": "...\n...\n...\n\n1 / 6\n\n1149 zł\n+ czynsz: 899 zł/miesiąc\n\nKawalerka obok tramwaju Hetmańska/Głogowska- od 31.03\n\nWilda, Wilda, Poznań, wielkopolskie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n15 m²\nZobacz opis ogłoszenia\nOferta prywatna",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/wynajem-mieszkanie-3-pokojowe-kobylnica-ID4ABlm",
+      "rawText": "...\n...\n\n1 / 5\n\n1162,32 zł\n18 zł/m²\n\nWynajem | Mieszkanie 3 pokojowe | Kobylnica\n\nPoznańska, Kobylnica, Swarzędz, poznański, wielkopolskie\n\nLiczba pokoi\n3 pokoje\nCena za metr kwadratowy\n64.43 m²\nPiętro\n1 piętro\nZobacz opis ogłoszenia\nPoczta Polska S.A.\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/poznan-ul-polwiejska-kawalerka-z-tarasem-ID4fVSr",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n\n1 / 10\n\n1200 zł\n+ czynsz: 900 zł/miesiąc\n\nPoznań, ul. Półwiejska, kawalerka z tarasem\n\nPółwiejska, Centrum, Stare Miasto, Poznań, wielkopolskie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n41 m²\nPiętro\n3 piętro\nZobacz opis ogłoszenia\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/atrakcyjna-kawalerka-32-9m2-przy-jeziorze-malta-ul-pobiedziska-ID4Avee",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n\n1 / 10\n\n1200 zł\n+ czynsz: 950 zł/miesiąc\n\nAtrakcyjna kawalerka 32,9m2 przy Jeziorze Malta, ul. Pobiedziska\n\nul. Pobiedziska, os. Warszawskie, Nowe Miasto, Poznań, wielkopolskie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n32.9 m²\nPiętro\nparter\nZobacz opis ogłoszenia\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/kawalerka-najem-dlugoterminowy-ID4xUPQ",
+      "rawText": "...\n...\n...\n...\n\n1 / 7\n\n1200 zł\n+ czynsz: 890 zł/miesiąc\n\nKawalerka, najem długoterminowy\n\nWinogrady, Stare Miasto, Poznań, wielkopolskie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n32 m²\nPiętro\n2 piętro\nZobacz opis ogłoszenia\nPodbite\nOferta prywatna",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/pokoj-do-wynajecia-ID4oywX",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 13\n\n1200 zł\n+ czynsz: 0 zł/miesiąc\n\nPokój do wynajęcia\n\nZawady, Nowe Miasto, Poznań, wielkopolskie\n\nLiczba pokoi\n3 pokoje\nCena za metr kwadratowy\n22 m²\nPiętro\nparter\nZobacz opis ogłoszenia\nPodbite\nOferta prywatna",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/kawalerka-na-grunwaldzie-ID4zINi",
+      "rawText": "...\n...\n...\n...\n...\n...\n\n1 / 9\n\n1300 zł\n+ czynsz: 630 zł/miesiąc\n\nkawalerka na Grunwaldzie\n\nul. Grunwaldzka, Raszyn, Grunwald, Poznań, wielkopolskie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n30.7 m²\nPiętro\n8 piętro\nZobacz opis ogłoszenia\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/kawalerka-z-balkonem-na-lazarzu-ID4zFlP",
+      "rawText": "...\n...\n\nChcesz dowiedzieć się więcej?\n\nSkontaktuj się z opiekunem ogłoszenia\n\nAnita Kościuszko\n\nOpiekun ogłoszenia\n\nSkontaktuj się\n\n...\n...\n...\n...\n\n1 / 10\n\n1300 zł\n+ czynsz: 500 zł/miesiąc\n\nKawalerka z balkonem na Łazarzu!!\n\nul. Emilii Sczanieckiej, Łazarz, Grunwald, Poznań, wielkopolskie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n29 m²\nPiętro\n2 piętro\nZobacz opis ogłoszenia\nPodbite\nGrunt to Nieruchomości\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/mikrokawalerka-w-sercu-poznania-50m-od-rynku-ID4AEjH",
+      "rawText": "Dodane 6 dni temu\n...\n...\n...\n...\n...\n...\n\n1 / 9\n\n1350 zł\n+ czynsz: 150 zł/miesiąc\n\nMikrokawalerka W Sercu Poznania 50m od rynku\n\nŻydowska, Stare Miasto, Stare Miasto, Poznań, wielkopolskie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n20 m²\nPiętro\n3 piętro\nZobacz opis ogłoszenia\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/wynajem-mieszkanie-bolechowo-osiedle-ID4gWq6",
+      "rawText": "...\n...\n...\n...\n\n1 / 7\n\n1350 zł\n34 zł/m²\n\nWynajem Mieszkanie___Bolechowo-Osiedle\n\nBolechowo-Osiedle, Czerwonak, poznański, wielkopolskie\n\nLiczba pokoi\n2 pokoje\nCena za metr kwadratowy\n40 m²\nPiętro\n1 piętro\nZobacz opis ogłoszenia\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/wynajem-mieszkanie-bolechowo-osiedle-ID4gWpI",
+      "rawText": "...\n\n1 / 4\n\n1350 zł\n39 zł/m²\n\nWynajem Mieszkanie___Bolechowo-Osiedle\n\nCzerwonak, Czerwonak, poznański, wielkopolskie\n\nLiczba pokoi\n2 pokoje\nCena za metr kwadratowy\n35 m²\nZobacz opis ogłoszenia\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/wynajem-mieszkanie-bolechowo-osiedle-ID4gWpW",
+      "rawText": "...\n...\n...\n...\n\n1 / 7\n\n1350 zł\n30 zł/m²\n\nWynajem Mieszkanie___Bolechowo-Osiedle\n\nBolechowo-Osiedle, Czerwonak, poznański, wielkopolskie\n\nLiczba pokoi\n2 pokoje\nCena za metr kwadratowy\n45 m²\nPiętro\nparter\nZobacz opis ogłoszenia\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/rokietnica-blisko-pkp-umeblowane-ID4wffC",
+      "rawText": "...\n...\n...\n...\n...\n\n1 / 8\n\n1370 zł\n+ czynsz: 298 zł/miesiąc\n\nRokietnica | blisko PKP | umeblowane\n\nŁanowa, Rokietnica, Rokietnica, poznański, wielkopolskie\n\nLiczba pokoi\n2 pokoje\nCena za metr kwadratowy\n25 m²\nPiętro\n1 piętro\nZobacz opis ogłoszenia\nPodbite\nOferta prywatna",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/najem-lokalu-mieszkalnego-ul-sloneczna-3-5-czerwonak-ID4AvyV",
+      "rawText": "1400 zł\n+ czynsz: 661 zł/miesiąc\n\nnajem lokalu mieszkalnego ul. Słoneczna 3/5 Czerwonak\n\nul. Słoneczna, Czerwonak, Czerwonak, poznański, wielkopolskie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n27.54 m²\nPiętro\n1 piętro\nZobacz opis ogłoszenia\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/do-wynajecia-kawalerka-ul-starolecka-43-poznan-ID4zETp",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 16\n\n1400 zł\n+ czynsz: 250 zł/miesiąc\n\nDo wynajęcia kawalerka – ul. Starołęcka 43, Poznań\n\nStarołęka Mała, Nowe Miasto, Poznań, wielkopolskie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n25 m²\nZobacz opis ogłoszenia\nKamil Fabisiak\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/mieszkanie-na-wynajem-ID4z4li",
+      "rawText": "...\n...\n...\n\n1 / 6\n\n1400 zł\n+ czynsz: 500 zł/miesiąc\n\nMieszkanie na wynajem\n\nos. Piastowskie, Rataje, Nowe Miasto, Poznań, wielkopolskie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n30 m²\nPiętro\n4 piętro\nZobacz opis ogłoszenia\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/do-wynajecia-kawalerka-przy-ul-niegolewskich-ID4AaNA",
+      "rawText": "...\n...\n...\n...\n\n1 / 7\n\n1400 zł\n+ czynsz: 0 zł/miesiąc\n\nDo wynajęcia kawalerka przy ul. Niegolewskich\n\nNiegolewskich, Łazarz, Grunwald, Poznań, wielkopolskie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n20 m²\nPiętro\nparter\nZobacz opis ogłoszenia\nPodbite\nB.O.N. LOKATOR M. i W. Kopaccy Sp. z o.o. licencja 1722\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/poznan-wilda-kawalerka-umowa-na-czas-nieokreslony-ID4AEUD",
+      "rawText": "Dodane 5 dni temu\n...\n...\n\n1 / 5\n\n1400 zł\n52 zł/m²\n\nPoznań Wilda kawalerka umowa na czas nieokreślony\n\nWilda, Wilda, Poznań, wielkopolskie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n27 m²\nPiętro\n1 piętro\nZobacz opis ogłoszenia\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/poznan-jezyce-ladna-umeblowana-wolna-od-zaraz-ID4AEUE",
+      "rawText": "Dodane 5 dni temu\n...\n...\n...\n...\n\n1 / 7\n\n1400 zł\n41 zł/m²\n\nPoznań Jeżyce ładna umeblowana wolna od zaraz\n\nJeżyce, Jeżyce, Poznań, wielkopolskie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n34 m²\nPiętro\n3 piętro\nZobacz opis ogłoszenia\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/poznan-wilda-duza-kawalerka-umowa-wolna-od-zaraz-ID4AHRo",
+      "rawText": "Dodane 3 dni temu\n...\n...\n...\n...\n\n1 / 7\n\n1400 zł\n37 zł/m²\n\nPoznań Wilda duża kawalerka umowa wolna od zaraz\n\nWilda, Wilda, Poznań, wielkopolskie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n38 m²\nPiętro\nparter\nZobacz opis ogłoszenia\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/kawalerka-15m2-w-samym-centrum-ul-dabrowskiego-ID4AhHi",
+      "rawText": "...\n...\n...\n...\n\n1 / 7\n\n1400 zł\n+ czynsz: 155 zł/miesiąc\n\nKawalerka 15m2 w samym centrum ul.Dąbrowskiego\n\nJeżyce, Jeżyce, Poznań, wielkopolskie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n15 m²\nPiętro\n3 piętro\nZobacz opis ogłoszenia\nWaelco Consulting\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/jezyce-nowa-kawalerka-bez-prowizji-calosc-2000-zl-ID4AByG",
+      "rawText": "...\n\n1 / 4\n\n1450 zł\n+ czynsz: 433 zł/miesiąc\n\nJeżyce nowa kawalerka - Bez prowizji całość 2000 zł\n\nul. Żurawia, Jeżyce, Jeżyce, Poznań, wielkopolskie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n16 m²\nPiętro\n3 piętro\nZobacz opis ogłoszenia\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/kawalerka-na-parterze-w-ogrodzie-grunwald-junikowo-ID4ypQk",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 12\n\n1490 zł\n+ czynsz: 350 zł/miesiąc\n\nKawalerka na parterze w ogrodzie Grunwald Junikowo\n\nJunikowo, Grunwald, Poznań, wielkopolskie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n25 m²\nPiętro\nparter\nZobacz opis ogłoszenia\nPodbite\nFiN Nieruchomości\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/umeblowana-i-wyposazona-nowe-budownictwo-poznan-staroleka-czapury-ID4Arwe",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 15\n\n1490 zł\n+ czynsz: 130 zł/miesiąc\n\nUmeblowana i wyposażona |Nowe Budownictwo| Poznań Starołęka - Czapury!\n\nRataje, Nowe Miasto, Poznań, wielkopolskie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n22 m²\nPiętro\nparter\nZobacz opis ogłoszenia\nEURO-dom.CO Nieruchomości Poznań\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/wynajme-mikrokawalerke-ul-jarochowskiego-ID4gwbs",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 12\n\n1499 zł\n+ czynsz: 420 zł/miesiąc\n\nWynajme mikrokawalerke ul.Jarochowskiego\n\nStare Miasto, Stare Miasto, Poznań, wielkopolskie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n18 m²\nPiętro\n2 piętro\nZobacz opis ogłoszenia\nPodbite\nOferta prywatna",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/kawalerka-blisko-srodki-bez-prowizji-ID4tJE9",
+      "rawText": "...\n...\n...\n...\n...\n\n1 / 8\n\n1499 zł\n+ czynsz: 500 zł/miesiąc\n\nKawalerka blisko Śródki, BEZ PROWIZJI\n\nul. Bnińska, Komandoria, Nowe Miasto, Poznań, wielkopolskie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n25 m²\nPiętro\n1 piętro\nZobacz opis ogłoszenia\nPodbite\nOferta prywatna",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/mieszkanie-2-pokojowe-na-jezycach-ID4ys2K",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 18\n\n1500 zł\n+ czynsz: 250 zł/miesiąc\n\nMieszkanie 2-pokojowe na Jeżycach\n\nJeżycka, Jeżyce, Jeżyce, Poznań, wielkopolskie\n\nLiczba pokoi\n2 pokoje\nCena za metr kwadratowy\n48 m²\nPiętro\nparter\nZobacz opis ogłoszenia\nPodbite\nTomczak Nieruchomości\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/narozny-balkon-blisko-tramwaj-wolne-od-zaraz-ID4zdQw",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 13\n\n1500 zł\n+ czynsz: 674 zł/miesiąc\n\nNarożny balkon, blisko tramwaj, wolne od zaraz\n\nul. Grunwaldzka, Grunwald, Grunwald, Poznań, wielkopolskie\n\nLiczba pokoi\n2 pokoje\nCena za metr kwadratowy\n48 m²\nPiętro\n1 piętro\nZobacz opis ogłoszenia\nPodbite\nAdvestor Premium House\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/1-pok-z-aneksem-i-lazienka-ul-sliska-ID4rIpI",
+      "rawText": "...\n...\n...\n...\n...\n\n1 / 8\n\n1500 zł\n+ czynsz: 300 zł/miesiąc\n\n1-pok. z aneksem i łazienką, ul. Śliska\n\nStarołęka Mała, Nowe Miasto, Poznań, wielkopolskie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n20 m²\nPiętro\nparter\nZobacz opis ogłoszenia\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/komfortowa-kawalerka-wynajem-czapury-22-m2-umeblowana-ID4ABht",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 15\n\n1500 zł\n+ czynsz: 300 zł/miesiąc\n\nKOMFORTOWA KAWALERKA | WYNAJEM | CZAPURY | 22 m2 | UMEBLOWANA\n\nul. Wiewiórcza, Czapury, Mosina, poznański, wielkopolskie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n22 m²\nPiętro\nparter\nZobacz opis ogłoszenia\nPodbite\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/hpr/pl/oferta/pokoj-w-szeregowcu-w-zalasewie-ID4xy32",
+      "rawText": "600 zł40 zł/m²Pokój w szeregowcu w ZalasewieHebanowa, Zalasewo, Swarzędz, poznański, wielkopolskieLiczba pokoi1 pokójCena za metr kwadratowy15 m²Piętro2 piętroZobacz opis ogłoszeniaRE/MAX Polska - Międzynarodowa Sieć Biur NieruchomościBiuro nieruchomości",
+      "title": "Pokój w szeregowcu w Zalasewie"
+    }
+  ]
+}

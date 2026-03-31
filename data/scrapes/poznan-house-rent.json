@@ -1,0 +1,206 @@
+{
+  "meta": {
+    "cityKey": "poznan",
+    "segment": "house-rent",
+    "scrapedAt": "2026-03-30T17:05:27.857Z",
+    "url": "https://www.otodom.pl/pl/wyniki/wynajem/dom/wielkopolskie/poznan/poznan/poznan?ownerTypeSingleSelect=ALL&distanceRadius=10&by=PRICE&direction=ASC",
+    "pageCount": 1
+  },
+  "listings": [
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/nowoczesny-dom-na-wynajem-w-atrakcyjnej-lok-tarnowo-podgorne-ID4zJt3",
+      "rawText": "1 / 20\n\n5200 zł\n57 zł/m²\n\nNowoczesny dom na wynajem w atrakcyjnej lok. Tarnowo Podgórne\n\nGóra, Tarnowo Podgórne, poznański, wielkopolskie\n\nLiczba pokoi\n5 pokoi\nCena za metr kwadratowy\n91 m²\nZobacz opis ogłoszenia\nPodbite\nOferta prywatna",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/przestronny-dom-z-basenem-w-spokojnej-okolicy-ID4g1JP",
+      "rawText": "1 / 20\n\n6700 zł\n+ czynsz: 100 zł/miesiąc\n\nPrzestronny dom z basenem w spokojnej okolicy\n\nul. Jarosławska, Puszczykowo, poznański, wielkopolskie\n\nLiczba pokoi\n8 pokoi\nCena za metr kwadratowy\n290 m²\nZobacz opis ogłoszenia\nPodbite\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/dom-na-firme-poznan-dabrowskiego-307-ID4AthC",
+      "rawText": "1 / 13\n\n7990 zł\n39 zł/m²\n\nDom na firmę Poznań Dąbrowskiego 307\n\nul. Jana Henryka Dąbrowskiego, Wola, Jeżyce, Poznań, wielkopolskie\n\nLiczba pokoi\n6 pokoi\nCena za metr kwadratowy\n206 m²\nZobacz opis ogłoszenia\nPodbite\nOferta prywatna",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/przezmierowo-piekny-przytulny-domek-z-kominkiem-ok-70m2-taras-ID4AJ6A",
+      "rawText": "Dodane dzisiaj\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 20\n\n3500 zł\n50 zł/m²\n\nPrzeźmierowo, piękny przytulny domek z kominkiem, ok. 70m2 + taras\n\nul. Rynkowa - okolice, Przeźmierowo, Tarnowo Podgórne, poznański, wielkopolskie\n\nLiczba pokoi\n2 pokoje\nCena za metr kwadratowy\n70 m²\nZobacz opis ogłoszenia\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/dom-do-wynajecia-czerwonak-cicha-okolica-ID4xMk1",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 12\n\n3600 zł\n+ czynsz: 0 zł/miesiąc\n\nDom do wynajęcia Czerwonak cicha okolica\n\nul. Wrzosowa, Czerwonak, Czerwonak, poznański, wielkopolskie\n\nLiczba pokoi\n4 pokoje\nCena za metr kwadratowy\n125 m²\nZobacz opis ogłoszenia\nPodbite\nOferta prywatna",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/blizniak-borowiec-na-wynajem-ID4ArkE",
+      "rawText": "...\n\n1 / 4\n\n3900 zł\n52 zł/m²\n\nBliźniak Borówiec na wynajem\n\nul. Główna, Borówiec, Kórnik, poznański, wielkopolskie\n\nLiczba pokoi\n4 pokoje\nCena za metr kwadratowy\n75 m²\nZobacz opis ogłoszenia\nOferta prywatna",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/funkcjonalny-segment-75-m-ogrod-od-zaraz-ID4AjWS",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 20\n\n3950 zł\n+ czynsz: 312 zł/miesiąc\n\nFunkcjonalny segment 75 m² + ogród, od zaraz\n\nul. Kórnicka, Zalasewo, Swarzędz, poznański, wielkopolskie\n\nLiczba pokoi\n4 pokoje\nCena za metr kwadratowy\n75 m²\nZobacz opis ogłoszenia\nPodbite\nHaven Nieruchomości\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/dom-dla-pracownikow-ok-140m2-6-pokoi-ok-tarnowa-podgornego-ID4ADkZ",
+      "rawText": "Dodane 7 dni temu\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 18\n\n4000 zł\n29 zł/m²\n\nDom dla pracowników ok.140m2 , 6 pokoi ok.Tarnowa Podgórnego\n\nGóra, Tarnowo Podgórne, poznański, wielkopolskie\n\nLiczba pokoi\n6 pokoi\nCena za metr kwadratowy\n140 m²\nZobacz opis ogłoszenia\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/klimatyczny-dom-4-pokojowy-z-ogrodkiem-i-garazem-ID4pxMV",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 12\n\n4100 zł\n+ czynsz: 200 zł/miesiąc\n\nKlimatyczny Dom 4 pokojowy z ogródkiem i garażem\n\nSwarzędz, Swarzędz, poznański, wielkopolskie\n\nLiczba pokoi\n4 pokoje\nCena za metr kwadratowy\n120 m²\nZobacz opis ogłoszenia\nPodbite\nOferta prywatna",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/dom-w-zabudowie-blizniaczej-garby-gm-swarzedz-ul-nowoczesna-ID4zVbZ",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 13\n\n4200 zł\n53 zł/m²\n\nDom w zabudowie bliźniaczej | Garby, gm. Swarzędz | ul. Nowoczesna\n\nGarby, Swarzędz, poznański, wielkopolskie\n\nLiczba pokoi\n4 pokoje\nCena za metr kwadratowy\n80 m²\nZobacz opis ogłoszenia\nPodbite\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/przytulny-i-kompaktowy-dom-z-ogrodkiem-ID4ABmk",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 20\n\n4200 zł\n52 zł/m²\n\nPrzytulny i kompaktowy dom z ogródkiem\n\nŁawica, Grunwald, Poznań, wielkopolskie\n\nLiczba pokoi\n4 pokoje\nCena za metr kwadratowy\n81 m²\nZobacz opis ogłoszenia\nPodbite\nJandach\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/przytulny-i-kompaktowy-dom-z-ogrodkiem-ID4ABk8",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 20\n\n4200 zł\n52 zł/m²\n\nPrzytulny i kompaktowy dom z ogródkiem\n\nDąbrówka, Dopiewo, poznański, wielkopolskie\n\nLiczba pokoi\n4 pokoje\nCena za metr kwadratowy\n81 m²\nZobacz opis ogłoszenia\nPodbite\nJandach\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/nowoczesny-dom-w-zabudowie-szeregowej-zalasewo-ID4AHUe",
+      "rawText": "Dodane 2 dni temu\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 15\n\n4200 zł\n45 zł/m²\n\nNowoczesny dom w zabudowie szeregowej - Zalasewo\n\nul. Polska, Zalasewo, Swarzędz, poznański, wielkopolskie\n\nLiczba pokoi\n4 pokoje\nCena za metr kwadratowy\n92.58 m²\nZobacz opis ogłoszenia\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/dom-jednorodzinny-w-borowcu-pod-poznaniem-ID4AsZr",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 17\n\n4300 zł\n33 zł/m²\n\nDom jednorodzinny w Borówcu pod Poznaniem\n\nBorówiec, Kórnik, poznański, wielkopolskie\n\nLiczba pokoi\n4 pokoje\nCena za metr kwadratowy\n130 m²\nZobacz opis ogłoszenia\nPodbite\nVademecum\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/nowy-segment-super-lokalizacja-wszedzie-blisko-ID4zfrv",
+      "rawText": "...\n...\n...\n...\n...\n...\n\n1 / 9\n\n4500 zł\n56 zł/m²\n\nNowy segment | Super Lokalizacja | Wszędzie Blisko\n\nJunikowo, Grunwald, Poznań, wielkopolskie\n\nLiczba pokoi\n4 pokoje\nCena za metr kwadratowy\n81 m²\nZobacz opis ogłoszenia\nPodbite\nJandach\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/dom-121-m-poznan-ID4A3Iu",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 16\n\n4500 zł\n37 zł/m²\n\nDom, 121 m², Poznań\n\nWejherowska, Smochowice, Jeżyce, Poznań, wielkopolskie\n\nLiczba pokoi\n4 pokoje\nCena za metr kwadratowy\n121 m²\nZobacz opis ogłoszenia\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/wynajme-przytulny-i-funkcjonalny-dom-w-przezmierowie-ID4Aah2",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 15\n\n4500 zł\n+ czynsz: 4500 zł/miesiąc\n\nWynajmę przytulny i funkcjonalny dom w Przeźmierowie\n\nPrzeźmierowo, Tarnowo Podgórne, poznański, wielkopolskie\n\nLiczba pokoi\n4 pokoje\nCena za metr kwadratowy\n138 m²\nZobacz opis ogłoszenia\nPodbite\nKALIŃSKA EWA-NIERUCHOMOŚCI\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/dom-z-garazem-i-ogrodem-swarzedz-ID4ADaB",
+      "rawText": "Dodane 7 dni temu\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 19\n\n4500 zł\n39 zł/m²\n\nDom z garażem i ogrodem | Swarzędz\n\nos. Tytusa Działyńskiego, Osiedle Działyńskiego, Swarzędz, Swarzędz, poznański, wielkopolskie\n\nLiczba pokoi\n4 pokoje\nCena za metr kwadratowy\n114.6 m²\nZobacz opis ogłoszenia\nHaven Nieruchomości\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/nowoczesny-dom-do-wynajecia-w-spokojnej-zielonej-okolicy-suchy-las-ID4ACVZ",
+      "rawText": "Dodane 7 dni temu\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 18\n\n4500 zł\n35 zł/m²\n\nNowoczesny dom do wynajęcia w spokojnej, zielonej okolicy – Suchy Las\n\nSuchy Las, Suchy Las, poznański, wielkopolskie\n\nLiczba pokoi\n8 pokoi\nCena za metr kwadratowy\n130 m²\nZobacz opis ogłoszenia\nOferta prywatna",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/dom-z-garazem-w-dabrowie-ID4Augm",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 12\n\n4700 zł\n34 zł/m²\n\nDom z garażem w Dąbrowie\n\nDąbrowa, Dopiewo, poznański, wielkopolskie\n\nLiczba pokoi\n4 pokoje\nCena za metr kwadratowy\n140 m²\nZobacz opis ogłoszenia\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/mieszkanie-pietro-domu-priv-malta-srodka-zawady-3wc-140m2-ID4u2hI",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 20\n\n4800 zł\n34 zł/m²\n\nmieszkanie / piętro domu PRIV Malta, śródka, Zawady 3wc 140m2\n\nul. Główna, Główna, Nowe Miasto, Poznań, wielkopolskie\n\nLiczba pokoi\n4 pokoje\nCena za metr kwadratowy\n140 m²\nZobacz opis ogłoszenia\nPodbite\nOferta prywatna",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/nowy-dom-100m2-4-pokojowy-z-ogrodem-bez-posrednika-ID4yNgK",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 20\n\n4900 zł\n+ czynsz: 0 zł/miesiąc\n\nNowy dom 100m2 4 pokojowy z ogrodem bez pośrednika\n\nul. Zakole, Sierosław, Tarnowo Podgórne, poznański, wielkopolskie\n\nLiczba pokoi\n5 pokoi\nCena za metr kwadratowy\n100 m²\nZobacz opis ogłoszenia\nPodbite\nPropvestor Sp. z o.o.\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/wynajme-dom-bezposrednio-kobylniki-chyby-kiekrz-ID4cBq4",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 19\n\n5000 zł\n53 zł/m²\n\nWynajmę dom bezpośrednio Kobylniki, Chyby, kiekrz\n\nKobylniki, Rokietnica, poznański, wielkopolskie\n\nLiczba pokoi\n4 pokoje\nCena za metr kwadratowy\n95 m²\nZobacz opis ogłoszenia\nOferta prywatna",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/duzy-dom-tylko-pod-dzialalnosc-gospodarcza-duza-dzialka-pelne-media-ID4A3Ge",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 20\n\n5000 zł\n25 zł/m²\n\nDuży dom TYLKO pod działalność gospodarczą, duża działka, pełne media\n\nul. Szarotkowa, os. Kwiatowe, Grunwald, Poznań, wielkopolskie\n\nLiczba pokoi\n7 pokoi\nCena za metr kwadratowy\n200 m²\nZobacz opis ogłoszenia\nPodbite\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/dom-z-duzym-ogrodem-idealny-na-biuro-magazyn-najem-pracowniczy-ID4AErR",
+      "rawText": "Dodane 6 dni temu\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 20\n\n5000 zł\n33 zł/m²\n\nDom z dużym ogrodem, idealny na biuro, magazyn, najem pracowniczy.\n\nul. Sasankowa, os. Kwiatowe, Grunwald, Poznań, wielkopolskie\n\nLiczba pokoi\n5 pokoi\nCena za metr kwadratowy\n150 m²\nZobacz opis ogłoszenia\nEndohome Nieruchomości\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/polecam-do-najmu-ID4AqYl",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 16\n\n5000 zł\n+ czynsz: 5000 zł/miesiąc\n\nPolecam do najmu\n\nul. Kolejowa, Dąbrówka, Dopiewo, poznański, wielkopolskie\n\nLiczba pokoi\n5 pokoi\nCena za metr kwadratowy\n130 m²\nZobacz opis ogłoszenia\nOferta prywatna",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/dom-220-m-poznan-ID4AEKz",
+      "rawText": "Dodane 6 dni temu\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 12\n\n5000 zł\n23 zł/m²\n\nDom, 220 m², Poznań\n\nLeopolda Staffa, Edwardowo, Grunwald, Poznań, wielkopolskie\n\nLiczba pokoi\n7 pokoi\nCena za metr kwadratowy\n220 m²\nZobacz opis ogłoszenia\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/leczyca-do-wynajecia-od-zaraz-ID4zM23",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 18\n\n5000 zł\n46 zł/m²\n\nŁęczyca / Do Wynajęcia Od Zaraz\n\nWiry, Komorniki, poznański, wielkopolskie\n\nLiczba pokoi\n4 pokoje\nCena za metr kwadratowy\n109.83 m²\nZobacz opis ogłoszenia\nPodbite\nOferta prywatna",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/rezerwacja-wynajme-szeregowiec-na-smochowicach-ID4xxeo",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n\n1 / 10\n\n5200 zł\n65 zł/m²\n\n-\"REZERWACJA\"- Wynajmę szeregowiec na Smochowicach\n\nSmochowice, Jeżyce, Poznań, wielkopolskie\n\nLiczba pokoi\n4 pokoje\nCena za metr kwadratowy\n80 m²\nZobacz opis ogłoszenia\nOferta prywatna",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/dom-w-kiekrzu-obok-jeziora-10-minut-od-poznania-ID4lwPg",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 16\n\n5400 zł\n49 zł/m²\n\nDom w Kiekrzu obok jeziora 10 minut od Poznania\n\nKiekrz, Jeżyce, Poznań, wielkopolskie\n\nLiczba pokoi\n4 pokoje\nCena za metr kwadratowy\n110 m²\nZobacz opis ogłoszenia\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/wilczy-mlyn-dom-w-zabudowie-szeregowej-na-wynajem-ID4zgKU",
+      "rawText": "...\n...\n\nChcesz dowiedzieć się więcej?\n\nSkontaktuj się z opiekunem ogłoszenia\n\nMariola Piekarczyk\n\nOpiekun ogłoszenia\n\nSkontaktuj się\n\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 18\n\n5500 zł\n23 zł/m²\n\nWilczy Młyn, dom w zabudowie szeregowej na wynajem\n\nWilczy Młyn, Stare Miasto, Poznań, wielkopolskie\n\nLiczba pokoi\n7 pokoi\nCena za metr kwadratowy\n240 m²\nZobacz opis ogłoszenia\nPodbite\nNieruchomości REJ Ewa Ruszkiewicz\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/przestronny-dom-z-miejscami-parkingowymi-i-ogrodem-blisko-lasu-ID4y2iT",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 11\n\n5500 zł\n+ czynsz: 0 zł/miesiąc\n\nPrzestronny dom z miejscami parkingowymi i ogrodem, blisko lasu\n\nul. Za Cybiną, Antoninek, Nowe Miasto, Poznań, wielkopolskie\n\nLiczba pokoi\n5 pokoi\nCena za metr kwadratowy\n120 m²\nZobacz opis ogłoszenia\nPodbite\nOferta prywatna",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/lokalizacja-po-generalnym-remoncie-wysoki-standard-ID4ApO2",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 13\n\n5700 zł\n+ czynsz: 0 zł/miesiąc\n\nLokalizacja Po generalnym remoncie Wysoki Standard\n\nStefana Balickiego, Edwardowo, Grunwald, Poznań, wielkopolskie\n\nLiczba pokoi\n6 pokoi\nCena za metr kwadratowy\n160 m²\nZobacz opis ogłoszenia\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/parterowy-dom-ID4ApVd",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 14\n\n5800 zł\n+ czynsz: 0 zł/miesiąc\n\nParterowy dom\n\nUmultowo, Stare Miasto, Poznań, wielkopolskie\n\nLiczba pokoi\n3 pokoje\nCena za metr kwadratowy\n150 m²\nZobacz opis ogłoszenia\nPodbite\nWB NIERUCHOMOŚCI Wioletta Błaszczyk\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/dom-na-wynajem-pol-blizniaka-126-m-garaz-jelonek-suchy-las-ID4Aa4A",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 14\n\n5800 zł\n46 zł/m²\n\nDom na wynajem – pół bliźniaka 126 m² + garaż Jelonek, Suchy Las\n\nSuchy Las, Suchy Las, poznański, wielkopolskie\n\nLiczba pokoi\n5 pokoi\nCena za metr kwadratowy\n126 m²\nZobacz opis ogłoszenia\nOferta prywatna",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/komfortowy-dom-z-pieknym-ogrodkiem-dostepny-od-01-04-2026-ID4mNAJ",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 15\n\n5900 zł\n+ czynsz: 0 zł/miesiąc\n\nKomfortowy dom z pięknym ogródkiem - dostępny od 01.04.2026\n\nMurowana Goślina, Murowana Goślina, poznański, wielkopolskie\n\nLiczba pokoi\n6 pokoi\nCena za metr kwadratowy\n293 m²\nZobacz opis ogłoszenia\nPodbite\nOferta prywatna",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/duzy-komfortowy-dom-na-wynajem-ul-sokalska-ID4AlEZ",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 15\n\n5900 zł\n42 zł/m²\n\nDuży, komfortowy dom na wynajem ul. Sokalska\n\nul. Sokalska, Spławie, Nowe Miasto, Poznań, wielkopolskie\n\nLiczba pokoi\n5 pokoi\nCena za metr kwadratowy\n140 m²\nZobacz opis ogłoszenia\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/duzy-komfortowy-dom-na-wynajem-ul-sokalska-poznan-ID4AF61",
+      "rawText": "Dodane 5 dni temu\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 14\n\n5900 zł\n42 zł/m²\n\nDuży, komfortowy dom na wynajem, ul. Sokalska, Poznań\n\nFranowo, Nowe Miasto, Poznań, wielkopolskie\n\nLiczba pokoi\n5 pokoi\nCena za metr kwadratowy\n140 m²\nZobacz opis ogłoszenia\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/hpr/pl/oferta/przezmierowo-piekny-przytulny-domek-z-kominkiem-ok-70m2-taras-ID4AJ6A",
+      "rawText": "3500 zł50 zł/m²Przeźmierowo, piękny przytulny domek z kominkiem, ok. 70m2 + tarasul. Rynkowa - okolice, Przeźmierowo, Tarnowo Podgórne, poznański, wielkopolskieLiczba pokoi2 pokojeCena za metr kwadratowy70 m²Zobacz opis ogłoszeniaBiuro nieruchomości",
+      "title": "Przeźmierowo, piękny przytulny domek z kominkiem, ok. 70m2 + taras"
+    }
+  ]
+}

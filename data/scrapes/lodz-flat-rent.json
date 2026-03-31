@@ -1,0 +1,211 @@
+{
+  "meta": {
+    "cityKey": "lodz",
+    "segment": "flat-rent",
+    "scrapedAt": "2026-03-30T17:18:42.330Z",
+    "url": "https://www.otodom.pl/pl/wyniki/wynajem/mieszkanie/lodzkie/lodz/lodz/lodz?ownerTypeSingleSelect=ALL&distanceRadius=10&by=PRICE&direction=ASC",
+    "pageCount": 1
+  },
+  "listings": [
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/przestronna-kawalerka-36-m2-ul-srebrzynska-od-zaraz-ID4AGqn",
+      "rawText": "Dodane 4 dni temu\n\n1 / 9\n\n1799 zł\n+ czynsz: 650 zł/miesiąc\n\nPrzestronna kawalerka, 36 m2, ul. Srebrzyńska, od zaraz!\n\nZdrowie, Polesie, Łódź, łódzkie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n36 m²\nPiętro\n2 piętro\nZobacz opis ogłoszenia\nOferta prywatna",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/mieszkanie-2-pokoje-osiedle-primo-tramwajowa-17b-ID4pfo7",
+      "rawText": "1 / 4\n\n2500 zł\n+ czynsz: 650 zł/miesiąc\n\nMieszkanie 2 pokoje osiedle PRIMO Tramwajowa 17B\n\nTramwajowa 17B, Stare Polesie, Polesie, Łódź, łódzkie\n\nLiczba pokoi\n2 pokoje\nCena za metr kwadratowy\n45 m²\nPiętro\n3 piętro\nZobacz opis ogłoszenia\nPodbite\nOferta prywatna",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/4-pokojowe-mieszkanie-na-zielonym-radogoszczu-wschodzie-ID4xP1a",
+      "rawText": "1 / 13\n\n2800 zł\n+ czynsz: 1000 zł/miesiąc\n\n4 pokojowe mieszkanie na zielonym Radogoszczu Wschodzie\n\nul. Pstrągowa, Radogoszcz, Bałuty, Łódź, łódzkie\n\nLiczba pokoi\n4 pokoje\nCena za metr kwadratowy\n74 m²\nPiętro\n1 piętro\nZobacz opis ogłoszenia\nPodbite\nOferta prywatna",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/lodz-centrum-8-2-m2-pokoj-swietna-lokalizacja-ID4AGkL",
+      "rawText": "Dodane 4 dni temu\n...\n...\n...\n...\n...\n...\n...\n\n1 / 10\n\n600 zł\n+ czynsz: 300 zł/miesiąc\n\nŁódź - centrum| 8,2 m2| pokój| Świetna lokalizacja\n\nPiotrkowska, Centrum, Śródmieście, Łódź, łódzkie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n9 m²\nPiętro\n10+ piętro\nZobacz opis ogłoszenia\nM2Rent\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/pokoj-na-wynajem-w-centrum-lodzi-przy-ul-kopernika-25-ID4yk4V",
+      "rawText": "...\n...\n\nChcesz dowiedzieć się więcej?\n\nSkontaktuj się z opiekunem ogłoszenia\n\nRobert Szeidl\n\nOpiekun ogłoszenia\n\nSkontaktuj się\n\n...\n...\n...\n...\n...\n\n1 / 11\n\n800 zł\n+ czynsz: 350 zł/miesiąc\n\nPokój na wynajem w centrum Łodzi przy ul. Kopernika 25\n\nKopernika Mikołaja, Stare Polesie, Polesie, Łódź, łódzkie\n\nLiczba pokoi\n3 pokoje\nCena za metr kwadratowy\n7 m²\nPiętro\n2 piętro\nZobacz opis ogłoszenia\nPodbite\nSDP Nieruchomości\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/4-pokoje-jednoosobowe-limanowskiego-52-54-ID4skB1",
+      "rawText": "...\n...\n\nChcesz dowiedzieć się więcej?\n\nSkontaktuj się z opiekunem ogłoszenia\n\nKamila\n\nOpiekun ogłoszenia\n\nSkontaktuj się\n\n...\n...\n...\n\n1 / 9\n\n800 zł\n80 zł/m²\n\n4 pokoje jednoosobowe Limanowskiego 52/54\n\nLimanowskiego, Stare Bałuty, Bałuty, Łódź, łódzkie\n\nLiczba pokoi\n4 pokoje\nCena za metr kwadratowy\n10 m²\nPiętro\n1 piętro\nZobacz opis ogłoszenia\nPodbite\nVE spzoo\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/do-wynajecia-dwie-komfortowe-kawalerki-kopernika-ID4xiDI",
+      "rawText": "...\n...\n\n1 / 5\n\n900 zł\n+ czynsz: 900 zł/miesiąc\n\nDo wynajęcia dwie komfortowe kawalerki /Kopernika\n\nMikołaja Kopernika, Stare Polesie, Polesie, Łódź, łódzkie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n21 m²\nPiętro\n2 piętro\nZobacz opis ogłoszenia\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/mieszkanie-1-pokojowe-w-gornej-do-odswiezenia-remontu-parter-ID4AGk4",
+      "rawText": "Dodane 4 dni temu\n...\n\n1 / 4\n\n900 zł\n+ czynsz: 0 zł/miesiąc\n\nMieszkanie 1-pokojowe w Górnej do odświeżenia/remontu, parter\n\nul. Zarzewska, Górniak, Górna, Łódź, łódzkie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n30 m²\nPiętro\nparter\nZobacz opis ogłoszenia\nBiuro nieruchomości\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/mini-kawalerka-po-remoncie-niskie-oplaty-ID4AwAI",
+      "rawText": "...\n...\n\n1 / 5\n\n900 zł\n+ czynsz: 500 zł/miesiąc\n\nMini kawalerka po remoncie, niskie opłaty\n\nul. Braterska, Nowe Rokicie, Górna, Łódź, łódzkie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n12 m²\nPiętro\nparter\nZobacz opis ogłoszenia\nOferta prywatna",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/nowoczesna-kawalerka-z-ogrodem-wyposazenie-ikea-agd-bezposrednio-ID4aUKw",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 13\n\n950 zł\n+ czynsz: 150 zł/miesiąc\n\nNowoczesna kawalerka z ogrodem , wyposażenie IKEA, AGD - bezpośrednio\n\nul. Tadeusza Rejtana, Nowe Rokicie, Górna, Łódź, łódzkie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n23.5 m²\nPiętro\nparter\nZobacz opis ogłoszenia\nPodbite\nOferta prywatna",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/lodz-centrum-100-m-od-politechniki-lodzkiej-ID4ntMJ",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 17\n\n999 zł\n+ czynsz: 400 zł/miesiąc\n\nŁódź Centrum 100 m od Politechniki Łódzkiej\n\nGdańska 149, Politechniczna, Polesie, Łódź, łódzkie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n20 m²\nPiętro\n1 piętro\nZobacz opis ogłoszenia\nPodbite\nOferta prywatna",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/3-kawalerki-po-remoncie-15-m-swietna-lokalizacja-senatorska-15-ID4yBCa",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 12\n\n1000 zł\n+ czynsz: 100 zł/miesiąc\n\n3 kawalerki po remoncie – 15 m², świetna lokalizacja, Senatorska 15\n\nul. Senatorska, Górniak, Górna, Łódź, łódzkie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n15 m²\nPiętro\n2 piętro\nZobacz opis ogłoszenia\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/mieszkanie-20-43-m-lodz-ID4AFEK",
+      "rawText": "Dodane 5 dni temu\n...\n...\n...\n...\n...\n...\n...\n\n1 / 10\n\n1000 zł\n+ czynsz: 300 zł/miesiąc\n\nMieszkanie, 20,43 m², Łódź\n\nWólczańska, Stare Polesie, Polesie, Łódź, łódzkie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n20.43 m²\nPiętro\n2 piętro\nZobacz opis ogłoszenia\nPodbite\nESTATE Sp. z o.o.\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/mieszkanie-1-pokojowe-z-miejscem-postojowym-w-centrum-ID4A9c8",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 11\n\n1000 zł\n+ czynsz: 450 zł/miesiąc\n\nMieszkanie 1 pokojowe z miejscem postojowym w Centrum\n\nul. Stefana Żeromskiego, Stare Polesie, Polesie, Łódź, łódzkie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n32 m²\nPiętro\n2 piętro\nZobacz opis ogłoszenia\nŁódzkie Centrum Nieruchomości\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/kawalerka-na-ul-plockiej-ID4AyKJ",
+      "rawText": "...\n...\n\nChcesz dowiedzieć się więcej?\n\nSkontaktuj się z opiekunem ogłoszenia\n\nAdrian Truchta\n\nOpiekun ogłoszenia\n\nSkontaktuj się\n\n1 / 6\n\n1100 zł\n+ czynsz: 250 zł/miesiąc\n\nKawalerka na ul. Płockiej\n\nPłocka, Górniak, Górna, Łódź, łódzkie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n20 m²\nPiętro\nparter\nZobacz opis ogłoszenia\nPodbite\nTGN s.c.\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/lodz-ul-pabianicka-34-kawalerka-13-30-m2-ID4AD9r",
+      "rawText": "Dodane 7 dni temu\n...\n...\n...\n...\n...\n...\n...\n\n1 / 10\n\n1100 zł\n83 zł/m²\n\nŁódź, ul. Pabianicka 34 - kawalerka 13,30 m2\n\nPabianicka, Kurak, Górna, Łódź, łódzkie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n13.3 m²\nPiętro\n3 piętro\nZobacz opis ogłoszenia\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/wynajme-pokoju-ID4bko2",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 20\n\n1150 zł\n+ czynsz: 150 zł/miesiąc\n\nwynajmę pokoju\n\nStare Polesie, Polesie, Łódź, łódzkie\n\nLiczba pokoi\n5 pokoi\nCena za metr kwadratowy\n25 m²\nPiętro\n2 piętro\nZobacz opis ogłoszenia\nPodbite\nOferta prywatna",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/umeblowana-kawalerka-ul-pabianicka-ID4wiaQ",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 11\n\n1150 zł\n+ czynsz: 200 zł/miesiąc\n\nUmeblowana kawalerka ul. Pabianicka\n\nul. Pabianicka, Kurak, Górna, Łódź, łódzkie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n13.84 m²\nPiętro\n3 piętro\nZobacz opis ogłoszenia\nPodbite\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/studio-w-centrum-mozliwosc-na-pol-roku-1590-zl-ID4xkXB",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 12\n\n1190 zł\n+ czynsz: 400 zł/miesiąc\n\nStudio w centrum | możliwość na pół roku | 1590 zł\n\nKsięży Młyn, Widzew, Łódź, łódzkie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n16 m²\nPiętro\n2 piętro\nZobacz opis ogłoszenia\nPodbite\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/ekonomiczna-kawalerka-na-balutach-ID4Ap6X",
+      "rawText": "...\n...\n\nChcesz dowiedzieć się więcej?\n\nSkontaktuj się z opiekunem ogłoszenia\n\nJoanna Maciejewska\n\nOpiekun ogłoszenia\n\nSkontaktuj się\n\n...\n...\n...\n...\n...\n...\n\n1 / 12\n\n1200 zł\n+ czynsz: 800 zł/miesiąc\n\nEkonomiczna kawalerka na Bałutach\n\nBolesława Limanowskiego, Żabieniec, Bałuty, Łódź, łódzkie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n25.9 m²\nPiętro\nparter\nZobacz opis ogłoszenia\nhomfi sp. z o.o.\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/kawalerka-25m2-odswiezona-jozefa-17-ID4imZ9",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 15\n\n1200 zł\n48 zł/m²\n\nKawalerka / 25m2 / odświeżona / Józefa 17\n\nJózefa, Stary Widzew, Widzew, Łódź, łódzkie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n25 m²\nPiętro\n4 piętro\nZobacz opis ogłoszenia\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/tanie-2-pokoje-zubardz-ID4mEkt",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n\n1 / 10\n\n1200 zł\n+ czynsz: 1050 zł/miesiąc\n\nTanie 2 Pokoje | Żubardź\n\nUniejowska 4A, Żabieniec, Bałuty, Łódź, łódzkie\n\nLiczba pokoi\n2 pokoje\nCena za metr kwadratowy\n45 m²\nPiętro\n3 piętro\nZobacz opis ogłoszenia\nPodbite\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/przytulna-kawalerka-ul-wschodnia-56-piotrkowska-centrum-ul-umed-pl-ID4xfHf",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 17\n\n1200 zł\n+ czynsz: 185 zł/miesiąc\n\nPrzytulna kawalerka ul.Wschodnia 56 / Piotrkowska | Centrum UŁ UMED PŁ\n\nul. Wschodnia, Centrum, Śródmieście, Łódź, łódzkie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n19 m²\nPiętro\nparter\nZobacz opis ogłoszenia\nPodbite\nOferta prywatna",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/kawalerka-w-poblizu-manufaktury-po-generalnym-remoncie-legionow-77-ID4A2fX",
+      "rawText": "...\n...\n...\n...\n...\n\n1 / 8\n\n1200 zł\n+ czynsz: 360 zł/miesiąc\n\nKawalerka w pobliżu Manufaktury po generalnym remoncie | Legionów 77\n\nul. Legionów, Stare Polesie, Polesie, Łódź, łódzkie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n11.68 m²\nPiętro\n1 piętro\nZobacz opis ogłoszenia\nPodbite\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/wynajem-mieszkania-w-cenie-pokoju-ID4Afev",
+      "rawText": "...\n...\n\n1 / 5\n\n1200 zł\n+ czynsz: 350 zł/miesiąc\n\nWynajem mieszkania w cenie pokoju\n\nal. Tadeusza Kościuszki, Centrum, Śródmieście, Łódź, łódzkie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n18 m²\nPiętro\nparter\nZobacz opis ogłoszenia\nPodbite\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/kawalerka-lodz-teofilow-ID4z6Tf",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 11\n\n1200 zł\n+ czynsz: 590 zł/miesiąc\n\nKAWALERKA ŁÓDŹ TEOFILÓW\n\nul. Traktorowa, Teofilów Przemysłowy, Bałuty, Łódź, łódzkie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n27 m²\nPiętro\nparter\nZobacz opis ogłoszenia\nPodbite\nOferta prywatna",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/2-rozkladowe-pokoje-ul-tymienieckiego-58-37-m2-ID4zBdN",
+      "rawText": "...\n...\n...\n...\n\n1 / 7\n\n1200 zł\n+ czynsz: 550 zł/miesiąc\n\n2 rozkładowe pokoje, ul. Tymienieckiego 58, 37 m2\n\nTymienieckiego, Centrum, Śródmieście, Łódź, łódzkie\n\nLiczba pokoi\n2 pokoje\nCena za metr kwadratowy\n37 m²\nPiętro\n4 piętro\nZobacz opis ogłoszenia\nUNICORN Nieruchomości\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/m2-ul-wilenska-retkinia-blisko-centrum-ID4x6EX",
+      "rawText": "...\n...\n...\n...\n...\n...\n\n1 / 9\n\n1200 zł\n+ czynsz: 200 zł/miesiąc\n\nM2 Ul. Wileńska Retkinia ,blisko Centrum\n\nul. Wileńska, Karolew, Polesie, Łódź, łódzkie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n24 m²\nPiętro\n1 piętro\nZobacz opis ogłoszenia\nPodbite\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/zadbana-kawalerka-z-balkonem-baluty-ul-mackiewicza-ID4ABpg",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 19\n\n1200 zł\n+ czynsz: 580 zł/miesiąc\n\nZadbana kawalerka z balkonem, Bałuty, ul Mackiewicza\n\nul. Antoniego Mackiewicza, Stare Bałuty, Bałuty, Łódź, łódzkie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n25.5 m²\nPiętro\n4 piętro\nZobacz opis ogłoszenia\nRent&Service Paulina Widymajer\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/kawalerka-34m2-duzy-pokoj-z-kuchnia-scisle-centrum-ID4AGSW",
+      "rawText": "Dodane 4 dni temu\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 12\n\n1200 zł\n+ czynsz: 650 zł/miesiąc\n\nKawalerka 34m2, duży pokój z kuchnią, ścisłe Centrum\n\nul. Zamkowa, Pabianice, pabianicki, łódzkie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n34 m²\nPiętro\nparter\nZobacz opis ogłoszenia\nOferta prywatna",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/2-pokojowa-kawalerka-w-samym-centrum-aleksandrowa-ID4AhpN",
+      "rawText": "...\n...\n\nChcesz dowiedzieć się więcej?\n\nSkontaktuj się z opiekunem ogłoszenia\n\nAnna Politańska-Pielas\n\nOpiekun ogłoszenia\n\nSkontaktuj się\n\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 14\n\n1200 zł\n+ czynsz: 550 zł/miesiąc\n\n2-pokojowa Kawalerka w samym centrum Aleksandrowa\n\nal. Wyzwolenia, Aleksandrów Łódzki, Aleksandrów Łódzki, zgierski, łódzkie\n\nLiczba pokoi\n2 pokoje\nCena za metr kwadratowy\n28 m²\nPiętro\n2 piętro\nZobacz opis ogłoszenia\nPodbite\nhomfi sp. z o.o.\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/kawalerka-na-wynajem-tuz-obok-politechniki-lodzkiej-ID4AEI7",
+      "rawText": "Dodane 6 dni temu\n...\n...\n...\n...\n...\n\n1 / 8\n\n1200 zł\n+ czynsz: 400 zł/miesiąc\n\nKawalerka na wynajem tuż obok politechniki łodzkiej\n\nNowe Rokicie, Górna, Łódź, łódzkie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n17 m²\nPiętro\n2 piętro\nZobacz opis ogłoszenia\nOferta prywatna",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/lodz-gorna-ul-felsztynskiego-31-kawalerka-20m2-ID4wXx1",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n\n1 / 10\n\n1200 zł\n60 zł/m²\n\nŁódź, Górna, ul. Felsztyńskiego 31, kawalerka 20m2\n\nSebastiana Felsztyńskiego, Nowe Rokicie, Górna, Łódź, łódzkie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n20.07 m²\nPiętro\nparter\nZobacz opis ogłoszenia\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/kawalerka-do-wynajecia-lodz-centrum-ID4n5sS",
+      "rawText": "...\n...\n...\n...\n...\n\n1 / 8\n\n1200 zł\n+ czynsz: 700 zł/miesiąc\n\nKawalerka do wynajęcia Łódź Centrum\n\nul. Stefana Żeromskiego, Stare Polesie, Polesie, Łódź, łódzkie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n30 m²\nPiętro\n4 piętro\nZobacz opis ogłoszenia\nPodbite\nOferta prywatna",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/ladna-kawalerka-niedaleko-manufaktury-ID4mMM2",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n\n1 / 10\n\n1200 zł\n+ czynsz: 450 zł/miesiąc\n\nŁadna kawalerka niedaleko Manufaktury!\n\nul. Lutomierska, Żubardź, Bałuty, Łódź, łódzkie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n25.8 m²\nPiętro\n4 piętro\nZobacz opis ogłoszenia\nPodbite\nMarcin Bąk Nieruchomości\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/wynajme-mieszkanie-lodz-gorna-ID4o0rN",
+      "rawText": "1 / 2\n\n1200 zł\n+ czynsz: 1200 zł/miesiąc\n\nWYNAJMĘ mieszkanie - ŁÓDŹ-GÓRNA\n\nul. Solankowa, Ruda Pabianicka, Górna, Łódź, łódzkie\n\nLiczba pokoi\n2 pokoje\nCena za metr kwadratowy\n36 m²\nPiętro\nparter\nZobacz opis ogłoszenia\nPodbite\nOferta prywatna",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/kawalerka-obok-szkola-filmowa-i-park-zrodliska-ID4xLty",
+      "rawText": "...\n...\n...\n...\n...\n...\n\n1 / 9\n\n1200 zł\n+ czynsz: 600 zł/miesiąc\n\nKawalerka obok Szkoła Filmowa i Park Źródliska\n\nKsięży Młyn, Widzew, Łódź, łódzkie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n22 m²\nPiętro\n4 piętro\nZobacz opis ogłoszenia\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/przytulna-kawalerka-przy-placu-hallera-lipowa-ID4Afm1",
+      "rawText": "...\n...\n...\n...\n\n1 / 7\n\n1200 zł\n+ czynsz: 580 zł/miesiąc\n\nPrzytulna Kawalerka przy placu Hallera | Lipowa!\n\nul. Lipowa, Stare Polesie, Polesie, Łódź, łódzkie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n16 m²\nPiętro\n4 piętro\nZobacz opis ogłoszenia\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/lodz-srodmiescie-16-67-m-kawalerka-1pietro-ID4AyQL",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n\n1 / 10\n\n1250 zł\n+ czynsz: 300 zł/miesiąc\n\nŁódź- Śródmieście | 16,67 m² | Kawalerka | 1piętro\n\nKrucza, Górniak, Górna, Łódź, łódzkie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n16.67 m²\nPiętro\n1 piętro\nZobacz opis ogłoszenia\nPodbite\nM2Rent\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/hpr/pl/oferta/lodz-centrum-8-2-m2-pokoj-swietna-lokalizacja-ID4AGkL",
+      "rawText": "600 zł+ czynsz: 300 zł/miesiącŁódź - centrum| 8,2 m2| pokój| Świetna lokalizacjaPiotrkowska, Centrum, Śródmieście, Łódź, łódzkieLiczba pokoi1 pokójCena za metr kwadratowy9 m²Piętro10+ piętroZobacz opis ogłoszeniaM2RentBiuro nieruchomości",
+      "title": "Łódź - centrum| 8,2 m2| pokój| Świetna lokalizacja"
+    }
+  ]
+}

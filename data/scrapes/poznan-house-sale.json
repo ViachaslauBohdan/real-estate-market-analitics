@@ -1,0 +1,201 @@
+{
+  "meta": {
+    "cityKey": "poznan",
+    "segment": "house-sale",
+    "scrapedAt": "2026-03-30T17:04:57.395Z",
+    "url": "https://www.otodom.pl/pl/wyniki/sprzedaz/dom/wielkopolskie/poznan/poznan/poznan?ownerTypeSingleSelect=ALL&distanceRadius=10&by=PRICE&direction=ASC",
+    "pageCount": 1
+  },
+  "listings": [
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/dom-110m2-dzialka-550m2-poznan-krzesiny-nowoczesne-budown-pompa-ciepla-ID4mrzQ",
+      "rawText": "1 / 12\n\n719 000 zł\n6536 zł/m²\n\nDOM 110M2 Działka 550m2 Poznań Krzesiny Nowoczesne Budown Pompa Ciepła\n\nKrzesiny, Nowe Miasto, Poznań, wielkopolskie\n\nLiczba pokoi\n4 pokoje\nCena za metr kwadratowy\n110 m²\nZobacz opis ogłoszenia\nPodbite\nOferta prywatna",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/do-sprzedazy-nowoczesny-energooszczedny-dom-wolnostojacy-w-wirach-ID4zQjK",
+      "rawText": "1 / 7\n\n2 130 000 zł\n11 036 zł/m²\n\nDO SPRZEDAŻY NOWOCZESNY, ENERGOOSZCZĘDNY DOM WOLNOSTOJĄCY W WIRACH!\n\nul. Południowa, Wiry, Komorniki, poznański, wielkopolskie\n\nLiczba pokoi\n5 pokoi\nCena za metr kwadratowy\n193 m²\nZobacz opis ogłoszenia\nPodbite\nOferta prywatna",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/energooszczedny-dom-w-doskonalej-lokalizacji-pod-lasem-dabrowka-ID4Aw6I",
+      "rawText": "1 / 19\n\n2 190 000 zł\n9955 zł/m²\n\nEnergooszczędny dom w doskonałej lokalizacji pod lasem - Dąbrówka\n\nul. Gościniec, Dąbrówka, Dopiewo, poznański, wielkopolskie\n\nLiczba pokoi\n5 pokoi\nCena za metr kwadratowy\n220 m²\nZobacz opis ogłoszenia\nOferta prywatna",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/udzial-w-nieruchomosci-w-kobylnicy-ul-sosnowa-ID4Amzn",
+      "rawText": "...\n...\n...\n...\n...\n\n1 / 8\n\n61 718,75 zł\n547 zł/m²\n\nUdział w nieruchomości w Kobylnicy, ul. Sosnowa\n\nul. Sosnowa, Kobylnica, Swarzędz, poznański, wielkopolskie\n\nLiczba pokoi\n4 pokoje\nCena za metr kwadratowy\n112.8 m²\nZobacz opis ogłoszenia\nPodbite\nOferta prywatna",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/dom-na-sprzedaz-poznan-1-pokoj-ID4v2p1",
+      "rawText": "...\n...\n\n1 / 5\n\n69 000 zł\n3450 zł/m²\n\nDom na sprzedaż, Poznań, 1 pokój\n\nŁawica, Jeżyce, Poznań, wielkopolskie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n20 m²\nZobacz opis ogłoszenia\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/dom-letniskowy-z-duza-dzialka-ID4vZTK",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 16\n\n69 000 zł\n1971 zł/m²\n\nDom letniskowy z dużą działką\n\nJarosławska, Krzesiny, Nowe Miasto, Poznań, wielkopolskie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n35 m²\nZobacz opis ogłoszenia\nPodbite\nImmo House\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/stylowy-dom-drewniany-letniskowy-poznan-ID4wkbt",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 19\n\n79 000 zł\n2257 zł/m²\n\nStylowy dom drewniany letniskowy Poznań\n\nul. Złotowska, Ławica, Grunwald, Poznań, wielkopolskie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n35 m²\nZobacz opis ogłoszenia\nPodbite\nImmo House\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/rod-dzialka-murowany-domkiem-35-m-zlotniki-rod-tecza-gmina-suchy-las-ID4pGjM",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 14\n\n79 900 zł\n2283 zł/m²\n\nROD Działka Murowany Domkiem 35 m Złotniki ROD Tęcza Gmina Suchy Las\n\nul. Pawłowicka 1, Złotniki, Suchy Las, poznański, wielkopolskie\n\nLiczba pokoi\n2 pokoje\nCena za metr kwadratowy\n35 m²\nZobacz opis ogłoszenia\nPodbite\nOferta prywatna",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/dzialka-rod-ID4ypnK",
+      "rawText": "...\n...\n...\n...\n...\n\n1 / 8\n\n90 000 zł\n3000 zł/m²\n\nDziałka ROD\n\nul. Poznańska, Swarzędz, Swarzędz, poznański, wielkopolskie\n\nLiczba pokoi\n1 pokój\nCena za metr kwadratowy\n30 m²\nZobacz opis ogłoszenia\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/domek-na-dzialce-rod-w-swietnej-lokalizacji-ID4AgZx",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 12\n\n170 000 zł\n4857 zł/m²\n\nDomek na działce ROD w świetnej lokalizacji\n\nul. Wichrowa, Krzyżowniki, Jeżyce, Poznań, wielkopolskie\n\nLiczba pokoi\n2 pokoje\nCena za metr kwadratowy\n35 m²\nZobacz opis ogłoszenia\nDATA Nieruchomości Łukasz Data\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/syndyk-sprzeda-udzial-5-12-domu-w-swarzedzu-ID4tc26",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 20\n\n205 875,25 zł\n1256 zł/m²\n\nsyndyk sprzeda udział 5/12 domu w Swarzędzu\n\nSwarzędz, Swarzędz, poznański, wielkopolskie\n\nLiczba pokoi\n10+ pokoi\nCena za metr kwadratowy\n163.94 m²\nZobacz opis ogłoszenia\nPodbite\nOferta prywatna",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/dom-70-m-poznan-ID4yTVV",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 14\n\n210 000 zł\n3000 zł/m²\n\nDom, 70 m², Poznań\n\nul. Miętowa, Umultowo, Stare Miasto, Poznań, wielkopolskie\n\nLiczba pokoi\n3 pokoje\nCena za metr kwadratowy\n70 m²\nZobacz opis ogłoszenia\nDATA Nieruchomości Łukasz Data\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/swarzedz-nowa-wies-dom-ok-100m2-dzialka-ok-1503m2-ID4y6aQ",
+      "rawText": "1 / 3\n\n250 000 zł\n2500 zł/m²\n\nSwarzędz, Nowa Wieś - Dom ok.100m2 działka ok.1503m2\n\nOsiedle Władysława IV, Swarzędz, Swarzędz, poznański, wielkopolskie\n\nLiczba pokoi\n3 pokoje\nCena za metr kwadratowy\n100 m²\nZobacz opis ogłoszenia\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/wykonczony-dom-rod-w-cichej-okolicy-blisko-lasu-ID4vrRQ",
+      "rawText": "...\n...\n\nChcesz dowiedzieć się więcej?\n\nSkontaktuj się z opiekunem ogłoszenia\n\nPaulina Stachowska\n\nOpiekun ogłoszenia\n\nSkontaktuj się\n\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 21\n\n310 000 zł\n4429 zł/m²\n\nWykończony dom (Rod) w cichej okolicy blisko lasu!\n\nMiętowa, Umultowo, Stare Miasto, Poznań, wielkopolskie\n\nLiczba pokoi\n4 pokoje\nCena za metr kwadratowy\n70 m²\nZobacz opis ogłoszenia\nAJLand Real Estate\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/dom-do-rozbiorki-wz-na-blizniaka-swarzedz-ID4ABvd",
+      "rawText": "...\n...\n\n1 / 5\n\n320 000 zł\n2667 zł/m²\n\nDom do rozbiórki | WZ na bliźniaka | Swarzędz\n\nOkrężna, Swarzędz, Swarzędz, poznański, wielkopolskie\n\nLiczba pokoi\n4 pokoje\nCena za metr kwadratowy\n120 m²\nZobacz opis ogłoszenia\nPodbite\nWaelco Consulting\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/designerski-dom-caloroczny70m-wykonczenie-premium-ID4Ad59",
+      "rawText": "...\n...\n\nChcesz dowiedzieć się więcej?\n\nSkontaktuj się z opiekunem ogłoszenia\n\nRafał Dybalski\n\nOpiekun ogłoszenia\n\nSkontaktuj się\n\n1 / 6\n\n320 000 zł\n4571 zł/m²\n\nDesignerski Dom Całoroczny70m² Wykończenie Premium\n\nCentrum, Stare Miasto, Poznań, wielkopolskie\n\nLiczba pokoi\n5 pokoi\nCena za metr kwadratowy\n70 m²\nZobacz opis ogłoszenia\nNieruchomości Renoma\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/na-sprzedaz-3-pok-dom-na-rod-poznan-jezyce-ID4AIEH",
+      "rawText": "Dodane wczoraj\n...\n...\n\nChcesz dowiedzieć się więcej?\n\nSkontaktuj się z opiekunem ogłoszenia\n\nAgnieszka Majchrzak\n\nOpiekun ogłoszenia\n\nSkontaktuj się\n\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 21\n\n320 000 zł\n4571 zł/m²\n\nNa sprzedaż 3 pok.dom na Rod Poznań/Jeżyce\n\nKrzyżowniki, Jeżyce, Poznań, wielkopolskie\n\nLiczba pokoi\n3 pokoje\nCena za metr kwadratowy\n70 m²\nZobacz opis ogłoszenia\nhomfi sp. z o.o.\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/mieszkanie-bezczynszowe-ID4zJPm",
+      "rawText": "...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 12\n\n329 000 zł\n9339 zł/m²\n\nMieszkanie bezczynszowe!\n\nul. Michałowo, Szczepankowo, Nowe Miasto, Poznań, wielkopolskie\n\nLiczba pokoi\n2 pokoje\nCena za metr kwadratowy\n35.23 m²\nZobacz opis ogłoszenia\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/dom-caloroczny-rod-rusalka-ID4xpfW",
+      "rawText": "...\n...\n\nChcesz dowiedzieć się więcej?\n\nSkontaktuj się z opiekunem ogłoszenia\n\nWeronika Marcinek\n\nOpiekun ogłoszenia\n\nSkontaktuj się\n\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 15\n\n350 000 zł\n5000 zł/m²\n\nDom całoroczny Rod Rusałka\n\nKoszalińska, Strzeszyn, Jeżyce, Poznań, wielkopolskie\n\nLiczba pokoi\n3 pokoje\nCena za metr kwadratowy\n70 m²\nZobacz opis ogłoszenia\nPodbite\nhomfi sp. z o.o.\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/nowy-dom-caloroczny-pompa-ciepla-ID4ACzW",
+      "rawText": "Dodane 7 dni temu\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 13\n\n350 000 zł\n7143 zł/m²\n\nNowy Dom całoroczny (pompa ciepła)\n\nSierosław, Tarnowo Podgórne, poznański, wielkopolskie\n\nLiczba pokoi\n2 pokoje\nCena za metr kwadratowy\n49 m²\nZobacz opis ogłoszenia\nMP INWESTYCJE\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/rabowice-park-swarzedz-ID4lZ7p",
+      "rawText": "W tej inwestycji znajdziesz ogłoszenia, spełniające Twoje kryteria\nW budowie\n\n1 / 16\n\nRabowice Park Swarzędz\n\nul. Dębowa, Rabowice, Swarzędz, poznański, wielkopolskie\n\nod 7511 zł/m²\nSzacowana realizacja inwestycji\n3 kwartał 2025\nLiczba pokoi\n2-3 pokoje\nCena za metr kwadratowy\n31-52 m²\nZobacz opis ogłoszenia\nPodbite\nSOVO Development\nDeweloper\n\nRabowice Park Swarzędz | etap 2 | 3-pok. | B1/25\n\nZapytaj o cenę\nLiczba pokoi\n3 pokoje\nCena za metr kwadratowy\n51.92 m²\n\nRabowice Park Swarzędz | etap 2 | 3-pok. | B2/26\n\nZapytaj o cenę\nLiczba pokoi\n3 pokoje\nCena za metr kwadratowy\n51.92 m²\n\nRabowice Park Swarzędz | etap 2 | 3-pok. | B2/27\n\nZapytaj o cenę\nLiczba pokoi\n3 pokoje\nCena za metr kwadratowy\n51.92 m²\n\nRabowice Park Swarzędz | etap 2 | 3-pok. | B1/23\n\nZapytaj o cenę\nLiczba pokoi\n3 pokoje\nCena za metr kwadratowy\n51.92 m²\nStrona 1 z 2\nW tej inwestycji znajduje się więcej ogłoszeń\nSprawdź wszystkie ogłoszenia",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/rabowice-park-swarzedz-etap-2-3-pok-b1-25-ID4qoNN",
+      "rawText": "W tej inwestycji znajdziesz ogłoszenia, spełniające Twoje kryteria\nW budowie\n\n1 / 16\n\nRabowice Park Swarzędz\n\nul. Dębowa, Rabowice, Swarzędz, poznański, wielkopolskie\n\nod 7511 zł/m²\nSzacowana realizacja inwestycji\n3 kwartał 2025\nLiczba pokoi\n2-3 pokoje\nCena za metr kwadratowy\n31-52 m²\nZobacz opis ogłoszenia\nPodbite\nSOVO Development\nDeweloper\n\nRabowice Park Swarzędz | etap 2 | 3-pok. | B1/25\n\nZapytaj o cenę\nLiczba pokoi\n3 pokoje\nCena za metr kwadratowy\n51.92 m²\n\nRabowice Park Swarzędz | etap 2 | 3-pok. | B2/26\n\nZapytaj o cenę\nLiczba pokoi\n3 pokoje\nCena za metr kwadratowy\n51.92 m²\n\nRabowice Park Swarzędz | etap 2 | 3-pok. | B2/27\n\nZapytaj o cenę\nLiczba pokoi\n3 pokoje\nCena za metr kwadratowy\n51.92 m²\n\nRabowice Park Swarzędz | etap 2 | 3-pok. | B1/23\n\nZapytaj o cenę\nLiczba pokoi\n3 pokoje\nCena za metr kwadratowy\n51.92 m²\nStrona 1 z 2\nW tej inwestycji znajduje się więcej ogłoszeń\nSprawdź wszystkie ogłoszenia",
+      "title": "Rabowice Park Swarzędz | etap 2 | 3-pok. | B1/25"
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/rabowice-park-swarzedz-etap-2-3-pok-b2-26-ID4qoNI",
+      "rawText": "W tej inwestycji znajdziesz ogłoszenia, spełniające Twoje kryteria\nW budowie\n\n1 / 16\n\nRabowice Park Swarzędz\n\nul. Dębowa, Rabowice, Swarzędz, poznański, wielkopolskie\n\nod 7511 zł/m²\nSzacowana realizacja inwestycji\n3 kwartał 2025\nLiczba pokoi\n2-3 pokoje\nCena za metr kwadratowy\n31-52 m²\nZobacz opis ogłoszenia\nPodbite\nSOVO Development\nDeweloper\n\nRabowice Park Swarzędz | etap 2 | 3-pok. | B1/25\n\nZapytaj o cenę\nLiczba pokoi\n3 pokoje\nCena za metr kwadratowy\n51.92 m²\n\nRabowice Park Swarzędz | etap 2 | 3-pok. | B2/26\n\nZapytaj o cenę\nLiczba pokoi\n3 pokoje\nCena za metr kwadratowy\n51.92 m²\n\nRabowice Park Swarzędz | etap 2 | 3-pok. | B2/27\n\nZapytaj o cenę\nLiczba pokoi\n3 pokoje\nCena za metr kwadratowy\n51.92 m²\n\nRabowice Park Swarzędz | etap 2 | 3-pok. | B1/23\n\nZapytaj o cenę\nLiczba pokoi\n3 pokoje\nCena za metr kwadratowy\n51.92 m²\nStrona 1 z 2\nW tej inwestycji znajduje się więcej ogłoszeń\nSprawdź wszystkie ogłoszenia",
+      "title": "Rabowice Park Swarzędz | etap 2 | 3-pok. | B2/26"
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/rabowice-park-swarzedz-etap-2-3-pok-b2-27-ID4qoNQ",
+      "rawText": "W tej inwestycji znajdziesz ogłoszenia, spełniające Twoje kryteria\nW budowie\n\n1 / 16\n\nRabowice Park Swarzędz\n\nul. Dębowa, Rabowice, Swarzędz, poznański, wielkopolskie\n\nod 7511 zł/m²\nSzacowana realizacja inwestycji\n3 kwartał 2025\nLiczba pokoi\n2-3 pokoje\nCena za metr kwadratowy\n31-52 m²\nZobacz opis ogłoszenia\nPodbite\nSOVO Development\nDeweloper\n\nRabowice Park Swarzędz | etap 2 | 3-pok. | B1/25\n\nZapytaj o cenę\nLiczba pokoi\n3 pokoje\nCena za metr kwadratowy\n51.92 m²\n\nRabowice Park Swarzędz | etap 2 | 3-pok. | B2/26\n\nZapytaj o cenę\nLiczba pokoi\n3 pokoje\nCena za metr kwadratowy\n51.92 m²\n\nRabowice Park Swarzędz | etap 2 | 3-pok. | B2/27\n\nZapytaj o cenę\nLiczba pokoi\n3 pokoje\nCena za metr kwadratowy\n51.92 m²\n\nRabowice Park Swarzędz | etap 2 | 3-pok. | B1/23\n\nZapytaj o cenę\nLiczba pokoi\n3 pokoje\nCena za metr kwadratowy\n51.92 m²\nStrona 1 z 2\nW tej inwestycji znajduje się więcej ogłoszeń\nSprawdź wszystkie ogłoszenia",
+      "title": "Rabowice Park Swarzędz | etap 2 | 3-pok. | B2/27"
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/rabowice-park-swarzedz-etap-2-3-pok-b1-23-ID4qoNX",
+      "rawText": "W tej inwestycji znajdziesz ogłoszenia, spełniające Twoje kryteria\nW budowie\n\n1 / 16\n\nRabowice Park Swarzędz\n\nul. Dębowa, Rabowice, Swarzędz, poznański, wielkopolskie\n\nod 7511 zł/m²\nSzacowana realizacja inwestycji\n3 kwartał 2025\nLiczba pokoi\n2-3 pokoje\nCena za metr kwadratowy\n31-52 m²\nZobacz opis ogłoszenia\nPodbite\nSOVO Development\nDeweloper\n\nRabowice Park Swarzędz | etap 2 | 3-pok. | B1/25\n\nZapytaj o cenę\nLiczba pokoi\n3 pokoje\nCena za metr kwadratowy\n51.92 m²\n\nRabowice Park Swarzędz | etap 2 | 3-pok. | B2/26\n\nZapytaj o cenę\nLiczba pokoi\n3 pokoje\nCena za metr kwadratowy\n51.92 m²\n\nRabowice Park Swarzędz | etap 2 | 3-pok. | B2/27\n\nZapytaj o cenę\nLiczba pokoi\n3 pokoje\nCena za metr kwadratowy\n51.92 m²\n\nRabowice Park Swarzędz | etap 2 | 3-pok. | B1/23\n\nZapytaj o cenę\nLiczba pokoi\n3 pokoje\nCena za metr kwadratowy\n51.92 m²\nStrona 1 z 2\nW tej inwestycji znajduje się więcej ogłoszeń\nSprawdź wszystkie ogłoszenia",
+      "title": "Rabowice Park Swarzędz | etap 2 | 3-pok. | B1/23"
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/szeregowiec-z-ogrodkiem-dla-rodziny-ID4zVs4",
+      "rawText": "...\n...\n\nChcesz dowiedzieć się więcej?\n\nSkontaktuj się z opiekunem ogłoszenia\n\nSzymon Domański\n\nOpiekun ogłoszenia\n\nSkontaktuj się\n\n...\n...\n...\n\n1 / 9\n\n379 000 zł\n7133 zł/m²\n\nszeregowiec z ogródkiem/ dla rodziny\n\nŚródka, Kleszczewo, poznański, wielkopolskie\n\nLiczba pokoi\n3 pokoje\nCena za metr kwadratowy\n53.13 m²\nZobacz opis ogłoszenia\nPhinance S.A.\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/szeregowiec-w-cenie-kawalerki-19-km-do-r-rataje-ID4pW5w",
+      "rawText": "...\n...\n\nChcesz dowiedzieć się więcej?\n\nSkontaktuj się z opiekunem ogłoszenia\n\nAdam Kisiel\n\nOpiekun ogłoszenia\n\nSkontaktuj się\n\n...\n...\n...\n\n1 / 9\n\n379 000 zł\n7133 zł/m²\n\nszeregowiec w cenie kawalerki, 19 km do R.Rataje\n\nŚródka, Kleszczewo, poznański, wielkopolskie\n\nLiczba pokoi\n3 pokoje\nCena za metr kwadratowy\n53.13 m²\nZobacz opis ogłoszenia\nPhinance S.A.\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/udzial-w-lokalu-mieszkalnym-w-domu-wolnostojacym-ID4AFcC",
+      "rawText": "Dodane 5 dni temu\n...\n...\n...\n...\n...\n...\n...\n...\n\n1 / 11\n\n379 000 zł\n4120 zł/m²\n\nUdział W Lokalu Mieszkalnym W Domu Wolnostojącym\n\nMurowana Goślina, Murowana Goślina, poznański, wielkopolskie\n\nLiczba pokoi\n3 pokoje\nCena za metr kwadratowy\n92 m²\nZobacz opis ogłoszenia\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/absolutny-hit-sprzedazy-nowoczesny-dom-z-pv-4-5-kw-20-min-od-poz-ID4A66G",
+      "rawText": "...\n...\n\nChcesz dowiedzieć się więcej?\n\nSkontaktuj się z opiekunem ogłoszenia\n\nNieruchomości IC\n\nOpiekun ogłoszenia\n\nSkontaktuj się\n\n...\n\n1 / 7\n\n409 000 zł\n7443 zł/m²\n\nAbsolutny hit sprzedaży! Nowoczesny dom z PV 4,5 kW|20 min od Poz\n\nJasin, Swarzędz, poznański, wielkopolskie\n\nLiczba pokoi\n3 pokoje\nCena za metr kwadratowy\n54.95 m²\nZobacz opis ogłoszenia\nPodbite\nNieruchomości IC\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/cena-promocyjna-do-wyczerpania-puli-nowoczesny-dom-z-pv-20-min-od-poz-ID4A68p",
+      "rawText": "...\n...\n\nChcesz dowiedzieć się więcej?\n\nSkontaktuj się z opiekunem ogłoszenia\n\nNieruchomości IC\n\nOpiekun ogłoszenia\n\nSkontaktuj się\n\n...\n\n1 / 7\n\n409 000 zł\n7450 zł/m²\n\nCena promocyjna do wyczerpania puli! Nowoczesny dom z PV|20 min od Poz\n\nRabowice, Swarzędz, poznański, wielkopolskie\n\nLiczba pokoi\n3 pokoje\nCena za metr kwadratowy\n54.9 m²\nZobacz opis ogłoszenia\nPodbite\nNieruchomości IC\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/unikalna-oferta-na-rynku-nowoczesny-dom-z-pv-4-5-kw-20-min-od-poz-ID4A673",
+      "rawText": "...\n...\n\nChcesz dowiedzieć się więcej?\n\nSkontaktuj się z opiekunem ogłoszenia\n\nNieruchomości IC\n\nOpiekun ogłoszenia\n\nSkontaktuj się\n\n...\n\n1 / 7\n\n409 000 zł\n7443 zł/m²\n\nUnikalna oferta na rynku! Nowoczesny dom z PV 4,5 kW|20 min od Poz\n\nZalasewo, Swarzędz, poznański, wielkopolskie\n\nLiczba pokoi\n3 pokoje\nCena za metr kwadratowy\n54.95 m²\nZobacz opis ogłoszenia\nPodbite\nNieruchomości IC\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/oferta-specjalna-nowoczesny-dom-z-fotowoltaika-4-5-kw-20-min-od-poz-ID4A65Y",
+      "rawText": "...\n...\n\nChcesz dowiedzieć się więcej?\n\nSkontaktuj się z opiekunem ogłoszenia\n\nNieruchomości IC\n\nOpiekun ogłoszenia\n\nSkontaktuj się\n\n1 / 6\n\n409 000 zł\n7443 zł/m²\n\nOFERTA SPECJALNA! Nowoczesny dom z fotowoltaiką 4,5 kW|20 min od Poz\n\nGowarzewo, Kleszczewo, poznański, wielkopolskie\n\nLiczba pokoi\n3 pokoje\nCena za metr kwadratowy\n54.95 m²\nZobacz opis ogłoszenia\nPodbite\nNieruchomości IC\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/oferta-limitowana-nowoczesny-dom-z-pv-4-5-kw-20-min-od-poz-ID4A67h",
+      "rawText": "...\n...\n\nChcesz dowiedzieć się więcej?\n\nSkontaktuj się z opiekunem ogłoszenia\n\nNieruchomości IC\n\nOpiekun ogłoszenia\n\nSkontaktuj się\n\n...\n\n1 / 7\n\n409 000 zł\n7443 zł/m²\n\nOferta limitowana! Nowoczesny dom z PV 4,5 kW|20 min od Poz\n\nSwarzędz, Swarzędz, poznański, wielkopolskie\n\nLiczba pokoi\n3 pokoje\nCena za metr kwadratowy\n54.95 m²\nZobacz opis ogłoszenia\nPodbite\nNieruchomości IC\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/top-deal-nowoczesny-dom-z-fotowoltaika-4-5-kw-20-min-od-poz-ID4A66r",
+      "rawText": "...\n...\n\nChcesz dowiedzieć się więcej?\n\nSkontaktuj się z opiekunem ogłoszenia\n\nNieruchomości IC\n\nOpiekun ogłoszenia\n\nSkontaktuj się\n\n...\n\n1 / 7\n\n409 000 zł\n7443 zł/m²\n\nTOP DEAL! Nowoczesny dom z fotowoltaiką 4,5 kW|20 min od Poz\n\nGruszczyn, Swarzędz, poznański, wielkopolskie\n\nLiczba pokoi\n3 pokoje\nCena za metr kwadratowy\n54.95 m²\nZobacz opis ogłoszenia\nPodbite\nNieruchomości IC\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/dom-15min-od-pzn-54-59-m2-fotowoltaika-3-kw-poddasze-20m2-ogrod-ID4xEdF",
+      "rawText": "...\n...\n\nChcesz dowiedzieć się więcej?\n\nSkontaktuj się z opiekunem ogłoszenia\n\nNieruchomości IC\n\nOpiekun ogłoszenia\n\nSkontaktuj się\n\n...\n...\n...\n...\n...\n\n1 / 11\n\n429 000 zł\n7859 zł/m²\n\nDOM 15min od Pzn -54,59 m2, fotowoltaika 3 kW+ poddasze 20m2 + ogród\n\nJasin, Swarzędz, poznański, wielkopolskie\n\nLiczba pokoi\n3 pokoje\nCena za metr kwadratowy\n54.59 m²\nZobacz opis ogłoszenia\nPodbite\nNieruchomości IC\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/mega-rabat-na-start-nowoczesny-dom-z-ogrodem-z-pv-20-min-od-poznania-ID4yBrz",
+      "rawText": "...\n...\n\nChcesz dowiedzieć się więcej?\n\nSkontaktuj się z opiekunem ogłoszenia\n\nNieruchomości IC\n\nOpiekun ogłoszenia\n\nSkontaktuj się\n\n...\n...\n...\n...\n...\n\n1 / 11\n\n445 000 zł\n7374 zł/m²\n\nMEGA RABAT NA START! Nowoczesny dom z ogrodem z PV, 20 min od Poznania\n\nGowarzewo, Kleszczewo, poznański, wielkopolskie\n\nLiczba pokoi\n4 pokoje\nCena za metr kwadratowy\n60.35 m²\nZobacz opis ogłoszenia\nPodbite\nNieruchomości IC\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/pl/oferta/najlepsza-cena-w-okolicy-nowoczesny-dom-z-pv-4-5-kw-20-min-od-poz-ID4A6sA",
+      "rawText": "...\n...\n\nChcesz dowiedzieć się więcej?\n\nSkontaktuj się z opiekunem ogłoszenia\n\nNieruchomości IC\n\nOpiekun ogłoszenia\n\nSkontaktuj się\n\n...\n...\n\n1 / 8\n\n445 000 zł\n7374 zł/m²\n\nNajlepsza cena w okolicy! Nowoczesny dom z PV 4,5 kW|20 min od Poz\n\nGruszczyn, Swarzędz, poznański, wielkopolskie\n\nLiczba pokoi\n4 pokoje\nCena za metr kwadratowy\n60.35 m²\nZobacz opis ogłoszenia\nPodbite\nNieruchomości IC\nBiuro nieruchomości",
+      "title": ""
+    },
+    {
+      "offerUrl": "https://www.otodom.pl/hpr/pl/oferta/udzial-w-nieruchomosci-w-kobylnicy-ul-sosnowa-ID4Amzn",
+      "rawText": "61 718,75 zł547 zł/m²Udział w nieruchomości w Kobylnicy, ul. Sosnowaul. Sosnowa, Kobylnica, Swarzędz, poznański, wielkopolskieLiczba pokoi4 pokojeCena za metr kwadratowy112.8 m²Zobacz opis ogłoszeniaPodbiteOferta prywatna",
+      "title": "Udział w nieruchomości w Kobylnicy, ul. Sosnowa"
+    }
+  ]
+}
