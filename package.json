@@ -9,7 +9,7 @@
     "dev": "concurrently \"npm run server\" \"npm run client:dev\"",
     "client:dev": "vite --config web/vite.config.ts",
     "client:build": "vite build --config web/vite.config.ts",
-    "build": "npm run client:build",
+    "build": "npm run client:build && node scripts/copy-guides-to-dist.cjs",
     "ingest": "node server/ingest.js",
     "webdriver-update": "npx webdriver-manager update --gecko false"
   },

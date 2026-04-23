@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Статические гиды: Италия, Испания до €40k и Западная Украина до $40k — рейтинги и площадки поиска."
+    />
+    <title>Гиды по странам — бюджетное жильё</title>
+    <style>
+      :root {
+        --bg: #f0ebe3;
+        --card: #fffcf7;
+        --text: #1a1714;
+        --muted: #5c534c;
+        --border: rgba(26, 23, 20, 0.1);
+        --shadow: 0 16px 48px rgba(26, 23, 20, 0.08);
+        --it-green: #2d6a4f;
+        --it-red: #c1121f;
+        --es-red: #aa151b;
+        --es-gold: #e6a800;
+        --ua-blue: #5b8fc7;
+        --ua-yellow: #e8c547;
+        --radius: 20px;
+      }
+
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        margin: 0;
+        min-height: 100vh;
+        font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+        color: var(--text);
+        background: var(--bg);
+        background-image: radial-gradient(ellipse 100% 60% at 50% -10%, rgba(45, 106, 79, 0.08), transparent 55%),
+          radial-gradient(ellipse 80% 50% at 100% 100%, rgba(170, 21, 27, 0.06), transparent 45%);
+        line-height: 1.55;
+      }
+
+      .topbar {
+        position: sticky;
+        top: 0;
+        z-index: 10;
+        background: rgba(255, 252, 247, 0.9);
+        backdrop-filter: blur(10px);
+        border-bottom: 1px solid var(--border);
+      }
+
+      .topbar-inner {
+        max-width: 960px;
+        margin: 0 auto;
+        padding: 0.85rem 1.25rem;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 1rem;
+        flex-wrap: wrap;
+      }
+
+      .logo {
+        font-weight: 800;
+        font-size: 0.95rem;
+        letter-spacing: -0.02em;
+        color: var(--text);
+        text-decoration: none;
+      }
+
+      .logo span {
+        color: var(--muted);
+        font-weight: 600;
+      }
+
+      .wrap {
+        max-width: 960px;
+        margin: 0 auto;
+        padding: 2rem 1.25rem 3rem;
+      }
+
+      header h1 {
+        margin: 0 0 0.65rem;
+        font-size: clamp(1.55rem, 4.5vw, 2.1rem);
+        font-weight: 800;
+        letter-spacing: -0.03em;
+        line-height: 1.15;
+      }
+
+      header p {
+        margin: 0 0 2rem;
+        color: var(--muted);
+        max-width: 36rem;
+        font-size: 1.02rem;
+      }
+
+      .grid {
+        display: grid;
+        gap: 1.25rem;
+        grid-template-columns: 1fr;
+      }
+
+      @media (min-width: 640px) {
+        .grid {
+          grid-template-columns: 1fr 1fr;
+        }
+      }
+
+      @media (min-width: 960px) {
+        .grid {
+          grid-template-columns: repeat(3, 1fr);
+        }
+      }
+
+      .country-card {
+        display: flex;
+        flex-direction: column;
+        background: var(--card);
+        border-radius: var(--radius);
+        border: 1px solid var(--border);
+        box-shadow: var(--shadow);
+        overflow: hidden;
+        text-decoration: none;
+        color: inherit;
+        transition: transform 0.18s ease, box-shadow 0.2s ease;
+      }
+
+      .country-card:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 22px 56px rgba(26, 23, 20, 0.12);
+      }
+
+      .country-card:focus-visible {
+        outline: 3px solid var(--es-gold);
+        outline-offset: 2px;
+      }
+
+      .country-card .stripe {
+        height: 5px;
+      }
+
+      .country-card.it .stripe {
+        background: linear-gradient(90deg, var(--it-green) 0 33%, #f5f0e8 33% 66%, var(--it-red) 66% 100%);
+      }
+
+      .country-card.es .stripe {
+        background: linear-gradient(90deg, var(--es-red) 0 50%, var(--es-gold) 50% 100%);
+      }
+
+      .country-card.ua .stripe {
+        background: linear-gradient(90deg, rgba(91, 143, 199, 0.55) 0 45%, rgba(232, 197, 71, 0.75) 45% 100%);
+      }
+
+      .country-card.ua h2 {
+        color: var(--ua-blue);
+      }
+
+      .country-card.ua .cta {
+        color: #3d6d9e;
+      }
+
+      .country-card .body {
+        padding: 1.35rem 1.4rem 1.5rem;
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+      }
+
+      .country-card h2 {
+        margin: 0 0 0.35rem;
+        font-size: 1.35rem;
+        font-weight: 800;
+        letter-spacing: -0.02em;
+      }
+
+      .country-card.it h2 {
+        color: var(--it-green);
+      }
+
+      .country-card.es h2 {
+        color: var(--es-red);
+      }
+
+      .tag {
+        font-size: 0.72rem;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.08em;
+        color: var(--muted);
+        margin-bottom: 0.75rem;
+      }
+
+      .country-card p {
+        margin: 0 0 1rem;
+        color: var(--muted);
+        font-size: 0.95rem;
+        flex: 1;
+      }
+
+      .cta {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.35rem;
+        font-weight: 700;
+        font-size: 0.92rem;
+      }
+
+      .country-card.it .cta {
+        color: var(--it-red);
+      }
+
+      .country-card.es .cta {
+        color: var(--es-red);
+      }
+
+      .cta::after {
+        content: "→";
+        transition: transform 0.15s ease;
+      }
+
+      .country-card:hover .cta::after {
+        transform: translateX(4px);
+      }
+
+      footer {
+        margin-top: 2.5rem;
+        padding-top: 1.5rem;
+        border-top: 1px solid var(--border);
+        font-size: 0.82rem;
+        color: var(--muted);
+      }
+
+      code {
+        font-size: 0.88em;
+        background: rgba(26, 23, 20, 0.06);
+        padding: 0.12rem 0.35rem;
+        border-radius: 4px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="topbar">
+      <div class="topbar-inner">
+        <a class="logo" href="index.html">Гиды <span>· EU · UA</span></a>
+      </div>
+    </div>
+
+    <div class="wrap">
+      <header>
+        <h1>Бюджетное жильё — гиды</h1>
+        <p>
+          Статические страницы: Европа (€40k) и Западная Украина ($40k) — рейтинги, пригороды, риски и площадки поиска.
+          Выберите направление:
+        </p>
+      </header>
+
+      <div class="grid">
+        <a class="country-card it" href="../italy/index.html">
+          <div class="stripe" aria-hidden="true"></div>
+          <div class="body">
+            <span class="tag">Италия</span>
+            <h2>Квартиры до €40&nbsp;000</h2>
+            <p>
+              Abruzzo, Molise, юг и центр: shortlist городов, прямые ссылки на Idealista и Immobiliare.it, налоги и
+              чеклист для семьи.
+            </p>
+            <span class="cta">Открыть гид по Италии</span>
+          </div>
+        </a>
+
+        <a class="country-card es" href="../spain/index.html">
+          <div class="stripe" aria-hidden="true"></div>
+          <div class="body">
+            <span class="tag">Испания</span>
+            <h2>Квартиры до €40&nbsp;000</h2>
+            <p>
+              Linares, Extremadura, Castilla-La Mancha: рейтинг городов, Idealista и Fotocasa, красные флаги в
+              объявлениях и due diligence.
+            </p>
+            <span class="cta">Открыть гид по Испании</span>
+          </div>
+        </a>
+
+        <a class="country-card ua" href="../ukraine/index.html">
+          <div class="stripe" aria-hidden="true"></div>
+          <div class="body">
+            <span class="tag">Западная Украина</span>
+            <h2>До $40&nbsp;000</h2>
+            <p>
+              Города, пригороды и сёла: Франковск, Тернополь, Луцк, платформы LUN и DOM.RIA, чеклист и что не покупать.
+            </p>
+            <span class="cta">Открыть гид по Украине</span>
+          </div>
+        </a>
+      </div>
+
+      <footer>
+        <p>
+          Файлы лежат в папках <code>italy/</code>, <code>spain/</code>, <code>ukraine/</code> и <code>guides/</code> в
+          корне репозитория. Для
+          просмотра откройте этот файл в браузере или поднимите любой статический сервер с корня проекта.
+        </p>
+      </footer>
+    </div>
+  </body>
+</html>

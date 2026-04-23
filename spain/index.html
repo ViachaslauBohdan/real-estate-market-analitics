@@ -1,0 +1,1251 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Рейтинг дешёвых городов Испании для покупки квартиры до €40k: Linares, Almadén, Extremadura и другие — с фильтрами для семьи и ссылками на площадки."
+    />
+    <title>Где купить дешёвую квартиру в Испании до €40k</title>
+    <style>
+      :root {
+        --bg-sand: #f5efe4;
+        --bg-ivory: #faf6ee;
+        --red: #aa151b;
+        --red-dark: #7d0f14;
+        --gold: #f1bf00;
+        --gold-soft: #fff3c4;
+        --text: #1f1a17;
+        --text-muted: #6b5e55;
+        --card: #fff8e7;
+        --border: rgba(170, 21, 27, 0.18);
+        --shadow: 0 12px 40px rgba(31, 26, 23, 0.08);
+        --shadow-gold: 0 8px 28px rgba(241, 191, 0, 0.35);
+        --radius: 16px;
+        --radius-sm: 10px;
+        --nav-h: 56px;
+      }
+
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        margin: 0;
+        font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+        font-size: 1rem;
+        line-height: 1.55;
+        color: var(--text);
+        background: var(--bg-sand);
+        background-image: radial-gradient(ellipse 120% 80% at 50% -20%, rgba(241, 191, 0, 0.12), transparent 50%);
+      }
+
+      a {
+        color: var(--red);
+      }
+
+      a:focus-visible {
+        outline: 2px solid var(--gold);
+        outline-offset: 2px;
+      }
+
+      .flag-line {
+        height: 4px;
+        background: linear-gradient(90deg, var(--red) 0%, var(--red) 25%, var(--gold) 25%, var(--gold) 50%, var(--red) 50%, var(--red) 75%, var(--gold) 75%, var(--gold) 100%);
+        opacity: 0.92;
+      }
+
+      .nav-wrap {
+        position: sticky;
+        top: 0;
+        z-index: 100;
+        background: rgba(250, 246, 238, 0.92);
+        backdrop-filter: blur(10px);
+        border-bottom: 1px solid var(--border);
+        box-shadow: 0 1px 0 rgba(255, 255, 255, 0.6) inset;
+      }
+
+      nav.top {
+        max-width: 1120px;
+        margin: 0 auto;
+        padding: 0 1rem;
+        min-height: var(--nav-h);
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 0.75rem;
+        flex-wrap: wrap;
+      }
+
+      nav.top .brand {
+        font-weight: 700;
+        font-size: 0.9rem;
+        letter-spacing: 0.02em;
+        color: var(--red);
+        text-decoration: none;
+      }
+
+      nav.top ul {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.35rem 1rem;
+        align-items: center;
+      }
+
+      nav.top a:not(.brand) {
+        font-size: 0.82rem;
+        font-weight: 600;
+        color: var(--text-muted);
+        text-decoration: none;
+      }
+
+      nav.top a:not(.brand):hover {
+        color: var(--red);
+      }
+
+      .container {
+        max-width: 1120px;
+        margin: 0 auto;
+        padding: 0 1rem 3.5rem;
+      }
+
+      .hero {
+        padding: 2rem 0 2.5rem;
+      }
+
+      @media (min-width: 640px) {
+        .hero {
+          padding: 2.75rem 0 3rem;
+        }
+      }
+
+      .hero-kicker {
+        display: inline-block;
+        font-size: 0.75rem;
+        font-weight: 700;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+        color: var(--text-muted);
+        margin-bottom: 0.65rem;
+      }
+
+      .hero h1 {
+        margin: 0 0 0.85rem;
+        font-size: clamp(1.65rem, 5vw, 2.35rem);
+        font-weight: 800;
+        line-height: 1.12;
+        color: var(--red);
+        letter-spacing: -0.02em;
+      }
+
+      .hero .subtitle {
+        margin: 0 0 1.75rem;
+        font-size: clamp(1rem, 2.5vw, 1.15rem);
+        color: var(--text-muted);
+        max-width: 38rem;
+      }
+
+      .cta-row {
+        display: flex;
+        flex-direction: column;
+        gap: 0.65rem;
+      }
+
+      @media (min-width: 520px) {
+        .cta-row {
+          flex-direction: row;
+          flex-wrap: wrap;
+        }
+      }
+
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        padding: 0.7rem 1.2rem;
+        border-radius: 999px;
+        font-weight: 700;
+        font-size: 0.9rem;
+        text-decoration: none;
+        border: none;
+        cursor: pointer;
+        transition: transform 0.15s ease, box-shadow 0.2s ease, background 0.2s ease;
+      }
+
+      .btn-primary {
+        background: var(--red);
+        color: #fff;
+        box-shadow: var(--shadow-gold);
+      }
+
+      .btn-primary:hover {
+        background: var(--red-dark);
+        transform: translateY(-1px);
+      }
+
+      .btn-secondary {
+        background: var(--card);
+        color: var(--text);
+        border: 1px solid var(--border);
+        box-shadow: var(--shadow);
+      }
+
+      .btn-secondary:hover {
+        border-color: rgba(241, 191, 0, 0.65);
+      }
+
+      .btn-ghost {
+        background: transparent;
+        color: var(--red);
+        border: 2px solid var(--red);
+      }
+
+      .btn-ghost:hover {
+        background: rgba(170, 21, 27, 0.06);
+      }
+
+      section {
+        margin-top: 2.75rem;
+      }
+
+      h2 {
+        margin: 0 0 1rem;
+        font-size: clamp(1.25rem, 3vw, 1.5rem);
+        font-weight: 800;
+        color: var(--red);
+        letter-spacing: -0.015em;
+      }
+
+      h3 {
+        margin: 0 0 0.5rem;
+        font-size: 1.05rem;
+        font-weight: 700;
+        color: var(--text);
+      }
+
+      p {
+        margin: 0 0 0.85rem;
+        color: var(--text-muted);
+      }
+
+      .grid-3 {
+        display: grid;
+        gap: 1rem;
+        grid-template-columns: 1fr;
+      }
+
+      @media (min-width: 720px) {
+        .grid-3 {
+          grid-template-columns: repeat(3, 1fr);
+        }
+      }
+
+      .card {
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: var(--radius);
+        padding: 1.25rem 1.35rem;
+        box-shadow: var(--shadow);
+      }
+
+      .card-top {
+        display: flex;
+        align-items: flex-start;
+        justify-content: space-between;
+        gap: 0.5rem;
+        margin-bottom: 0.75rem;
+      }
+
+      .badge {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-width: 2rem;
+        height: 2rem;
+        padding: 0 0.45rem;
+        border-radius: 10px;
+        background: linear-gradient(145deg, var(--gold) 0%, #ffd54a 100%);
+        color: var(--text);
+        font-weight: 800;
+        font-size: 0.8rem;
+        box-shadow: 0 2px 8px rgba(241, 191, 0, 0.45);
+      }
+
+      .badge-label {
+        font-size: 0.7rem;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.06em;
+        color: var(--red);
+      }
+
+      .card h3 {
+        color: var(--red);
+        font-size: 1.1rem;
+      }
+
+      .card .region {
+        font-size: 0.85rem;
+        color: var(--text-muted);
+        margin-bottom: 0.5rem;
+      }
+
+      .verdict {
+        font-size: 0.92rem;
+        font-weight: 600;
+        color: var(--text);
+        margin-bottom: 0.65rem;
+      }
+
+      .meta-row {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.5rem 1rem;
+        font-size: 0.85rem;
+        margin-bottom: 0.75rem;
+      }
+
+      .meta-row span strong {
+        color: var(--text);
+      }
+
+      ul.clean {
+        margin: 0;
+        padding-left: 1.15rem;
+        color: var(--text-muted);
+        font-size: 0.9rem;
+      }
+
+      ul.clean li {
+        margin-bottom: 0.35rem;
+      }
+
+      .table-scroll {
+        overflow-x: auto;
+        border-radius: var(--radius);
+        border: 1px solid var(--border);
+        background: var(--card);
+        box-shadow: var(--shadow);
+      }
+
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        font-size: 0.85rem;
+        min-width: 560px;
+      }
+
+      th,
+      td {
+        padding: 0.75rem 0.9rem;
+        text-align: left;
+        border-bottom: 1px solid var(--border);
+      }
+
+      th {
+        background: linear-gradient(180deg, rgba(241, 191, 0, 0.35), rgba(255, 248, 231, 0.95));
+        font-weight: 800;
+        color: var(--red);
+        white-space: nowrap;
+      }
+
+      tr:last-child td {
+        border-bottom: none;
+      }
+
+      .rank-cell {
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+      }
+
+      .rank-num {
+        flex-shrink: 0;
+        width: 1.75rem;
+        height: 1.75rem;
+        border-radius: 8px;
+        background: var(--gold);
+        color: var(--text);
+        font-weight: 800;
+        font-size: 0.8rem;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+      .score {
+        font-variant-numeric: tabular-nums;
+        font-weight: 800;
+        color: var(--red);
+      }
+
+      .city-grid {
+        display: grid;
+        gap: 1.25rem;
+        grid-template-columns: 1fr;
+      }
+
+      @media (min-width: 720px) {
+        .city-grid {
+          grid-template-columns: repeat(2, 1fr);
+        }
+      }
+
+      .city-card h3 {
+        color: var(--red);
+        font-size: 1.15rem;
+      }
+
+      .city-card .region-line {
+        font-size: 0.88rem;
+        color: var(--text-muted);
+        margin-bottom: 0.65rem;
+      }
+
+      .tag {
+        display: inline-block;
+        font-size: 0.72rem;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.05em;
+        padding: 0.2rem 0.5rem;
+        border-radius: 6px;
+        background: rgba(241, 191, 0, 0.35);
+        color: var(--text);
+        margin-bottom: 0.5rem;
+      }
+
+      .pros-cons {
+        display: grid;
+        gap: 0.75rem;
+        grid-template-columns: 1fr;
+        margin: 0.85rem 0 1rem;
+      }
+
+      @media (min-width: 480px) {
+        .pros-cons {
+          grid-template-columns: 1fr 1fr;
+        }
+      }
+
+      .pros-cons div {
+        font-size: 0.88rem;
+        padding: 0.65rem 0.75rem;
+        border-radius: var(--radius-sm);
+        background: var(--bg-ivory);
+        border: 1px solid var(--border);
+      }
+
+      .pros-cons strong {
+        display: block;
+        font-size: 0.72rem;
+        text-transform: uppercase;
+        letter-spacing: 0.05em;
+        color: var(--red);
+        margin-bottom: 0.35rem;
+      }
+
+      .btn-row {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.5rem;
+      }
+
+      .btn-small {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        padding: 0.5rem 0.85rem;
+        border-radius: 999px;
+        font-size: 0.78rem;
+        font-weight: 700;
+        text-decoration: none;
+        border: 1px solid var(--border);
+        background: #fff;
+        color: var(--text);
+        transition: border-color 0.15s ease, box-shadow 0.15s ease;
+      }
+
+      .btn-small:hover {
+        border-color: var(--gold);
+        box-shadow: 0 2px 10px rgba(241, 191, 0, 0.25);
+      }
+
+      .btn-small.maps {
+        border-color: rgba(31, 26, 23, 0.15);
+      }
+
+      .btn-small.idealista {
+        color: var(--red);
+        border-color: rgba(170, 21, 27, 0.35);
+      }
+
+      .btn-small.fotocasa {
+        color: #0d5c3d;
+        border-color: rgba(13, 92, 61, 0.25);
+      }
+
+      .platforms {
+        display: grid;
+        gap: 1rem;
+        grid-template-columns: 1fr;
+      }
+
+      @media (min-width: 560px) {
+        .platforms {
+          grid-template-columns: repeat(2, 1fr);
+        }
+      }
+
+      @media (min-width: 900px) {
+        .platforms {
+          grid-template-columns: repeat(4, 1fr);
+        }
+      }
+
+      .platform-card {
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: var(--radius);
+        padding: 1.1rem 1.2rem;
+        box-shadow: var(--shadow);
+        display: flex;
+        flex-direction: column;
+        gap: 0.4rem;
+        min-height: 100%;
+      }
+
+      .platform-card strong {
+        font-size: 1rem;
+        color: var(--red);
+      }
+
+      .platform-card span {
+        font-size: 0.85rem;
+        color: var(--text-muted);
+        flex: 1;
+      }
+
+      .platform-card a {
+        font-weight: 700;
+        font-size: 0.88rem;
+        text-decoration: none;
+      }
+
+      .platform-card a:hover {
+        text-decoration: underline;
+      }
+
+      .warning-block {
+        background: linear-gradient(160deg, var(--red-dark) 0%, var(--red) 55%, #8c1218 100%);
+        color: #fff8e7;
+        border: 2px solid var(--gold);
+        border-radius: var(--radius);
+        padding: 1.35rem 1.4rem;
+        box-shadow: var(--shadow);
+      }
+
+      .warning-block h2 {
+        color: #fff;
+        margin-bottom: 0.75rem;
+      }
+
+      .warning-block p,
+      .warning-block li {
+        color: rgba(255, 248, 231, 0.92);
+      }
+
+      .warning-block ul {
+        margin: 0.5rem 0 0;
+        padding-left: 1.2rem;
+      }
+
+      .warning-block code,
+      .warning-block .term {
+        background: rgba(0, 0, 0, 0.2);
+        padding: 0.1rem 0.35rem;
+        border-radius: 4px;
+        font-size: 0.82em;
+        font-family: ui-monospace, monospace;
+      }
+
+      .checklist {
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: var(--radius);
+        padding: 1.25rem 1.35rem;
+        box-shadow: var(--shadow);
+      }
+
+      .checklist ul {
+        margin: 0;
+        padding: 0;
+        list-style: none;
+      }
+
+      .checklist li {
+        position: relative;
+        padding-left: 1.5rem;
+        margin-bottom: 0.55rem;
+        color: var(--text-muted);
+        font-size: 0.92rem;
+      }
+
+      .checklist li::before {
+        content: "";
+        position: absolute;
+        left: 0;
+        top: 0.45rem;
+        width: 0.55rem;
+        height: 0.55rem;
+        border-radius: 2px;
+        background: var(--gold);
+        box-shadow: 0 0 0 2px rgba(170, 21, 27, 0.2);
+      }
+
+      .final-block {
+        background: linear-gradient(135deg, var(--gold-soft) 0%, #ffe08a 40%, var(--gold) 120%);
+        border: 1px solid rgba(170, 21, 27, 0.22);
+        border-radius: var(--radius);
+        padding: 1.5rem 1.4rem;
+        box-shadow: var(--shadow);
+      }
+
+      .final-block h2 {
+        margin-bottom: 0.75rem;
+      }
+
+      .final-block p {
+        color: var(--text);
+        font-weight: 500;
+      }
+
+      footer {
+        margin-top: 2.75rem;
+        padding-top: 1.5rem;
+        border-top: 1px solid var(--border);
+        font-size: 0.82rem;
+        color: var(--text-muted);
+      }
+    </style>
+  </head>
+  <body>
+    <div class="flag-line" aria-hidden="true"></div>
+    <div class="nav-wrap">
+      <nav class="top" aria-label="Основная навигация">
+        <a class="brand" href="#">Испания · до €40k</a>
+        <ul>
+          <li><a href="../guides/index.html">Страны</a></li>
+          <li><a href="#rating">Рейтинг</a></li>
+          <li><a href="#cities">Города</a></li>
+          <li><a href="#platforms">Площадки</a></li>
+          <li><a href="#warnings">Риски</a></li>
+          <li><a href="#checklist">Проверки</a></li>
+          <li><a href="#final">Итог</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="container">
+      <header class="hero" id="top">
+        <span class="hero-kicker">Исследовательский short-list</span>
+        <h1>Где купить дешёвую квартиру в Испании до €40k</h1>
+        <p class="subtitle">
+          Рейтинг дешёвых городов и регионов Испании: от самых дешёвых квартир до мест, где реально можно жить с семьёй.
+          Учтены не только цены, но и инфраструктура, транспорт, состояние жилья, ликвидность и юридические риски —
+          без иллюзий про «совсем пустые» pueblo и проблемные объявления.
+        </p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#rating" target="_self">Смотреть рейтинг</a>
+          <a class="btn btn-secondary" href="#platforms" target="_self">Открыть площадки поиска</a>
+          <a class="btn btn-ghost" href="#warnings" target="_self">Что не покупать вслепую</a>
+        </div>
+      </header>
+
+      <section id="top-cards" aria-labelledby="top-cards-title">
+        <h2 id="top-cards-title">Три опорных направления</h2>
+        <div class="grid-3">
+          <article class="card">
+            <div class="card-top">
+              <span class="badge-label">Лучший баланс</span>
+              <span class="badge" aria-hidden="true">1</span>
+            </div>
+            <h3>Linares</h3>
+            <p class="region">Jaén, Andalucía</p>
+            <p class="verdict">Лучший баланс цены, инфраструктуры и живого города до €40k</p>
+            <div class="meta-row">
+              <span><strong>Бюджет:</strong> €30k–40k</span>
+              <span><strong>Риск:</strong> средний</span>
+            </div>
+            <ul class="clean">
+              <li>Есть реальные квартиры около €30k–40k</li>
+              <li>Это не совсем пустой pueblo</li>
+              <li>Andalucía, юг Испании</li>
+              <li>Лучше баланс, чем экстремально дешёвые деревни</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <div class="card-top">
+              <span class="badge-label">Самый дешёвый вход</span>
+              <span class="badge" aria-hidden="true">€</span>
+            </div>
+            <h3>Almadén</h3>
+            <p class="region">Ciudad Real, Castilla-La Mancha</p>
+            <p class="verdict">Самый дешёвый вход: около €335/м²</p>
+            <div class="meta-row">
+              <span><strong>Бюджет:</strong> €20k–40k</span>
+              <span><strong>Риск:</strong> средний–высокий</span>
+            </div>
+            <ul class="clean">
+              <li>Самый дешёвый рынок по данным Idealista</li>
+              <li>Можно найти дешёвые дома и квартиры</li>
+              <li>Риск слабой демографии и ликвидности</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <div class="card-top">
+              <span class="badge-label">Семья и тишина</span>
+              <span class="badge" aria-hidden="true">★</span>
+            </div>
+            <h3>Miajadas / Cáceres</h3>
+            <p class="region">Extremadura</p>
+            <p class="verdict">Спокойный вариант для семьи, дешевле крупных городов</p>
+            <div class="meta-row">
+              <span><strong>Бюджет:</strong> €30k–50k</span>
+              <span><strong>Риск:</strong> низкий–средний</span>
+            </div>
+            <ul class="clean">
+              <li>Extremadura в среднем спокойнее по ощущению ритма</li>
+              <li>Дешёвый регион относительно центра и побережья</li>
+              <li>Подходит, если важнее безопасность и тишина, чем «шум большого города»</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section id="rating" aria-labelledby="rating-title">
+        <h2 id="rating-title">Рейтинг городов и направлений</h2>
+        <p>
+          Оценка условная (шкала до 10): сочетание реалистичности покупки до €40k, инфраструктуры, транспорта,
+          пригодности для семьи и осторожности к юридическим «красным флагам» в объявлениях.
+        </p>
+        <div class="table-scroll">
+          <table>
+            <thead>
+              <tr>
+                <th>#</th>
+                <th>Город / зона</th>
+                <th>Регион</th>
+                <th>Оценка</th>
+                <th>Бюджет</th>
+                <th>Комментарий</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>
+                  <div class="rank-cell"><span class="rank-num">1</span></div>
+                </td>
+                <td><strong>Linares</strong></td>
+                <td>Jaén, Andalucía</td>
+                <td><span class="score">8.4</span> / 10</td>
+                <td>€30k–55k</td>
+                <td>Лучший баланс до €40k</td>
+              </tr>
+              <tr>
+                <td>
+                  <div class="rank-cell"><span class="rank-num">2</span></div>
+                </td>
+                <td><strong>Villanueva del Arzobispo</strong></td>
+                <td>Jaén, Andalucía</td>
+                <td><span class="score">7.9</span> / 10</td>
+                <td>~€490/м²</td>
+                <td>Очень дешево, но меньше город</td>
+              </tr>
+              <tr>
+                <td>
+                  <div class="rank-cell"><span class="rank-num">3</span></div>
+                </td>
+                <td><strong>Almadén</strong></td>
+                <td>Ciudad Real, Castilla-La Mancha</td>
+                <td><span class="score">7.7</span> / 10</td>
+                <td>~€335/м²</td>
+                <td>Самый дешёвый вход, но риск пустоты</td>
+              </tr>
+              <tr>
+                <td>
+                  <div class="rank-cell"><span class="rank-num">4</span></div>
+                </td>
+                <td><strong>Miajadas</strong></td>
+                <td>Cáceres, Extremadura</td>
+                <td><span class="score">7.6</span> / 10</td>
+                <td>~€487/м²</td>
+                <td>Дешево и спокойнее</td>
+              </tr>
+              <tr>
+                <td>
+                  <div class="rank-cell"><span class="rank-num">5</span></div>
+                </td>
+                <td><strong>Badajoz</strong></td>
+                <td>Extremadura</td>
+                <td><span class="score">7.2</span> / 10</td>
+                <td>€40k–80k</td>
+                <td>Город нормальный, но много ocupada / sin posesión</td>
+              </tr>
+              <tr>
+                <td>
+                  <div class="rank-cell"><span class="rank-num">6</span></div>
+                </td>
+                <td><strong>Ciudad Real</strong></td>
+                <td>Castilla-La Mancha</td>
+                <td><span class="score">7.0</span> / 10</td>
+                <td>в городе €60k+, дешевле по провинции</td>
+                <td>Город лучше, но до €40k выбор слабый</td>
+              </tr>
+              <tr>
+                <td>
+                  <div class="rank-cell"><span class="rank-num">7</span></div>
+                </td>
+                <td><strong>Zamora</strong></td>
+                <td>Castilla y León</td>
+                <td><span class="score">6.8</span> / 10</td>
+                <td>low-cost city</td>
+                <td>Спокойно, но стареющий регион</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section id="cities" aria-labelledby="cities-title">
+        <h2 id="cities-title">Карточки городов</h2>
+        <p>Для каждого направления — краткий профиль, плюсы/минусы и кнопки на карты и поиск на Idealista и Fotocasa (фильтр до €40k где задано в ссылке).</p>
+
+        <div class="city-grid">
+          <article class="card city-card">
+            <span class="tag">Лучший баланс</span>
+            <h3>Linares</h3>
+            <p class="region-line"><strong>Регион:</strong> Jaén, Andalucía</p>
+            <p><strong>Лучше всего для:</strong> семьи, которая хочет юг Испании и живой город без цен побережья.</p>
+            <p><strong>Бюджет:</strong> €30k–55k; в фокусе до €40k реально смотреть квартиры и небольшие форматы.</p>
+            <div class="pros-cons">
+              <div>
+                <strong>Плюсы</strong>
+                Сервисы провинциального центра, связность с Jaén и автомагистралями, ощутимый объём предложения.
+              </div>
+              <div>
+                <strong>Минусы</strong>
+                Не курорт: климат континентальный-южный; ликвидность слабее, чем у крупных агломераций.
+              </div>
+            </div>
+            <div class="btn-row">
+              <a
+                class="btn-small maps"
+                href="https://www.google.com/maps/search/?api=1&query=Linares%2C%20Ja%C3%A9n%2C%20Spain"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Google Maps</a
+              >
+              <a
+                class="btn-small idealista"
+                href="https://www.idealista.com/venta-viviendas/linares-jaen/con-pisos,precio-hasta_40000/"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Idealista</a
+              >
+              <a
+                class="btn-small fotocasa"
+                href="https://www.fotocasa.es/es/comprar/viviendas/linares/todas-las-zonas/l"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Fotocasa</a
+              >
+            </div>
+          </article>
+
+          <article class="card city-card">
+            <span class="tag">Очень дёшево</span>
+            <h3>Villanueva del Arzobispo</h3>
+            <p class="region-line"><strong>Регион:</strong> Jaén, Andalucía</p>
+            <p><strong>Лучше всего для:</strong> максимальной экономии на м² при готовности к меньшему городу.</p>
+            <p><strong>Бюджет:</strong> ориентир ~€490/м²; до €40k — широкий выбор форматов относительно крупных центров.</p>
+            <div class="pros-cons">
+              <div>
+                <strong>Плюсы</strong>
+                Низкая цена за метр, близость к инфраструктуре провинции Jaén по логистике автомобиля.
+              </div>
+              <div>
+                <strong>Минусы</strong>
+                Меньше «плотности» сервисов и вакансий, чем в Linares; важнее проверять состояние домов 1970–1990-х.
+              </div>
+            </div>
+            <div class="btn-row">
+              <a
+                class="btn-small maps"
+                href="https://www.google.com/maps/search/?api=1&query=Villanueva%20del%20Arzobispo%2C%20Ja%C3%A9n%2C%20Spain"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Google Maps</a
+              >
+              <a
+                class="btn-small idealista"
+                href="https://www.idealista.com/venta-viviendas/villanueva-del-arzobispo-jaen/con-precio-hasta_40000/"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Idealista</a
+              >
+              <a
+                class="btn-small fotocasa"
+                href="https://www.fotocasa.es/es/comprar/viviendas/villanueva-del-arzobispo/todas-las-zonas/l"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Fotocasa</a
+              >
+            </div>
+          </article>
+
+          <article class="card city-card">
+            <span class="tag">Минимальная цена</span>
+            <h3>Almadén</h3>
+            <p class="region-line"><strong>Регион:</strong> Ciudad Real, Castilla-La Mancha</p>
+            <p><strong>Лучше всего для:</strong> агрессивного входа по цене и сценария «мало платим за метры».</p>
+            <p><strong>Бюджет:</strong> €20k–40k; рыночные ориентиры — очень низкий €/м², но с оговорками по ликвидности.</p>
+            <div class="pros-cons">
+              <div>
+                <strong>Плюсы</strong>
+                Один из самых доступных рынков по данным площадок; можно найти дом/квартиру с малым чеком.
+              </div>
+              <div>
+                <strong>Минусы</strong>
+                Демография и спрос слабее; перепродать сложнее; нужна тщательная проверка состояния и документов.
+              </div>
+            </div>
+            <div class="btn-row">
+              <a
+                class="btn-small maps"
+                href="https://www.google.com/maps/search/?api=1&query=Almad%C3%A9n%2C%20Ciudad%20Real%2C%20Spain"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Google Maps</a
+              >
+              <a
+                class="btn-small idealista"
+                href="https://www.idealista.com/venta-viviendas/almaden-ciudad-real/con-precio-hasta_40000/"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Idealista</a
+              >
+              <a
+                class="btn-small fotocasa"
+                href="https://www.fotocasa.es/es/comprar/viviendas/almaden/todas-las-zonas/l"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Fotocasa</a
+              >
+            </div>
+          </article>
+
+          <article class="card city-card">
+            <span class="tag">Спокойствие</span>
+            <h3>Miajadas</h3>
+            <p class="region-line"><strong>Регион:</strong> Cáceres, Extremadura</p>
+            <p><strong>Лучше всего для:</strong> семьи, которой важнее тишина, предсказуемость среды и умеренная цена.</p>
+            <p><strong>Бюджет:</strong> ориентир ~€487/м²; вилка €30k–50k в зависимости от типа жилья и ремонта.</p>
+            <div class="pros-cons">
+              <div>
+                <strong>Плюсы</strong>
+                Спокойный профиль региона, ниже премиум к побережью; для постоянной жизни — меньше «туристического шума».
+              </div>
+              <div>
+                <strong>Минусы</strong>
+                Ограниченная связность с мегаполисами; часть лотов потребует обновления; проверять инфраструктуру школ.
+              </div>
+            </div>
+            <div class="btn-row">
+              <a
+                class="btn-small maps"
+                href="https://www.google.com/maps/search/?api=1&query=Miajadas%2C%20C%C3%A1ceres%2C%20Spain"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Google Maps</a
+              >
+              <a
+                class="btn-small idealista"
+                href="https://www.idealista.com/venta-viviendas/miajadas-caceres/con-precio-hasta_40000/"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Idealista</a
+              >
+              <a
+                class="btn-small fotocasa"
+                href="https://www.fotocasa.es/es/comprar/viviendas/miajadas/todas-las-zonas/l"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Fotocasa</a
+              >
+            </div>
+          </article>
+
+          <article class="card city-card">
+            <span class="tag">Крупный город</span>
+            <h3>Badajoz</h3>
+            <p class="region-line"><strong>Регион:</strong> Extremadura</p>
+            <p><strong>Лучше всего для:</strong> тех, кому нужен настоящий городской масштаб и сервисы.</p>
+            <p><strong>Бюджет:</strong> €40k–80k по рынку; до €40k — узкая выборка, выше доля юридически «шумных» объявлений.</p>
+            <div class="pros-cons">
+              <div>
+                <strong>Плюсы</strong>
+                Госпитали, университетская среда, транспорт, больше арендного спроса относительно маленьких городов.
+              </div>
+              <div>
+                <strong>Минусы</strong>
+                В выдаче до низкого чека чаще встречаются <span class="term">ocupada</span>, <span class="term">sin posesión</span> и подобные формулировки — строгий отбор.
+              </div>
+            </div>
+            <div class="btn-row">
+              <a
+                class="btn-small maps"
+                href="https://www.google.com/maps/search/?api=1&query=Badajoz%2C%20Extremadura%2C%20Spain"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Google Maps</a
+              >
+              <a
+                class="btn-small idealista"
+                href="https://www.idealista.com/venta-viviendas/badajoz-badajoz/con-pisos,precio-hasta_40000/"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Idealista</a
+              >
+              <a
+                class="btn-small fotocasa"
+                href="https://www.fotocasa.es/es/comprar/viviendas/badajoz-capital/todas-las-zonas/l"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Fotocasa</a
+              >
+            </div>
+          </article>
+
+          <article class="card city-card">
+            <span class="tag">Провинциальная столица</span>
+            <h3>Ciudad Real</h3>
+            <p class="region-line"><strong>Регион:</strong> Castilla-La Mancha</p>
+            <p><strong>Лучше всего для:</strong> баланса «столица провинции» и логистики по центру полуострова.</p>
+            <p><strong>Бюджет:</strong> в самом городе часто €60k+ за приличный пiso; до €40k — смотреть окраины и коммуны провинции.</p>
+            <div class="pros-cons">
+              <div>
+                <strong>Плюсы</strong>
+                Железнодорожная связность (AVE), административные и медицинские функции, более зрелый рынок услуг.
+              </div>
+              <div>
+                <strong>Минусы</strong>
+                До €40k в черте города выбор ограничен; выше риск устаревших домов и спорных статусов — только с юридической проверкой.
+              </div>
+            </div>
+            <div class="btn-row">
+              <a
+                class="btn-small maps"
+                href="https://www.google.com/maps/search/?api=1&query=Ciudad%20Real%2C%20Spain"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Google Maps</a
+              >
+              <a
+                class="btn-small idealista"
+                href="https://www.idealista.com/venta-viviendas/ciudad-real-ciudad-real/con-pisos,precio-hasta_40000/"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Idealista</a
+              >
+              <a
+                class="btn-small fotocasa"
+                href="https://www.fotocasa.es/es/comprar/viviendas/ciudad-real-capital/todas-las-zonas/l"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Fotocasa</a
+              >
+            </div>
+          </article>
+
+          <article class="card city-card">
+            <span class="tag">Северный low-cost</span>
+            <h3>Zamora</h3>
+            <p class="region-line"><strong>Регион:</strong> Castilla y León</p>
+            <p><strong>Лучше всего для:</strong> спокойного климата и невысоких цен в кастильском формате города.</p>
+            <p><strong>Бюджет:</strong> low-cost сегмент; до €40k возможен, но нужно отделять центр от проблемных зданий.</p>
+            <div class="pros-cons">
+              <div>
+                <strong>Плюсы</strong>
+                Компактный исторический центр, умеренная стоимость жизни относительно северо-востока Испании.
+              </div>
+              <div>
+                <strong>Минусы</strong>
+                Регион стареет, молодёжь уезжает; ликвидность ниже; зимы прохладнее, чем на юге.
+              </div>
+            </div>
+            <div class="btn-row">
+              <a
+                class="btn-small maps"
+                href="https://www.google.com/maps/search/?api=1&query=Zamora%2C%20Spain"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Google Maps</a
+              >
+              <a
+                class="btn-small idealista"
+                href="https://www.idealista.com/venta-viviendas/zamora-zamora/con-pisos,precio-hasta_40000/"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Idealista</a
+              >
+              <a
+                class="btn-small fotocasa"
+                href="https://www.fotocasa.es/es/comprar/viviendas/zamora-capital/todas-las-zonas/l"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Fotocasa</a
+              >
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="platforms" aria-labelledby="platforms-title">
+        <h2 id="platforms-title">Главные площадки для поиска жилья в Испании</h2>
+        <div class="platforms">
+          <div class="platform-card">
+            <strong>Idealista</strong>
+            <span>Главная площадка, лучший охват.</span>
+            <a href="https://www.idealista.com/" target="_blank" rel="noopener noreferrer">idealista.com →</a>
+          </div>
+          <div class="platform-card">
+            <strong>Fotocasa</strong>
+            <span>Сильная альтернатива Idealista.</span>
+            <a href="https://www.fotocasa.es/" target="_blank" rel="noopener noreferrer">fotocasa.es →</a>
+          </div>
+          <div class="platform-card">
+            <strong>Habitaclia</strong>
+            <span>Хорошо по Каталонии, Валенсии и регионам.</span>
+            <a href="https://www.habitaclia.com/" target="_blank" rel="noopener noreferrer">habitaclia.com →</a>
+          </div>
+          <div class="platform-card">
+            <strong>Pisos.com</strong>
+            <span>Дополнительные объявления.</span>
+            <a href="https://www.pisos.com/" target="_blank" rel="noopener noreferrer">pisos.com →</a>
+          </div>
+          <div class="platform-card">
+            <strong>Yaencontre</strong>
+            <span>Ещё один испанский маркетплейс.</span>
+            <a href="https://www.yaencontre.com/" target="_blank" rel="noopener noreferrer">yaencontre.com →</a>
+          </div>
+          <div class="platform-card">
+            <strong>Milanuncios</strong>
+            <span>Много частных и дешёвых предложений, но хаотично.</span>
+            <a href="https://www.milanuncios.com/inmobiliaria/" target="_blank" rel="noopener noreferrer">milanuncios.com →</a>
+          </div>
+          <div class="platform-card">
+            <strong>Kyero</strong>
+            <span>Удобно для иностранных покупателей.</span>
+            <a href="https://www.kyero.com/en/spain-property-for-sale-0l55529" target="_blank" rel="noopener noreferrer">kyero.com →</a>
+          </div>
+          <div class="platform-card">
+            <strong>SpainHouses</strong>
+            <span>Международный поиск по Испании.</span>
+            <a href="https://www.spainhouses.net/en/sale-properties-spain.html" target="_blank" rel="noopener noreferrer">spainhouses.net →</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="warnings" aria-labelledby="warnings-title">
+        <div class="warning-block">
+          <h2 id="warnings-title">Что НЕ брать вслепую</h2>
+          <p>Избегайте объявлений и сделок с такими маркерами (в тексте или в переписке):</p>
+          <ul>
+            <li><span class="term">ocupada</span></li>
+            <li><span class="term">ocupada ilegalmente</span></li>
+            <li><span class="term">sin posesión</span></li>
+            <li><span class="term">no se puede visitar</span></li>
+            <li><span class="term">inmueble sin acceso</span></li>
+            <li><span class="term">subasta</span></li>
+            <li><span class="term">proindiviso</span></li>
+            <li><span class="term">solo inversores</span></li>
+            <li><span class="term">venta sin posesión</span></li>
+          </ul>
+          <p style="margin-top: 1rem; margin-bottom: 0">
+            Это может означать занятую недвижимость, отсутствие доступа, невозможность осмотра, аукцион, долю в
+            собственности или объект только для профессиональных инвесторов. Для жизни с семьёй такие объекты лучше
+            отсекать сразу.
+          </p>
+        </div>
+      </section>
+
+      <section id="checklist" aria-labelledby="checklist-title">
+        <h2 id="checklist-title">Чеклист due diligence</h2>
+        <div class="checklist">
+          <ul>
+            <li><strong style="color: var(--text)">Nota Simple</strong> — актуальная выписка из реестра.</li>
+            <li><strong style="color: var(--text)">IBI</strong> — налог на недвижимость, задолженности.</li>
+            <li><strong style="color: var(--text)">Долги comunidad</strong> — задолженности сообщества собственников.</li>
+            <li><strong style="color: var(--text)">Libre de cargas</strong> — обременения и ипотеки.</li>
+            <li><strong style="color: var(--text)">Занятость</strong> — фактически занят / свободен.</li>
+            <li><strong style="color: var(--text)">Legal possession</strong> — право владения и выселение.</li>
+            <li><strong style="color: var(--text)">Состояние здания</strong> — фасад, крыша, лифт, протечки.</li>
+            <li><strong style="color: var(--text)">Район вечером</strong> — шум, освещение, соседство.</li>
+            <li><strong style="color: var(--text)">Школы и клиники</strong> — пешая доступность.</li>
+            <li><strong style="color: var(--text)">Транспорт</strong> — автобусы, поезд, парковка.</li>
+            <li>
+              <strong style="color: var(--text)">Видео-тур</strong> — улица, подъезд, лестница, окна, санузел,
+              электрощит.
+            </li>
+            <li><strong style="color: var(--text)">Смета реформы</strong> — отдельный бюджет строкой.</li>
+            <li>
+              <strong style="color: var(--text)">Транзакционные издержки</strong> — заложите примерно 10–15% сверх цены
+              покупки (налоги, нотариус, регистрация, агент при наличии).
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="final" aria-labelledby="final-title">
+        <div class="final-block">
+          <h2 id="final-title">Финальный выбор</h2>
+          <p>
+            Если цель — купить дешево, но не в мёртвой зоне: <strong>Linares</strong>.<br />
+            Если цель — самый дешёвый вход: <strong>Almadén</strong>.<br />
+            Если цель — спокойная семейная среда: <strong>Miajadas / Cáceres</strong>.<br />
+            Если цель — большой город: <strong>Badajoz</strong> или <strong>Ciudad Real</strong>, но до €40k нужно
+            очень жёстко фильтровать объявления.
+          </p>
+        </div>
+      </section>
+
+      <footer>
+        <p>
+          Это аналитический short-list, не юридическая или инвестиционная рекомендация. Перед покупкой нужна проверка
+          документов, объекта и района с местным abogado / notario и техническим специалистом.
+        </p>
+        <p>
+          <a href="../guides/index.html">Все гиды по странам</a>
+          ·
+          <a href="../italy/index.html">Италия до €40k</a>
+          ·
+          <a href="../ukraine/index.html">Украина до $40k</a>
+        </p>
+        <p style="margin-top: 0.5rem"><a href="#top" target="_self">Наверх</a></p>
+      </footer>
+    </div>
+  </body>
+</html>

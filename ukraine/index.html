@@ -1,0 +1,1150 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Где купить квартиру на Западной Украине до $40k: города, пригороды и сёла — рейтинг, риски и площадки поиска."
+    />
+    <title>Дешёвое жильё на Западной Украине до $40k</title>
+    <style>
+      :root {
+        --bg: #eef3f9;
+        --bg-warm: #f7f5f0;
+        --card: #fffef9;
+        --text: #1c2430;
+        --muted: #5a6570;
+        --blue: #5b8fc7;
+        --blue-soft: rgba(91, 143, 199, 0.14);
+        --blue-deep: #3d6d9e;
+        --yellow: #e8c547;
+        --yellow-soft: rgba(232, 197, 71, 0.22);
+        --border: rgba(91, 143, 199, 0.22);
+        --shadow: 0 14px 40px rgba(28, 36, 48, 0.07);
+        --shadow-hover: 0 20px 50px rgba(28, 36, 48, 0.1);
+        --radius: 18px;
+        --radius-sm: 12px;
+        --nav-h: 58px;
+        --warn-bg: #2a3544;
+        --warn-border: rgba(232, 197, 71, 0.55);
+      }
+
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        margin: 0;
+        font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+        font-size: 1rem;
+        line-height: 1.55;
+        color: var(--text);
+        background: linear-gradient(180deg, var(--bg) 0%, var(--bg-warm) 45%, var(--bg) 100%);
+        min-height: 100vh;
+      }
+
+      a:focus-visible {
+        outline: 2px solid var(--blue);
+        outline-offset: 2px;
+      }
+
+      .accent-bar {
+        height: 3px;
+        background: linear-gradient(90deg, var(--blue-soft), var(--yellow-soft), var(--blue-soft));
+        opacity: 1;
+      }
+
+      .header-sticky {
+        position: sticky;
+        top: 0;
+        z-index: 100;
+        background: rgba(255, 254, 249, 0.92);
+        backdrop-filter: blur(12px);
+        border-bottom: 1px solid var(--border);
+        box-shadow: 0 1px 0 rgba(255, 255, 255, 0.8) inset;
+      }
+
+      .nav-inner {
+        max-width: 1100px;
+        margin: 0 auto;
+        padding: 0.65rem 1rem;
+        min-height: var(--nav-h);
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 0.75rem;
+        flex-wrap: wrap;
+      }
+
+      .nav-brand {
+        font-weight: 800;
+        font-size: 0.88rem;
+        letter-spacing: -0.02em;
+        color: var(--blue-deep);
+        text-decoration: none;
+      }
+
+      .nav-brand span {
+        color: var(--muted);
+        font-weight: 600;
+      }
+
+      .nav-links {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.35rem 0.9rem;
+        list-style: none;
+        margin: 0;
+        padding: 0;
+      }
+
+      .nav-links a {
+        font-size: 0.8rem;
+        font-weight: 600;
+        color: var(--muted);
+        text-decoration: none;
+      }
+
+      .nav-links a:hover {
+        color: var(--blue-deep);
+      }
+
+      .wrap {
+        max-width: 1100px;
+        margin: 0 auto;
+        padding: 0 1rem 3rem;
+      }
+
+      .hero {
+        padding: 2rem 0 2.25rem;
+      }
+
+      @media (min-width: 640px) {
+        .hero {
+          padding: 2.5rem 0 2.75rem;
+        }
+      }
+
+      .kicker {
+        display: inline-block;
+        font-size: 0.72rem;
+        font-weight: 700;
+        letter-spacing: 0.11em;
+        text-transform: uppercase;
+        color: var(--blue-deep);
+        background: var(--blue-soft);
+        padding: 0.3rem 0.65rem;
+        border-radius: 999px;
+        margin-bottom: 0.75rem;
+      }
+
+      .hero h1 {
+        margin: 0 0 0.75rem;
+        font-size: clamp(1.55rem, 4.5vw, 2.2rem);
+        font-weight: 800;
+        line-height: 1.12;
+        letter-spacing: -0.03em;
+        color: var(--text);
+      }
+
+      .hero .lead {
+        margin: 0 0 1.5rem;
+        color: var(--muted);
+        font-size: clamp(0.98rem, 2.2vw, 1.08rem);
+        max-width: 40rem;
+      }
+
+      .hero-cta {
+        display: flex;
+        flex-direction: column;
+        gap: 0.55rem;
+      }
+
+      @media (min-width: 520px) {
+        .hero-cta {
+          flex-direction: row;
+          flex-wrap: wrap;
+        }
+      }
+
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        padding: 0.65rem 1.1rem;
+        border-radius: 999px;
+        font-weight: 700;
+        font-size: 0.88rem;
+        text-decoration: none;
+        border: none;
+        cursor: pointer;
+        transition: transform 0.15s ease, box-shadow 0.2s ease;
+      }
+
+      .btn:active {
+        transform: scale(0.98);
+      }
+
+      .btn-primary {
+        background: linear-gradient(135deg, var(--blue) 0%, var(--blue-deep) 100%);
+        color: #fff;
+        box-shadow: 0 8px 24px rgba(91, 143, 199, 0.35);
+      }
+
+      .btn-primary:hover {
+        box-shadow: 0 12px 28px rgba(61, 109, 158, 0.38);
+      }
+
+      .btn-gold {
+        background: linear-gradient(135deg, #f0d060 0%, var(--yellow) 100%);
+        color: var(--text);
+        box-shadow: 0 6px 20px rgba(232, 197, 71, 0.35);
+      }
+
+      .btn-gold:hover {
+        box-shadow: 0 10px 26px rgba(232, 197, 71, 0.45);
+      }
+
+      .btn-outline {
+        background: var(--card);
+        color: var(--blue-deep);
+        border: 1px solid var(--border);
+      }
+
+      .btn-outline:hover {
+        border-color: var(--blue);
+        background: #fff;
+      }
+
+      section {
+        margin-top: 2.75rem;
+      }
+
+      section > h2 {
+        margin: 0 0 0.35rem;
+        font-size: clamp(1.2rem, 3vw, 1.45rem);
+        font-weight: 800;
+        color: var(--blue-deep);
+        letter-spacing: -0.02em;
+      }
+
+      .section-desc {
+        margin: 0 0 1.25rem;
+        color: var(--muted);
+        font-size: 0.95rem;
+        max-width: 48rem;
+      }
+
+      h3 {
+        margin: 0 0 0.4rem;
+        font-size: 1.05rem;
+        font-weight: 700;
+      }
+
+      .grid-3 {
+        display: grid;
+        gap: 1rem;
+        grid-template-columns: 1fr;
+      }
+
+      @media (min-width: 720px) {
+        .grid-3 {
+          grid-template-columns: repeat(3, 1fr);
+        }
+      }
+
+      .card {
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: var(--radius);
+        padding: 1.2rem 1.25rem;
+        box-shadow: var(--shadow);
+        transition: box-shadow 0.2s ease, transform 0.2s ease;
+      }
+
+      .card:hover {
+        box-shadow: var(--shadow-hover);
+      }
+
+      .card-top {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        gap: 0.5rem;
+        margin-bottom: 0.65rem;
+      }
+
+      .pill {
+        font-size: 0.68rem;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.06em;
+        color: var(--blue-deep);
+        background: var(--blue-soft);
+        padding: 0.2rem 0.5rem;
+        border-radius: 6px;
+      }
+
+      .price-tag {
+        font-weight: 800;
+        font-size: 0.85rem;
+        color: var(--text);
+        background: var(--yellow-soft);
+        padding: 0.25rem 0.55rem;
+        border-radius: 8px;
+      }
+
+      .card h3 {
+        color: var(--text);
+        font-size: 1.12rem;
+      }
+
+      .verdict {
+        font-weight: 600;
+        color: var(--blue-deep);
+        font-size: 0.92rem;
+        margin-bottom: 0.65rem;
+      }
+
+      .card ul {
+        margin: 0;
+        padding-left: 1.1rem;
+        color: var(--muted);
+        font-size: 0.9rem;
+      }
+
+      .card ul li {
+        margin-bottom: 0.3rem;
+      }
+
+      .rank-grid {
+        display: grid;
+        gap: 1.1rem;
+        grid-template-columns: 1fr;
+      }
+
+      @media (min-width: 640px) {
+        .rank-grid {
+          grid-template-columns: repeat(2, 1fr);
+        }
+      }
+
+      .rank-card .score-row {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 0.5rem 1rem;
+        margin-bottom: 0.65rem;
+      }
+
+      .score {
+        font-size: 1.35rem;
+        font-weight: 800;
+        color: var(--blue-deep);
+        font-variant-numeric: tabular-nums;
+      }
+
+      .score span {
+        font-size: 0.75rem;
+        font-weight: 600;
+        color: var(--muted);
+      }
+
+      .split {
+        display: grid;
+        gap: 0.75rem;
+        grid-template-columns: 1fr;
+        margin: 0.75rem 0;
+      }
+
+      @media (min-width: 480px) {
+        .split {
+          grid-template-columns: 1fr 1fr;
+        }
+      }
+
+      .mini {
+        font-size: 0.86rem;
+        padding: 0.65rem 0.75rem;
+        border-radius: var(--radius-sm);
+        background: rgba(91, 143, 199, 0.06);
+        border: 1px solid var(--border);
+      }
+
+      .mini strong {
+        display: block;
+        font-size: 0.68rem;
+        text-transform: uppercase;
+        letter-spacing: 0.05em;
+        color: var(--blue-deep);
+        margin-bottom: 0.35rem;
+      }
+
+      .for-who {
+        margin-top: 0.75rem;
+        padding: 0.65rem 0.75rem;
+        border-radius: var(--radius-sm);
+        border-left: 3px solid var(--yellow);
+        background: var(--yellow-soft);
+        font-size: 0.88rem;
+        color: var(--text);
+      }
+
+      .for-who strong {
+        color: var(--blue-deep);
+      }
+
+      .region-block {
+        margin-bottom: 1.75rem;
+      }
+
+      .region-block h3 {
+        font-size: 1rem;
+        color: var(--blue-deep);
+        margin-bottom: 0.75rem;
+        padding-bottom: 0.4rem;
+        border-bottom: 2px solid var(--yellow-soft);
+      }
+
+      .suburb-grid {
+        display: grid;
+        gap: 1rem;
+        grid-template-columns: 1fr;
+      }
+
+      @media (min-width: 700px) {
+        .suburb-grid {
+          grid-template-columns: repeat(2, 1fr);
+        }
+      }
+
+      .village-zone {
+        margin-bottom: 1.5rem;
+      }
+
+      .village-zone h3 {
+        color: var(--blue-deep);
+      }
+
+      .risk-strip {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.4rem;
+        margin: 0.75rem 0 1rem;
+      }
+
+      .risk-label {
+        font-size: 0.72rem;
+        font-weight: 700;
+        padding: 0.35rem 0.55rem;
+        border-radius: 8px;
+        background: rgba(170, 60, 60, 0.12);
+        color: #8b2e2e;
+        border: 1px solid rgba(170, 60, 60, 0.25);
+      }
+
+      .platforms {
+        display: grid;
+        gap: 1rem;
+        grid-template-columns: 1fr;
+      }
+
+      @media (min-width: 560px) {
+        .platforms {
+          grid-template-columns: repeat(2, 1fr);
+        }
+      }
+
+      @media (min-width: 900px) {
+        .platforms {
+          grid-template-columns: repeat(3, 1fr);
+        }
+      }
+
+      .platform-card {
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: var(--radius);
+        padding: 1.15rem 1.2rem;
+        box-shadow: var(--shadow);
+        display: flex;
+        flex-direction: column;
+        gap: 0.4rem;
+        min-height: 100%;
+      }
+
+      .platform-card strong {
+        color: var(--blue-deep);
+        font-size: 1.02rem;
+      }
+
+      .platform-card p {
+        margin: 0;
+        flex: 1;
+        font-size: 0.88rem;
+        color: var(--muted);
+      }
+
+      .platform-card a {
+        font-weight: 700;
+        font-size: 0.88rem;
+        text-decoration: none;
+        color: var(--blue-deep);
+      }
+
+      .platform-card a:hover {
+        text-decoration: underline;
+      }
+
+      .secondary-list {
+        margin-top: 1.25rem;
+        padding: 1rem 1.15rem;
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: var(--radius);
+        box-shadow: var(--shadow);
+      }
+
+      .secondary-list h3 {
+        margin-bottom: 0.65rem;
+        color: var(--blue-deep);
+        font-size: 0.95rem;
+      }
+
+      .secondary-list ul {
+        margin: 0;
+        padding: 0;
+        list-style: none;
+      }
+
+      .secondary-list li {
+        margin-bottom: 0.5rem;
+        font-size: 0.9rem;
+      }
+
+      .warning-block {
+        background: var(--warn-bg);
+        color: #e8edf4;
+        border: 2px solid var(--warn-border);
+        border-radius: var(--radius);
+        padding: 1.35rem 1.3rem;
+        box-shadow: var(--shadow);
+      }
+
+      .warning-block h2 {
+        color: #fff;
+        margin: 0 0 0.75rem;
+        font-size: 1.25rem;
+      }
+
+      .warning-block ul {
+        margin: 0;
+        padding-left: 1.15rem;
+      }
+
+      .warning-block li {
+        margin-bottom: 0.4rem;
+        color: rgba(232, 237, 244, 0.95);
+      }
+
+      .checklist {
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: var(--radius);
+        padding: 1.2rem 1.25rem;
+        box-shadow: var(--shadow);
+      }
+
+      .checklist ul {
+        margin: 0;
+        padding: 0;
+        list-style: none;
+      }
+
+      .checklist li {
+        position: relative;
+        padding-left: 1.45rem;
+        margin-bottom: 0.5rem;
+        color: var(--muted);
+        font-size: 0.92rem;
+      }
+
+      .checklist li::before {
+        content: "";
+        position: absolute;
+        left: 0;
+        top: 0.42rem;
+        width: 0.55rem;
+        height: 0.55rem;
+        border-radius: 3px;
+        background: var(--yellow);
+        box-shadow: 0 0 0 2px var(--blue-soft);
+      }
+
+      .final-block {
+        background: linear-gradient(135deg, var(--yellow-soft) 0%, rgba(91, 143, 199, 0.12) 100%);
+        border: 1px solid var(--border);
+        border-radius: var(--radius);
+        padding: 1.4rem 1.35rem;
+        box-shadow: var(--shadow);
+      }
+
+      .final-block h2 {
+        margin: 0 0 0.75rem;
+        color: var(--blue-deep);
+      }
+
+      .final-block p {
+        margin: 0;
+        color: var(--text);
+        font-weight: 500;
+        line-height: 1.65;
+      }
+
+      footer {
+        margin-top: 2.75rem;
+        padding-top: 1.5rem;
+        border-top: 1px solid var(--border);
+        font-size: 0.82rem;
+        color: var(--muted);
+      }
+    </style>
+  </head>
+  <body>
+    <div class="accent-bar" aria-hidden="true"></div>
+    <header class="header-sticky">
+      <div class="nav-inner">
+        <a class="nav-brand" href="#top">Запад UA <span>· до $40k</span></a>
+        <ul class="nav-links">
+          <li><a href="../guides/index.html">Гиды</a></li>
+          <li><a href="#cities">Города</a></li>
+          <li><a href="#suburbs">Пригороды</a></li>
+          <li><a href="#villages">Сёла</a></li>
+          <li><a href="#platforms">Поиск</a></li>
+          <li><a href="#warnings">Риски</a></li>
+          <li><a href="#checklist">Чеклист</a></li>
+          <li><a href="#final">Итог</a></li>
+        </ul>
+      </div>
+    </header>
+
+    <div class="wrap">
+      <header class="hero" id="top">
+        <span class="kicker">Сравнение локаций</span>
+        <h1>Где купить дешёвую квартиру в Западной Украине до $40k</h1>
+        <p class="lead">
+          Рейтинг городов, пригородов и деревень — где реально жить, а не просто купить дешево. Оценка по безопасности,
+          инфраструктуре, семейной пригодности, ликвидности, демографии, транспорту и типичному состоянию жилья.
+        </p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#cities">Города</a>
+          <a class="btn btn-gold" href="#suburbs">Пригороды</a>
+          <a class="btn btn-outline" href="#villages">Сёла</a>
+          <a class="btn btn-outline" href="#platforms">Где искать жильё</a>
+        </div>
+      </header>
+
+      <section id="top-picks" aria-labelledby="top-picks-title">
+        <h2 id="top-picks-title">Три сильных направления</h2>
+        <p class="section-desc">Краткий ориентир перед детальным разбором по типам локаций.</p>
+        <div class="grid-3">
+          <article class="card">
+            <div class="card-top">
+              <span class="pill">Баланс</span>
+              <span class="price-tag">$30k–40k</span>
+            </div>
+            <h3>Ивано-Франковск</h3>
+            <p class="verdict">Лучший баланс жизни, безопасности и цены</p>
+            <ul>
+              <li>живой город</li>
+              <li>аренда есть</li>
+              <li>инфраструктура</li>
+              <li>Карпаты рядом</li>
+            </ul>
+          </article>
+          <article class="card">
+            <div class="card-top">
+              <span class="pill">Семья</span>
+              <span class="price-tag">$30k–40k</span>
+            </div>
+            <h3>Тернополь</h3>
+            <p class="verdict">Лучший семейный вариант</p>
+            <ul>
+              <li>тихо</li>
+              <li>озеро</li>
+              <li>компактный город</li>
+            </ul>
+          </article>
+          <article class="card">
+            <div class="card-top">
+              <span class="pill">Спокойствие</span>
+              <span class="price-tag">$30k–40k</span>
+            </div>
+            <h3>Луцк</h3>
+            <p class="verdict">Недооценённый спокойный город</p>
+            <ul>
+              <li>безопасно</li>
+              <li>не перегрет</li>
+              <li>нормальные цены</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section id="cities" aria-labelledby="cities-title">
+        <h2 id="cities-title">1. Города</h2>
+        <p class="section-desc">
+          Крупные и средние центры Западной Украины: максимум инфраструктуры и ликвидности при более высоком чеке и
+          конкуренции за хорошие лоты.
+        </p>
+        <div class="rank-grid">
+          <article class="card rank-card">
+            <div class="card-top">
+              <h3>Ивано-Франковск</h3>
+              <span class="pill">город</span>
+            </div>
+            <div class="score-row">
+              <span class="score">9<span>/10</span></span>
+              <span class="price-tag">$35k–40k</span>
+            </div>
+            <p class="verdict">Вердикт: лучший баланс</p>
+            <div class="split">
+              <div class="mini">
+                <strong>Плюсы</strong>
+                активный рынок, новостройки, ликвидность, развитая сфера услуг и транспорт.
+              </div>
+              <div class="mini">
+                <strong>Минусы</strong>
+                часто без ремонта в бюджете; шумнее, чем Тернополь; парковка в центре напряжённая.
+              </div>
+            </div>
+            <p class="for-who"><strong>Кому подходит:</strong> тем, кто хочет жить в «настоящем» западном городе с горами в пределах поездки и готов вкладываться в отделку.</p>
+          </article>
+
+          <article class="card rank-card">
+            <div class="card-top">
+              <h3>Тернополь</h3>
+              <span class="pill">город</span>
+            </div>
+            <div class="score-row">
+              <span class="score">8.8<span>/10</span></span>
+              <span class="price-tag">$30k–40k</span>
+            </div>
+            <p class="verdict">Вердикт: лучший для семьи</p>
+            <div class="split">
+              <div class="mini">
+                <strong>Плюсы</strong>
+                безопасно, сильная школьная и медицинская среда для размера города, удобная компактность.
+              </div>
+              <div class="mini">
+                <strong>Минусы</strong>
+                меньше вакансий и крупного бизнеса, чем во Франковске; рынок вторички уже «вылизан» хорошими лотами.
+              </div>
+            </div>
+            <p class="for-who"><strong>Кому подходит:</strong> семьям с детьми и удалёнщикам, которым важнее спокойный ритм, чем максимум карьерных опций в городе.</p>
+          </article>
+
+          <article class="card rank-card">
+            <div class="card-top">
+              <h3>Луцк</h3>
+              <span class="pill">город</span>
+            </div>
+            <div class="score-row">
+              <span class="score">8.3<span>/10</span></span>
+              <span class="price-tag">$30k–40k</span>
+            </div>
+            <p class="verdict">Вердикт: спокойный вариант</p>
+            <div class="split">
+              <div class="mini">
+                <strong>Плюсы</strong>
+                ощущение безопасности, рынок не перегрет шумихой, адекватные цены относительно качества квартиры.
+              </div>
+              <div class="mini">
+                <strong>Минусы</strong>
+                меньше «хайпа» и туристического потока; часть фондов устарела — нужен глаз на коммуникации и дом.
+              </div>
+            </div>
+            <p class="for-who"><strong>Кому подходит:</strong> тем, кто ищет ровный provincial capital без перегрева цен.</p>
+          </article>
+
+          <article class="card rank-card">
+            <div class="card-top">
+              <h3>Черновцы</h3>
+              <span class="pill">город</span>
+            </div>
+            <div class="score-row">
+              <span class="score">7.9<span>/10</span></span>
+              <span class="price-tag">$35k–45k</span>
+            </div>
+            <p class="verdict">Вердикт: красивый, но дороже</p>
+            <div class="split">
+              <div class="mini">
+                <strong>Плюсы</strong>
+                архитектура, университетская среда, культурный слой, туристический интерес к центру.
+              </div>
+              <div class="mini">
+                <strong>Минусы</strong>
+                в бюджете до $40k чаще компромисс по метражу или ремонту; конкуренция за центр.
+              </div>
+            </div>
+            <p class="for-who"><strong>Кому подходит:</strong> тем, кто ценит атмосферу и готов чуть растянуть бюджет или искать на окраинах.</p>
+          </article>
+
+          <article class="card rank-card">
+            <div class="card-top">
+              <h3>Мукачево</h3>
+              <span class="pill">город</span>
+            </div>
+            <div class="score-row">
+              <span class="score">7.8<span>/10</span></span>
+              <span class="price-tag">$30k–40k</span>
+            </div>
+            <p class="verdict">Вердикт: близость к ЕС</p>
+            <div class="split">
+              <div class="mini">
+                <strong>Плюсы</strong>
+                логистика к границе, туризм, развитая мелкая инфраструктура для размера города.
+              </div>
+              <div class="mini">
+                <strong>Минусы</strong>
+                давление на жильё со стороны внутренних переселенцев и гостевого спроса; проверять районы точечно.
+              </div>
+            </div>
+            <p class="for-who"><strong>Кому подходит:</strong> тем, кому важна близость ЕС и горный контекст Закарпатья.</p>
+          </article>
+
+          <article class="card rank-card">
+            <div class="card-top">
+              <h3>Ужгород</h3>
+              <span class="pill">город</span>
+            </div>
+            <div class="score-row">
+              <span class="score">7.5<span>/10</span></span>
+              <span class="price-tag">$40k+</span>
+            </div>
+            <p class="verdict">Вердикт: перегрет</p>
+            <div class="split">
+              <div class="mini">
+                <strong>Плюсы</strong>
+                пограничье, сервисы, природа, спрос на аренду в сезон.
+              </div>
+              <div class="mini">
+                <strong>Минусы</strong>
+                в бюджете $40k выбор слабее; цена за м² выше среднего по Западной Украине; парковка и узкие улицы.
+              </div>
+            </div>
+            <p class="for-who"><strong>Кому подходит:</strong> тем, у кого бюджет гибче или кто смотрит вторичку дальше от центра.</p>
+          </article>
+
+          <article class="card rank-card">
+            <div class="card-top">
+              <h3>Дрогобыч / Стрый</h3>
+              <span class="pill">агломерация</span>
+            </div>
+            <div class="score-row">
+              <span class="score">7.4<span>/10</span></span>
+              <span class="price-tag">$25k–35k</span>
+            </div>
+            <p class="verdict">Вердикт: дешевле обласного центра</p>
+            <div class="split">
+              <div class="mini">
+                <strong>Плюсы</strong>
+                ниже чек за м² относительно Львова; историческая застройка Дрогобыча; транспортная связь со Львовом.
+              </div>
+              <div class="mini">
+                <strong>Минусы</strong>
+                часть жилфонда старая; экономическая активность скромнее; важно проверять состояние сетей и подъездов.
+              </div>
+            </div>
+            <p class="for-who"><strong>Кому подходит:</strong> тем, кто работает во Львове или удалённо и готов к коммьютингу ради цены.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="suburbs" aria-labelledby="suburbs-title">
+        <h2 id="suburbs-title">2. Пригороды</h2>
+        <p class="section-desc">
+          Отдельные карточки по направлениям: дешевле города, но качество жизни зависит от машины, маршрутов маршруток и
+          готовности жить в частном секторе рядом с многоэтажкой.
+        </p>
+
+        <div class="region-block">
+          <h3>Ивано-Франковск</h3>
+          <p class="section-desc" style="margin-top: 0">Угорники, Крихівці, Вовчинець</p>
+          <div class="suburb-grid">
+            <article class="card">
+              <p class="verdict">Лучшее соотношение цена / доступ к городу</p>
+              <p class="price-tag" style="display: inline-block; margin-bottom: 0.65rem">$25k–35k</p>
+              <div class="split">
+                <div class="mini">
+                  <strong>Плюсы</strong>
+                  близко к Франковску, много новых домов и участков, растущая застройка, относительно понятный спрос при перепродаже у дороги.
+                </div>
+                <div class="mini">
+                  <strong>Минусы</strong>
+                  плотность частного сектора, пробки в часы пик, не везде тротуары и общественный транспорт идеален.
+                </div>
+              </div>
+              <p class="for-who"><strong>Когда брать:</strong> есть авто и нужен дом/дуплекс с участком. <strong>Когда нет:</strong> жить без машины и «как в городе» с первого дня.</p>
+            </article>
+          </div>
+        </div>
+
+        <div class="region-block">
+          <h3>Тернополь</h3>
+          <p class="section-desc" style="margin-top: 0">Великая Березовица, Байковцы</p>
+          <div class="suburb-grid">
+            <article class="card">
+              <p class="verdict">Семейный вариант с домами</p>
+              <div class="split">
+                <div class="mini">
+                  <strong>Плюсы</strong>
+                  тихо, много семейной застройки, близость к школам города при грамотном выборе улицы, озеро рядом с Тернополем как плюс выходных.
+                </div>
+                <div class="mini">
+                  <strong>Минусы</strong>
+                  не везде канализация централизованная; участки могут быть узкими; проверять подъезд зимой.
+                </div>
+              </div>
+              <p class="for-who"><strong>Когда брать:</strong> дети, сад, хотите дом до $40k с участком. <strong>Когда нет:</strong> нужен исключительно «каменный» городской лифт и двор-колодец не вариант.</p>
+            </article>
+          </div>
+        </div>
+
+        <div class="region-block">
+          <h3>Луцк</h3>
+          <p class="section-desc" style="margin-top: 0">Липины, Струмовка</p>
+          <div class="suburb-grid">
+            <article class="card">
+              <p class="verdict">Дешевле, но нужна машина</p>
+              <div class="split">
+                <div class="mini">
+                  <strong>Плюсы</strong>
+                  ниже цена за дом/участок; спокойнее центра; можно найти квартиру в небольшом ЖК на окраине города+села.
+                </div>
+                <div class="mini">
+                  <strong>Минусы</strong>
+                  зависимость от авто; маршрутки по расписанию; часть улиц без нормального освещения.
+                </div>
+              </div>
+              <p class="for-who"><strong>Когда брать:</strong> удалёнка + авто. <strong>Когда нет:</strong> семья без машины и важна пешая доступность всего.</p>
+            </article>
+          </div>
+        </div>
+
+        <div class="region-block">
+          <h3>Ужгород</h3>
+          <p class="section-desc" style="margin-top: 0">Минай, Сторожница</p>
+          <div class="suburb-grid">
+            <article class="card">
+              <p class="verdict">Дороже, но близко к ЕС</p>
+              <div class="split">
+                <div class="mini">
+                  <strong>Плюсы</strong>
+                  близость к трассе и границе, новые дома, спрос на аренду у логистов и пограничной зоны.
+                </div>
+                <div class="mini">
+                  <strong>Минусы</strong>
+                  цены выше, чем у аналогов в глубине области; внимательно к влажности и грунтам в частном секторе.
+                </div>
+              </div>
+              <p class="for-who"><strong>Когда брать:</strong> логистика, бизнес у границы, сезонная аренда. <strong>Когда нет:</strong> жёсткий бюджет до $30k.</p>
+            </article>
+          </div>
+        </div>
+
+        <div class="region-block">
+          <h3>Черновцы</h3>
+          <p class="section-desc" style="margin-top: 0">Роша, Коровия</p>
+          <div class="suburb-grid">
+            <article class="card">
+              <p class="verdict">Тише центра, дешевле за м² при удаче</p>
+              <div class="split">
+                <div class="mini">
+                  <strong>Плюсы</strong>
+                  близость к городу, зелень, часть объектов с нормальным ремонтом под бюджет.
+                </div>
+                <div class="mini">
+                  <strong>Минусы</strong>
+                  неоднородная застройка; важно смотреть микрорайон и соседей; транспорт в часы пик перегружен.
+                </div>
+              </div>
+              <p class="for-who"><strong>Когда брать:</strong> хотите дом/большую площадь рядом с Черновцами. <strong>Когда нет:</strong> нужен статус «строго центр» без компромиссов.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="villages" aria-labelledby="villages-title">
+        <h2 id="villages-title">3. Сёла и деревни</h2>
+        <p class="section-desc">
+          Максимально низкий чек часто означает слабую инфраструктуру, демографию и низкую ликвидность. Ниже — зоны и
+          жёсткие предупреждения: для постоянной жизни с детьми без машины и проверки школ такие варианты обычно не
+          подходят.
+        </p>
+
+        <div class="risk-strip" role="list" aria-label="Типовые риски в сёлах">
+          <span class="risk-label" role="listitem">❗ нет школ</span>
+          <span class="risk-label" role="listitem">❗ нет медицины</span>
+          <span class="risk-label" role="listitem">❗ слабый транспорт</span>
+          <span class="risk-label" role="listitem">❗ низкая ликвидность</span>
+        </div>
+
+        <div class="village-zone">
+          <article class="card">
+            <h3>Карпаты: Яремче, Надворная</h3>
+            <p class="verdict">Хорошо для природы, плохо для повседневной городской жизни</p>
+            <div class="split">
+              <div class="mini">
+                <strong>Плюсы</strong>
+                природа, туризм, чистый воздух; для сезонного проживания или удалёнки с авто — привлекательно.
+              </div>
+              <div class="mini">
+                <strong>Минусы</strong>
+                сезонность, дорогой быт и ремонт, зимой снег и дороги; для семьи с маленькими детьми без машины — жёстко.
+              </div>
+            </div>
+            <p class="for-who"><strong>Риски:</strong> низкая ликвидность вне туристических деревень; проверять коммуникации и право на землю под домом.</p>
+          </article>
+        </div>
+
+        <div class="village-zone">
+          <article class="card">
+            <h3>Закарпатье: сёла рядом Мукачево / Ужгород</h3>
+            <p class="verdict">Спокойно, но слабая инфраструктура</p>
+            <div class="split">
+              <div class="mini">
+                <strong>Плюсы</strong>
+                дешевле города; сад, огород, тишина; близость к городу на машине 15–40 минут.
+              </div>
+              <div class="mini">
+                <strong>Минусы</strong>
+                школа может быть в другом селе; ФАП не везде; автобусы реже, чем хотелось бы.
+              </div>
+            </div>
+            <p class="for-who"><strong>Риски:</strong> внимание к границам участков и межеванию; часть домов «бабушкин» фонд с неочевидной юридикой.</p>
+          </article>
+        </div>
+
+        <div class="village-zone">
+          <article class="card">
+            <h3>Галичина: сёла вокруг Дрогобыча / Самбора</h3>
+            <p class="verdict">Очень дешево, но риск пустоты</p>
+            <div class="split">
+              <div class="mini">
+                <strong>Плюсы</strong>
+                низкий вход по цене; можно купить дом с участком значительно ниже $40k.
+              </div>
+              <div class="mini">
+                <strong>Минусы</strong>
+                старение населения, закрывающиеся магазины, редкий транспорт; перепродать долго.
+              </div>
+            </div>
+            <p class="for-who"><strong>Риски:</strong> демография и ликвидность; обязательна личная ночная оценка села и соседства; без школы в селе — только если готовы возить детей.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="platforms" aria-labelledby="platforms-title">
+        <h2 id="platforms-title">Где искать жильё</h2>
+        <p class="section-desc">Основные площадки для вторички, новостроек и агрегации объявлений по Западной Украине.</p>
+        <div class="platforms">
+          <div class="platform-card">
+            <strong>LUN.ua</strong>
+            <p>Лучший агрегатор новостроек и вторички + аналитика районов</p>
+            <a href="https://lun.ua" target="_blank" rel="noopener noreferrer">lun.ua →</a>
+          </div>
+          <div class="platform-card">
+            <strong>DOM.RIA</strong>
+            <p>Самая структурированная база объектов с фильтрами</p>
+            <a href="https://dom.ria.com" target="_blank" rel="noopener noreferrer">dom.ria.com →</a>
+          </div>
+          <div class="platform-card">
+            <strong>Flatfy</strong>
+            <p>Собирает объявления со всех сайтов</p>
+            <a href="https://flatfy.ua" target="_blank" rel="noopener noreferrer">flatfy.ua →</a>
+          </div>
+          <div class="platform-card">
+            <strong>Rieltor.ua</strong>
+            <p>Вторичка и реальные предложения от агентов</p>
+            <a href="https://rieltor.ua" target="_blank" rel="noopener noreferrer">rieltor.ua →</a>
+          </div>
+          <div class="platform-card">
+            <strong>OLX</strong>
+            <p>Самые дешёвые варианты, но много мусора</p>
+            <a href="https://www.olx.ua" target="_blank" rel="noopener noreferrer">olx.ua →</a>
+          </div>
+        </div>
+
+        <div class="secondary-list">
+          <h3>Дополнительно</h3>
+          <ul>
+            <li><a href="https://domik.ua" target="_blank" rel="noopener noreferrer">Domik.ua</a> — карты и новостройки</li>
+            <li><a href="https://mesto.ua" target="_blank" rel="noopener noreferrer">Mesto.ua</a> — объекты и застройщики</li>
+            <li><a href="https://address.ua" target="_blank" rel="noopener noreferrer">Address.ua</a> — справочник и объявления</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="warnings" aria-labelledby="warnings-title">
+        <div class="warning-block">
+          <h2 id="warnings-title">Что НЕ покупать</h2>
+          <ul>
+            <li>без документов</li>
+            <li>долгострой</li>
+            <li>без коммуникаций</li>
+            <li>подозрительно дешево</li>
+            <li>село без инфраструктуры «для жизни с детьми без машины»</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="checklist" aria-labelledby="checklist-title">
+        <h2 id="checklist-title">Чеклист перед сделкой</h2>
+        <div class="checklist">
+          <ul>
+            <li>право собственности и история переходов</li>
+            <li>коммуникации: свет, вода, канализация, отопление</li>
+            <li>состояние дома: крыша, подвал, фасад</li>
+            <li>район: день и вечер, соседи, двор</li>
+            <li>транспорт до работы, школы, поликлиники</li>
+            <li>школы и сады — реальная доступность, не «на карте рядом»</li>
+            <li>соседи и ОСМД / долги по дому</li>
+            <li>стоимость ремонта отдельной строкой в бюджете</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="final" aria-labelledby="final-title">
+        <div class="final-block">
+          <h2 id="final-title">Финальный выбор</h2>
+          <p>
+            Если баланс — <strong>Ивано-Франковск</strong><br />
+            Если семья — <strong>Тернополь</strong><br />
+            Если тихо — <strong>Луцк</strong><br />
+            Если ЕС рядом — <strong>Мукачево</strong><br />
+            Если максимально дешево — <strong>сёла</strong>, но с рисками
+          </p>
+        </div>
+      </section>
+
+      <footer>
+        <p>Это аналитический обзор, не инвестиционная рекомендация. Цены ориентировочные; перед покупкой нужна юридическая и техническая проверка.</p>
+        <p>
+          <a href="../guides/index.html">Все гиды</a>
+          ·
+          <a href="../italy/index.html">Италия</a>
+          ·
+          <a href="../spain/index.html">Испания</a>
+        </p>
+      </footer>
+    </div>
+  </body>
+</html>
